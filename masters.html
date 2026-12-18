@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>硕士申请匹配 · 西浦工科专业图鉴</title>
-<meta name="description" content="西交利物浦大学 AIAT 与太仓 14 个工科专业的硕士申请课程匹配分析：23 所大学 51 个硕士项目的官方先修要求与课程表比对，含可跨申方向与补课建议。">
+<meta name="description" content="西交利物浦大学 AIAT 与太仓 14 个工科专业的硕士申请课程匹配分析：28 所大学 81 个硕士项目的官方先修要求与课程表比对，含可跨申方向与补课建议。">
 <link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 <style>
   .mt-hero{padding:44px 0 30px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#F8FAFC 0%,#fff 100%)}
@@ -49,6 +49,15 @@
   .mp-legend span{display:inline-flex;align-items:center;gap:5px}
   .mp-legend i{width:18px;height:7px;border-radius:2px;display:inline-block;background:#E8EDF3}
   .mp-legend i.on{background:var(--navy)}
+  .mp-summary{border:1px solid #A9C4E3;background:linear-gradient(180deg,#F5F9FE 0%,#fff 100%);border-radius:var(--radius-lg);padding:18px 20px;margin-top:16px}
+  .mp-sum-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-700)}
+  .mp-summary h3{font-size:1.08rem;margin:3px 0 8px;color:var(--navy)}
+  .mp-summary p{font-size:13.5px;line-height:1.8;margin:0 0 12px;color:var(--ink)}
+  .mp-sum-rows{display:flex;flex-direction:column;gap:7px}
+  .mp-sum-row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:start;font-size:12.5px;line-height:1.65}
+  .mp-sum-row .sum-tag{display:inline-flex;justify-content:center;font-size:11px;font-weight:700;padding:3px 7px;border-radius:4px;border:1px solid transparent;white-space:nowrap}
+  .mp-sum-row .sum-names{color:var(--muted)}
+  .mp-sum-row .sum-names b{color:var(--ink);font-weight:600}
   .fit-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 12px}
   .fit-pill{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:12.5px;color:var(--ink);cursor:pointer;font-weight:600}
   .fit-pill[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -155,6 +164,8 @@
     .bar-line .bl{font-size:11px}
     .fit-bar{gap:6px}
     .fit-pill,.fit-select{min-height:38px;font-size:12px}
+    .mp-summary{padding:14px}
+    .mp-sum-row{grid-template-columns:86px minmax(0,1fr);gap:8px}
     .mt-card{padding:14px}
     .mt-card h3{font-size:.98rem}
     .mt-badges{flex-wrap:wrap}
@@ -204,11 +215,11 @@
       <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span>硕士申请匹配</span></nav>
       <span class="eyebrow">Master's Pathway Atlas · 2026-12-18 核对</span>
       <h1>AIAT 与太仓工科<br>能申哪些硕士？</h1>
-      <p class="lead">只看西浦<strong>人工智能与先进技术学院（AIAT）</strong>与<strong>太仓工科</strong>共 14 个本科专业。把每个专业的课程表与 23 所大学 51 个硕士项目的官方先修要求逐项比对：哪些可以直接申、哪些只需要补 1–2 门课、哪些跨度太大不建议。</p>
+      <p class="lead">只看西浦<strong>人工智能与先进技术学院（AIAT）</strong>与<strong>太仓工科</strong>共 14 个本科专业。把每个专业的课程表与 28 所大学 81 个硕士项目的官方先修要求逐项比对：哪些可以直接申、哪些只需要补 1–2 门课、哪些跨度太大不建议。</p>
       <div class="mt-stat-band" aria-label="数据概览">
         <div class="mt-stat"><div class="k">本科专业</div><div class="v">14<small>个</small></div></div>
-        <div class="mt-stat"><div class="k">目标硕士项目</div><div class="v">51<small>个</small></div></div>
-        <div class="mt-stat"><div class="k">覆盖大学</div><div class="v">23<small>所</small></div></div>
+        <div class="mt-stat"><div class="k">目标硕士项目</div><div class="v">81<small>个</small></div></div>
+        <div class="mt-stat"><div class="k">覆盖大学</div><div class="v">28<small>所</small></div></div>
         <div class="mt-stat"><div class="k">核对日期</div><div class="v" style="font-size:1.15rem">2026-12-18</div></div>
       </div>
       <div class="mt-callout">
@@ -247,11 +258,14 @@
             <option value="美国">美国</option>
             <option value="瑞士">瑞士</option>
             <option value="荷兰">荷兰</option>
+            <option value="德国">德国</option>
+            <option value="瑞典">瑞典</option>
           </select>
         </div>
       </div>
       <div class="fit-bar" id="fitBar" role="group" aria-label="按匹配等级筛选"></div>
       <p class="fit-note" id="fitNote"></p>
+      <p class="fit-note" style="margin-top:-6px"><strong>标签说明：</strong>卡片上的“数学/统计相对偏弱（模型 1/2）”等是课程表模型评估，表示你的课程覆盖相对该项目典型要求偏弱，<strong>不是官网判定你缺课或不具备资格</strong>；官网原文要求见每张卡的「官方背景 / 先修要求」。</p>
       <div class="card-grid" id="targetCards"></div>
     </section>
 
@@ -259,8 +273,8 @@
       <div class="mt-section-head">
         <div>
           <div class="mt-kicker">Step 3 · 缺什么，怎么补</div>
-          <h2>当前专业的高频缺口与补课方式</h2>
-          <p>统计当前专业在“可申/有条件”项目（A–C）中反复出现的先修缺口；补课方式必须能体现在成绩单或官方认可材料上。</p>
+          <h2>当前专业的高频相对弱项与补强方式</h2>
+          <p>统计当前专业在“可申/有条件”项目（A–C）中反复出现的相对弱项（模型评估，不是官网硬性判定）；补课方式必须能体现在成绩单或官方认可材料上。</p>
         </div>
       </div>
       <div id="gapAdvice"></div>
@@ -270,7 +284,7 @@
       <div class="mt-section-head">
         <div>
           <div class="mt-kicker">全部专业总览</div>
-          <h2>14 个专业 × 51 个硕士项目匹配矩阵</h2>
+          <h2>14 个专业 × 81 个硕士项目匹配矩阵</h2>
           <p>点击任意格子可切换到对应本科专业并查看该项目详情；横向滚动查看 14 个专业。表中字母为匹配等级。</p>
         </div>
       </div>
@@ -327,7 +341,7 @@
       </div>
       <div class="method-box" style="margin-top:16px">
         <b>数据来源与边界：</b>所有项目要求均来自 2026-12-18 可访问的各校官网项目页/招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 AIAT 与太仓工科 14 个专业，不包含其他学院专业。语言与均分只摘录官网页面明确信息，未列出的以官网当年申请页为准；该页面不构成申请承诺。
-        <details class="src-details"><summary>查看全部 51 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
+        <details class="src-details"><summary>查看全部 81 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
       </div>
     </section>
   </div>
@@ -365,7 +379,7 @@
   </div>
 </footer>
 
-<script src="data/masters.js?v=20261218d"></script>
+<script src="data/masters.js?v=20261218e"></script>
 <script>
 (function () {
   'use strict';
@@ -383,7 +397,7 @@
     X: {t:'X · 不适用', short:'X', desc:'该项目明确要求非计算机背景'}
   };
   var GAP_INFO = {
-    M: {name:'数学/统计', courses:'多元微积分、线性代数、概率论与数理统计、数值方法/优化', how:'优先在校内跨院选修或暑期学校修有学分课程，申请时附 syllabus 与成绩单；GRE Math 只能辅助证明，不能替代学分。'},
+    M: {name:'数学/统计', courses:'多元微积分、线性代数、概率论与数理统计、数值方法/优化', how:'这是最常见的模型相对弱项，不等于官网硬性缺课；若目标项目官网明确要求微积分/线代/概率统计，优先用有学分课程补强并提交 syllabus 与成绩单；GRE Math 只能辅助证明，不能替代学分。'},
     P: {name:'编程/软件', courses:'Python、C/C++、面向对象、软件工程/版本控制项目', how:'补有学分的编程课最稳；同时做一个可展示的代码项目写进 CV，但项目不能替代正式课程。'},
     D: {name:'数据结构/算法/CS 核心', courses:'数据结构与算法、操作系统、计算机网络、数据库、计算机体系结构', how:'CS 核心课最好在校内补修并出现在成绩单；申请英国转换项目则无需单独补。'},
     A: {name:'AI/ML/数据', courses:'机器学习、深度学习、计算机视觉、NLP、概率/优化基础', how:'若目标为 AI 硕士，至少补 1–2 门有学分的 ML/DL 课程并做项目；Coursera 证书只能作为补充。'},
@@ -392,7 +406,7 @@
     R: {name:'机械/机器人/控制/制造', courses:'理论力学、材料力学、机械设计、自动控制原理、机电系统/机器人学', how:'机器人/机械硕士常见硬缺口；机电/电子/CS 跨申需补力学与控制课程或提供机器人项目证明。'},
     I: {name:'集成电路/半导体', courses:'半导体器件物理、模拟 IC 设计、数字 IC/VLSI、EDA', how:'微电子/IC 项目核心；仅修过电子电路不够，需有 IC 设计/器件课程与 EDA 项目。'}
   };
-  var REGIONS = ['英国','中国香港','新加坡','美国','瑞士','荷兰'];
+  var REGIONS = ['英国','中国香港','新加坡','美国','瑞士','荷兰','德国','瑞典'];
   var state = { code: 'URBE', level: 'AB', region: 'all' };
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
@@ -442,10 +456,11 @@
     var out = [];
     ev.gaps.forEach(function(g){
       var cn = CAT_CN[g.k];
-      out.push('<span class="gap-chip ' + (g.w >= 15 ? 'need' : '') + '">缺 ' + esc(cn) + '（你的覆盖 ' + g.lv + '/要求 ' + g.r + '）</span>');
+      var strong = g.w >= 25;
+      out.push('<span class="gap-chip ' + (strong ? 'need' : '') + '">' + esc(cn) + '相对偏弱（模型 ' + g.lv + '/' + g.r + '）</span>');
     });
     ev.extra.forEach(function(t){ out.push('<span class="gap-chip warn">' + esc(t) + '</span>'); });
-    if (!out.length) out.push('<span class="gap-chip ok">核心先修课已覆盖，无需补课</span>');
+    if (!out.length) out.push('<span class="gap-chip ok">模型评估：核心先修已覆盖</span>');
     return out.join('');
   }
 
@@ -463,6 +478,20 @@
       return '<div class="bar-line"><span class="bl">' + esc(CAT_CN[k]) + '</span><div class="bar-track">' +
         '<i class="' + (lv >= 1 ? 'on' : '') + '"></i><i class="' + (lv >= 2 ? 'on' : '') + '"></i></div><span class="bv">' + lv + '/2</span></div>';
     }).join('');
+    var rows = allEvaluated(m);
+    var counts = {A:0,B:0,C:0,D:0,X:0};
+    rows.forEach(function(r){ counts[r.ev.level]++; });
+    function topNames(level, n) {
+      return rows.filter(function(r){ return r.ev.level === level; })
+        .sort(function(a,b){ return (b.ev.score == null ? -1 : b.ev.score) - (a.ev.score == null ? -1 : a.ev.score); })
+        .slice(0, n)
+        .map(function(r){ return '<b>' + esc(r.t.uni_cn) + '</b> ' + esc(r.t.name_cn); });
+    }
+    function sumRow(level, label, cls, n) {
+      var names = topNames(level, n);
+      var txt = names.length ? names.join('、') + (counts[level] > names.length ? ' 等 ' + counts[level] + ' 个' : '') : '暂无该等级项目';
+      return '<div class="mp-sum-row"><span class="sum-tag ' + cls + '">' + label + ' · ' + counts[level] + '</span><span class="sum-names">' + txt + '</span></div>';
+    }
     document.getElementById('majorProfile').innerHTML =
       '<div class="major-profile">' +
         '<div class="mp-card"><h3>' + m.code + ' · ' + esc(m.cn) + '</h3><div class="mp-sub">' + esc(m.school) + ' · ' + esc(m.campus) + ' · BEng</div>' +
@@ -470,6 +499,16 @@
         '<div class="mp-legend"><span><i class="on"></i>已覆盖</span><span><i></i>空白/不足</span><span>每类 0–2 级（2 = 强覆盖）</span></div></div>' +
         '<div class="mp-card"><h3 style="font-size:1rem;margin-bottom:6px">课程能力画像</h3><div class="bars">' + bars + '</div>' +
         '<p class="mp-note" style="font-size:12px;color:var(--muted);margin-top:12px">画像只概括课程表覆盖，不代表课程难度或成绩；具体课程名称可在「专业总览」对应专业页查看。</p></div>' +
+      '</div>' +
+      '<div class="mp-summary">' +
+        '<div class="mp-sum-eyebrow">Profile Summary · ' + counts.A + ' A / ' + counts.B + ' B / ' + counts.C + ' C / ' + counts.D + ' D / ' + counts.X + ' X</div>' +
+        '<h3>这个专业大概可以申请哪些硕士项目？</h3>' +
+        '<p>' + esc(m.summary || '') + '</p>' +
+        '<div class="mp-sum-rows">' +
+          sumRow('A', 'A 直接匹配', 'fit-a', 6) +
+          sumRow('B', 'B 基本匹配', 'fit-b', 5) +
+          sumRow('C', 'C 有条件', 'fit-c', 4) +
+        '</div>' +
       '</div>';
   }
 
@@ -554,7 +593,7 @@
     if (!items.length) {
       html = '<div class="mt-empty">当前专业在可申项目中没有反复出现的核心缺口：保持均分、语言与项目经历即可。</div>';
     } else {
-      html = '<table class="gap-table"><thead><tr><th>高频缺口</th><th>受影响项目</th><th>要补的课程内容</th><th>可行的补齐方式</th></tr></thead><tbody>' +
+      html = '<table class="gap-table"><thead><tr><th>高频相对弱项（模型评估）</th><th>受影响项目</th><th>可补强的课程内容</th><th>可行的补齐方式</th></tr></thead><tbody>' +
         items.map(function(k){
           var g = GAP_INFO[k];
           return '<tr><td>' + esc(g.name) + '</td><td><span class="cnt">' + counts[k].n + '</span> 个项目</td><td>' + esc(g.courses) + '</td><td>' + esc(g.how) + '</td></tr>';

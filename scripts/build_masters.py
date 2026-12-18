@@ -18,6 +18,14 @@ TEMPLATES = {
   'hku_cs': ({'M':1,'P':2,'D':2,'A':1}, {'M':10,'P':20,'D':40,'A':30}),
   'hkust_it': ({'M':1,'P':2,'D':2}, {'M':10,'P':25,'D':65}),
   'align': ({'M':1,'P':1,'D':1,'A':1,'E':1,'R':1}, {'M':10,'P':10,'D':10,'A':10,'E':30,'R':30}),
+  'ds_math': ({'M':2,'P':1,'D':1,'A':2}, {'M':35,'P':15,'D':10,'A':40}),
+  'ds_broad': ({'M':1,'P':1,'A':1}, {'M':30,'P':30,'A':40}),
+  'robotics_open': ({'M':1,'P':1,'R':1,'A':1}, {'M':15,'P':45,'R':20,'A':20}),
+  'control': ({'M':2,'P':1,'E':1,'S':1,'R':2}, {'M':20,'P':15,'E':15,'S':15,'R':35}),
+  'ai_applied': ({'M':1,'P':1,'A':1}, {'M':25,'P':35,'A':40}),
+  'comm_ml': ({'M':2,'P':1,'E':2,'S':2,'A':1}, {'M':20,'P':10,'E':20,'S':35,'A':15}),
+  'ml_strict': ({'M':2,'P':2,'D':2,'A':1}, {'M':30,'P':25,'D':25,'A':20}),
+  'ece_ml': ({'M':1,'P':1,'E':1,'A':1}, {'M':25,'P':25,'E':25,'A':25}),
 }
 
 MAJORS = [
@@ -232,7 +240,7 @@ add(tmpl='cs_adv', id='CUHK-CS', uni='CUHK', uni_cn='香港中文大学', countr
  prereq='CS 核心课程与编程；非 CS 背景需证明 substantial computer science content。',
  gpa_lang='B 平均 / 二等荣誉；语言 IELTS 6.5 / TOEFL 79', gre='不需要',
  note='CS/信息计算/AI 主申；其他工程背景需较多 CS 课程证明。',
- url='https://www.cse.cuhk.edu.hk/programmes/postgraduate/msc-in-computer-science/')
+ url='https://msc.cse.cuhk.edu.hk/?page_id=136&lang=en')
 add(tmpl='eee', id='CUHK-EE', uni='CUHK', uni_cn='香港中文大学', country='中国香港',
  name='MSc in Electronic Engineering', name_cn='电子工程硕士', field='EEE',
  background='电子/电气/信息/计算机工程学士；物理/机械等需有电子工程背景或经验。',
@@ -432,6 +440,250 @@ add(tmpl='robotics', id='TUD-ROBO', uni='Delft University of Technology', uni_cn
  url='https://www.tudelft.nl/en/education/programmes/masters/robotics/msc-robotics/admission-and-application',
  restrict=['UMRS','URBE','UIME'])
 
+
+# ---------- Expanded targets (2026-12-18) ----------
+# UK extra
+add(tmpl='cs_strict_math', id='OXF-ACS', uni='University of Oxford', uni_cn='牛津大学', country='英国',
+ name='MSc in Advanced Computer Science', name_cn='高级计算机科学硕士', field='CS',
+ background='计算机科学或数学一等荣誉学士（first-class honours）；需数学符号能力与编程基础，建议有编程项目经历。',
+ prereq='CS 或数学学位；强数学（数学符号/离散/算法）与编程；官网明确 applicants should possess necessary background in mathematical notation and basic programming。',
+ gpa_lang='first-class honours；IELTS 7.5（单项 7.0）/ TOEFL 110（L22/R24/S25/W24）', gre='不需要',
+ note='仅 CS/数学背景匹配；工程背景除非课程表高度接近 CS+数学，否则不建议作为主申。',
+ url='https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science',
+ restrict=['UCST','UICS','UAIT-TC','UAIT-SIP','UDSB'])
+add(tmpl='ai_adv', id='CAM-MLMI', uni='University of Cambridge', uni_cn='剑桥大学', country='英国',
+ name='MPhil in Machine Learning and Machine Intelligence', name_cn='机器学习与机器智能硕士', field='AI/ML',
+ background='工程或相关技术学科（CS/物理/化学/数学）一等荣誉学士；要求强数学与编程，竞争极强（约 800 申 45 席）。',
+ prereq='微积分与高等数学（多元微积分/ODE/傅里叶）、线性代数（矩阵分解/SVD/最小二乘）、概率统计（随机过程/马尔可夫链/中心极限定理）、推断（MLE/贝叶斯/回归/聚类）；强编程与大规模实验能力。',
+ gpa_lang='first-class honours；IELTS 7.0（L/W/S 7.0，R 6.5）/ TOEFL 100（单项 25）', gre='不需要',
+ note='AI/ML 院校背景 + 数学/编程强可冲；偏信息管理/IT 背景通常不适合；需在成绩单与文书中证明数学深度。',
+ url='https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl/requirements')
+add(tmpl='ds', id='UCL-DSML', uni='University College London', uni_cn='伦敦大学学院', country='英国',
+ name='MSc Data Science and Machine Learning', name_cn='数据科学与机器学习硕士', field='DS/AI',
+ background='高度定量学科（CS、数学、工程、物理、统计等）upper second；需大学一年级水平的线性代数、微积分、概率统计。',
+ prereq='数学方法（线性代数、微积分、概率统计）；编程（Python 等）有帮助；工程背景属官方列出的 quantitative subject。',
+ gpa_lang='2:1；语言按 UCL Level 2', gre='不需要',
+ note='工程/物理/数学背景可申；CS/AI/数据科学主申；纯机械/制造需证明概率统计与编程。',
+ url='https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/data-science-and-machine-learning-msc')
+add(tmpl='ds_math', id='ED-DS', uni='University of Edinburgh', uni_cn='爱丁堡大学', country='英国',
+ name='MSc Data Science', name_cn='数据科学硕士', field='DS',
+ background='信息学、AI、CS、计量经济学、电气工程、语言学、数学、哲学、物理、心理学或其他定量学科 2:1；典型 offer 接近一等。',
+ prereq='编程相当于入门编程课；数学需约 60 SCQF / 30 ECTS，覆盖微积分、线性代数、离散数学与概率统计。',
+ gpa_lang='2:1（竞争激烈，通常需一等）；语言按 Edinburgh 官网', gre='不需要',
+ note='电气工程被明确列为认可背景；需满足 30 ECTS 数学覆盖（微积分+线代+离散+概率统计），数学学分不足者需补数学证明。',
+ url='https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science')
+add(tmpl='cs_adv', id='MAN-AI', uni='University of Manchester', uni_cn='曼彻斯特大学', country='英国',
+ name='MSc Artificial Intelligence', name_cn='人工智能硕士', field='AI',
+ background='计算机科学一等荣誉（均分 70%）且至少 50% CS 内容；强编程/软件能力；中国院校通常需 87%+。',
+ prereq='CS 学位且至少 50% 计算机内容；编程与软件开发；数学/统计基础。',
+ gpa_lang='first-class（中国约 87%+ 且偏好高排名院校）；IELTS 7.0（单项 6.5）/ TOEFL 100（单项 22）', gre='不需要',
+ note='与 MAN-ACS 同一系要求，CS 背景主申；非 CS 工程背景通常不满足 50% CS 内容。',
+ url='https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/entry-requirements/')
+add(tmpl='robotics_open', id='BRIST-ROBO', uni='University of Bristol', uni_cn='布里斯托大学', country='英国',
+ name='MSc Robotics', name_cn='机器人学硕士', field='机器人',
+ background='任何学科 upper second；只需至少一门 C/C++/Java/Python/MATLAB 编程课，或通过编程陈述证明编程经验。',
+ prereq='任何本科专业均可；要求编程能力（课程或 programming statement），不强制机器人/机械/电子背景。',
+ gpa_lang='2:1；语言按 Bristol Profile E', gre='不需要',
+ note='对非机器人背景最友好：CS/电子/机械/智能制造/甚至非工科均可，但必须准备编程证明；机器人核心课在硕士阶段补。',
+ url='https://www.bristol.ac.uk/study/postgraduate/taught/msc-robotics/')
+add(tmpl='robotics', id='KCL-ROBO', uni="King's College London", uni_cn='伦敦国王学院', country='英国',
+ name='MSc Robotics', name_cn='机器人学硕士', field='机器人',
+ background='机械工程或相关学科（物理、数学、电气工程等）2:1；需基础数学（微积分、线性代数、微分方程、概率）与编程能力（至少 CS 本科一年级水平）。',
+ prereq='机械/物理/数学/EE 等相关背景；微积分、线性代数、微分方程、基础概率；编程能力达 CS 一年级结束水平。',
+ gpa_lang='2:1；语言按 KCL 官网', gre='不需要',
+ note='机械/机电/机器人/电子对口；智能制造需补编程证明，纯 CS 需补机械/控制。',
+ url='https://www.kcl.ac.uk/study/postgraduate-taught/courses/robotics-msc/requirements')
+add(tmpl='ds_math', id='SOT-DS', uni='University of Southampton', uni_cn='南安普顿大学', country='英国',
+ name='MSc Data Science', name_cn='数据科学硕士', field='DS',
+ background='CS、计算机工程、软件工程、数学/统计、物理等 closely related 2:1（65%+）；中国院校仅接受 X1–X4 名单。',
+ prereq='至少 1 门编程课（MATLAB/Python/Java/C/C++/C# 等）且 2:1；至少 1 门高级数学课（最好统计/概率）且 2:1。',
+ gpa_lang='2:1（65%+）；中国仅 X1–X4 院校；IELTS 6.5（单项 6.0）', gre='不需要',
+ note='严格限定背景与院校名单；仅 CS/信息计算等最匹配，数据科学/数字媒体需邮件确认是否算 closely related；XJTLU 是否在 X1–X4 需核实。',
+ url='https://www.southampton.ac.uk/courses/data-science-masters-msc',
+ restrict=['UCST','UICS'])
+add(tmpl='eee', id='SHEF-EEE', uni='University of Sheffield', uni_cn='谢菲尔德大学', country='英国',
+ name='MSc(Eng) Electronic and Electrical Engineering', name_cn='电子与电气工程硕士', field='EEE',
+ background='自动化、通信、电气/电子、电磁、信息工程、物联网、机械、机电、光电子、物理等 2:1；其他工程可个案考虑。',
+ prereq='至少 1 门数学 + 1 门模拟/数字电路、通信电子、DSP、电磁、光电子、通信原理、半导体或信号与系统。',
+ gpa_lang='2:1；IELTS 6.5（单项 6.0）', gre='不需要',
+ note='接受机械/机电/自动化/物联网等跨申电子（需有至少一门电子/信号课）；纯 CS/制造需补电路与信号。',
+ url='https://sheffield.ac.uk/postgraduate/taught/courses/2026/electronic-and-electrical-engineering-msceng')
+add(tmpl='control', id='SHEF-ACSE', uni='University of Sheffield', uni_cn='谢菲尔德大学', country='英国',
+ name='MSc(Eng) Advanced Control and Systems Engineering', name_cn='高级控制与系统工程硕士', field='控制',
+ background='工程、数学、物理 2:1；需至少 1 门计算/CS、数学、物理或编程模块。',
+ prereq='工程/数学/物理背景；计算/数学/物理/编程至少一门；控制、信号与系统、建模基础。',
+ gpa_lang='2:1；IELTS 6.5（单项 6.0）', gre='不需要',
+ note='机电/自动化/机器人/电气/制造均属工程背景；UIME 需补编程证明，纯 CS 需补控制与工程数学。',
+ url='https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-control-and-systems-engineering-msceng')
+add(tmpl='robotics', id='SHEF-ROBO', uni='University of Sheffield', uni_cn='谢菲尔德大学', country='英国',
+ name='MSc Robotics', name_cn='机器人学硕士', field='机器人',
+ background='工程、数学、物理 2:1；需至少 1 门数学及 1 门高级数学/物理/概率统计/编程模块。',
+ prereq='工程/数学/物理背景；数学 + 高级数学/物理/统计/编程；控制、感知、机器人基础。',
+ gpa_lang='2:1；IELTS 6.5（单项 6.0）', gre='不需要',
+ note='工程大类（含机械、机电、电子、自动化）均可申；UIME 需补编程/数学证明；纯 CS 需补机械与控制。',
+ url='https://sheffield.ac.uk/postgraduate/taught/courses/2026/robotics-msc')
+add(tmpl='ai_applied', id='WARW-AI', uni='University of Warwick', uni_cn='华威大学', country='英国',
+ name='MSc Applied Artificial Intelligence', name_cn='应用人工智能硕士', field='AI',
+ background='STEM 2:1（IT、数学、化学、物理、工程、统计、数据科学、生物等）；欢迎 CS 背景，偏应用 AI。',
+ prereq='STEM 学位；数学与编程基础；无逐门先修清单，应用导向；专业经历可写进 CV。',
+ gpa_lang='2:1；IELTS 6.5（单项 6.0）', gre='不需要',
+ note='工程类 STEM 想转应用 AI 的温和选择；制造/机械需证明编程基础；AI/数据科学/CS 匹配。',
+ url='https://warwick.ac.uk/study/postgraduate/courses/msc-applied-artificial-intelligence/')
+
+# HK / SG extra
+add(tmpl='ds_broad', id='HKU-MDASC', uni='The University of Hong Kong', uni_cn='香港大学', country='中国香港',
+ name='Master of Data Science', name_cn='数据科学硕士', field='DS',
+ background='学士学位；须在微积分与代数、计算机编程、入门统计三个领域各修过至少 1 门大学课程；欢迎工程/理科/计算背景。',
+ prereq='微积分与代数、编程、入门统计各至少 1 门大学课程；无硬性专业限制。',
+ gpa_lang='学士学位；语言 IELTS 6.0（单项 5.5）/ TOEFL 80（官网）', gre='不需要',
+ note='课程背景门槛清晰：数学+编程+统计各一门；工程类普遍可申，数学/统计课少者需确认是否满足。',
+ url='https://mdasc.cds.hku.hk/')
+add(tmpl='ai_adv', id='HKUST-AI', uni='HKUST', uni_cn='香港科技大学', country='中国香港',
+ name='MSc in Artificial Intelligence', name_cn='人工智能硕士', field='AI',
+ background='计算机工程、计算机科学或相关学士；其他学科需 2 年有关工作经验。',
+ prereq='CS/CE 或相关背景；编程、算法、数学、AI/ML 基础；非相关学科需 2 年相关工作经验。',
+ gpa_lang='学士学位；IELTS 6.5（单项 5.5）/ TOEFL 80', gre='不需要',
+ note='应届生仅计算/相关背景可直接申；机电/制造/电子等非相关背景应届需工作 2 年。',
+ url='https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai',
+ workexp_noncomputing=['UCST','UICS','UAIT-TC','UAIT-SIP','UDSB','UDMT','UINT'])
+add(tmpl='ds', id='NUS-DSML', uni='National University of Singapore', uni_cn='新加坡国立大学', country='新加坡',
+ name='MSc in Data Science and Machine Learning', name_cn='数据科学与机器学习硕士', field='DS',
+ background='定量科学（数学/应用数学/统计/物理）、工程或计算机科学荣誉学位；其他背景个案考虑。',
+ prereq='数学、统计、编程与数据分析基础；工程背景被明确接受；竞争激烈。',
+ gpa_lang='荣誉学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='工程类里数学/统计/编程强的专业适配；机械/制造/电子需在文书中证明定量与编程；数学学院开设，偏统计与 ML。',
+ url='https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/')
+add(tmpl='ds', id='NTU-DSDS', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Data Science', name_cn='数据科学硕士', field='DS',
+ background='CS、计算机工程或相关学科荣誉学位且数学基础扎实；或相关学科良好学士 + 2 年相关行业经验。',
+ prereq='CS/CE/相关学科，数学训练扎实；编程、统计、数据结构/数据库；非荣誉或非相关需 2 年相关经验。',
+ gpa_lang='荣誉学位；IELTS 6.5 / TOEFL 100', gre='可选',
+ note='工程相关专业可申（官网称相关学科包括工程学院专业），但需证明 solid mathematical training；数据科学/CS 最匹配。',
+ url='https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-data-science-(msds)')
+add(tmpl='comm', id='NTU-COMM', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Communications Engineering', name_cn='通信工程硕士', field='通信',
+ background='相关领域良好学士；相关工作经验加分。',
+ prereq='通信/电子/电气/信号处理背景；RF、无线通信、信号处理基础。',
+ gpa_lang='学士学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='通信/电子/电气/机电（信号课）匹配；纯 CS/制造需补信号与通信核心。',
+ url='https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-communications-engineering')
+add(tmpl='comm_ml', id='NTU-SPML', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Signal Processing and Machine Learning', name_cn='信号处理与机器学习硕士', field='信号/AI',
+ background='相关领域良好学士；面向 DSP 与 AI 交叉，偏好电子/通信/信号/CS 背景。',
+ prereq='信号处理、DSP、概率/数学、编程；机器学习基础；电子/通信背景可，纯机械/制造跨度大。',
+ gpa_lang='学士学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='通信/电子/电气/AI+电子匹配；AI 学院里 UAIT-SIP 最对口；UMRS/UEST 可申但缺 ML 课程需补。',
+ url='https://www.ntu.edu.sg/business/education/graduate-programme/master-of-science-in-signal-processing')
+add(tmpl='ic', id='NTU-IC', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Integrated Circuits and Microelectronics', name_cn='集成电路与微电子硕士', field='微电子/IC',
+ background='相关领域良好学士；偏好电子/微电子/IC 背景，相关工作经验加分。',
+ prereq='半导体器件、模拟/数字 IC、VLSI/EDA、电路；电子工程核心。',
+ gpa_lang='学士学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='微电子/电子科学与技术最对口；电气/通信需补 IC/器件课程；纯 CS/机械不匹配。',
+ url='https://www.ntu.edu.sg/cee/admissions/graduate/detail/master-of-science-in-integrated-circuits-and-microelectronics')
+add(tmpl='mech', id='NTU-SMM', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Smart Manufacturing', name_cn='智能制造硕士', field='智能制造',
+ background='机械/工业工程或相关学科良好学士且具数学与生产训练；或其他工程学士 + 2 年相关行业经验。',
+ prereq='机械/工业工程、制造、生产、数学训练；其他工程需 2 年相关经验。',
+ gpa_lang='学士学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='智能制造/机械/机电最对口；UIME 直接匹配；电子/电气/CS 需补制造/机械核心。',
+ url='https://www.ntu.edu.sg/ncpa/programmes/graduate-programmes/detail/master-of-science-in-smart-manufacturing')
+add(tmpl='mech', id='NTU-ME', uni='Nanyang Technological University', uni_cn='南洋理工大学', country='新加坡',
+ name='Master of Science in Mechanical Engineering', name_cn='机械工程硕士', field='机械',
+ background='机械/工业工程或相关学科良好学士且具数学与生产训练；或其他工程学士 + 2 年相关行业经验。',
+ prereq='机械工程核心（力学、热流、材料、设计/制造）；其他工程需 2 年相关经验。',
+ gpa_lang='学士学位；IELTS 6.0 / TOEFL 85', gre='不需要',
+ note='机械/机电/智能制造/机器人（机械方向）对口；电子/电气/CS 需补机械核心。',
+ url='https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-mechanical-engineering-2')
+
+# US extra
+add(tmpl='ml_strict', id='CMU-ML', uni='Carnegie Mellon University', uni_cn='卡内基梅隆大学', country='美国',
+ name='MS in Machine Learning', name_cn='机器学习硕士', field='AI/ML',
+ background='不强制 CS 本科学位，但需强 CS 背景（复杂度理论、编程）与强数学；录取者均分约 3.9/4.0、TOEFL 111、GRE Q169。',
+ prereq='至少一年大学概率统计；矩阵代数与多元微积分；数据结构/算法/复杂度；编程（Python/Java 等）与 ML 基础。',
+ gpa_lang='本科；录取均值 GPA 3.9/4.0，TOEFL 111', gre='往年要求（均值 Q169/V160/AW4.1）；按当年申请页',
+ note='AI/DS/CS 且数学/算法强可冲；URBE 等工程背景数学与 DSA 深度不足，通常不占优。',
+ url='https://ml.cmu.edu/academics/primary-ms-machine-learning-masters')
+add(tmpl='eee', id='UPENN-EE', uni='University of Pennsylvania', uni_cn='宾夕法尼亚大学', country='美国',
+ name='MSE in Electrical Engineering', name_cn='电气工程硕士', field='EEE',
+ background='具有电气工程或物理课程强背景的工程/物理/数学学士；官方要求 strong background in undergraduate EE or physics subjects and mathematics。',
+ prereq='本科 EE/物理与数学背景；电路、信号/系统、电磁、编程；非 EE 需证明相关课程。',
+ gpa_lang='本科；语言按 Penn 官网；GRE 可选', gre='可选（所有 Penn Engineering 项目）',
+ note='电子/电气/通信/机电（电子课足）匹配；CS/制造/微电子需补电磁/信号等 EE 核心。',
+ url='https://gradadm.seas.upenn.edu/residential-masters/electrical-engineering/')
+add(tmpl='mech', id='UPENN-MEAM', uni='University of Pennsylvania', uni_cn='宾夕法尼亚大学', country='美国',
+ name='MSE in Mechanical Engineering and Applied Mechanics', name_cn='机械工程与应用力学硕士', field='机械',
+ background='机械工程或相邻领域（航空、汽车、土木、工业、制造、材料、能源）学士；其他工程/物理需修过热力学、固体力学、流体力学等机械课程。',
+ prereq='机械核心：热力学、固体力学、流体力学；数学/力学基础；其他工程背景需补机械课程。',
+ gpa_lang='本科；语言按 Penn 官网；GRE 可选', gre='可选',
+ note='机械/机电/智能制造/机器人（机械方向）匹配；电子/电气/AI 需补力学与热流。',
+ url='https://gradadm.seas.upenn.edu/residential-masters/mechanical-engineering/')
+add(tmpl='eee', id='UMICH-ECE', uni='University of Michigan', uni_cn='密歇根大学安娜堡分校', country='美国',
+ name='MS in Electrical and Computer Engineering', name_cn='电气与计算机工程硕士', field='EEE/ECE',
+ background='工程、物理或数学本科学位；GPA 建议 3.5/4.0，重视核心数学/物理与技术领域课程成绩；国际本科申请人 GRE 为 required。',
+ prereq='工程/物理/数学背景；数学/物理基础与技术领域课程；ECE 方向需电路/信号/系统或 CS 基础。',
+ gpa_lang='GPA 通常 3.5/4.0；TOEFL 84 / IELTS 6.5；国际本科需 GRE', gre='国际本科 required（按 2027 页面）',
+ note='电子/电气/通信/机电（电子向）匹配；CS 需补电路/信号；制造需补电子核心；按技术方向审核课程成绩。',
+ url='https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/grad-school-admissions-requirements/')
+add(tmpl='ece_ml', id='USC-ECE', uni='University of Southern California', uni_cn='南加州大学', country='美国',
+ name='MS in Electrical and Computer Engineering – Machine Learning and Data Science', name_cn='电气与计算机工程硕士（机器学习与数据科学）', field='ECE/AI',
+ background='工程或密切相关领域（CS、数学、物理、数据科学）学士；非直接相关需证明线性系统、数学、编程能力。',
+ prereq='EE 线性系统、数学、编程；ECE 与 ML/DS 交叉；非相关背景需补线性系统与编程。',
+ gpa_lang='本科（工程通常 3.0+）；语言按 USC 官网；GRE 不需要（2027）', gre='不需要（2027 申请）',
+ note='电子/通信/机电/AI+电子/AI/数据科学均匹配；纯制造需补线性系统/编程；CS 背景也适合。',
+ url='https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-in-electrical-and-computer-engineering-machine-learning-and-data-science/')
+
+# Europe extra
+add(tmpl='robotics', id='TUM-ROBO', uni='Technical University of Munich', uni_cn='慕尼黑工业大学', country='德国',
+ name='M.Sc. Robotics, Cognition, Intelligence', name_cn='机器人、认知与智能硕士', field='机器人',
+ background='计算机、数学、物理、电气与信息技术、机械工程、工程科学或同等学士；需通过 TUM  aptitude procedure（含课程分析）。',
+ prereq='CS/数学/物理/EEIT/机械等背景；数学、编程、控制/机器人/机电基础；课程缺口可能要求在硕士第一年补最多 30 ECTS 基础课。',
+ gpa_lang='需德语 + 英语证明；按 TUM  aptitude 审核；国际申请人需 uni-assist 预审', gre='不需要',
+ note='机电/机器人/电子/机械背景可申；注意该项目要求德语与英语双语言证明，需提前规划德语考试。',
+ url='https://www.cit.tum.de/en/cit/studium/studiengaenge/master-robotics-cognition-intelligence/')
+add(tmpl='cs_strict_math', id='TUM-INFO', uni='Technical University of Munich', uni_cn='慕尼黑工业大学', country='德国',
+ name='M.Sc. Informatics', name_cn='计算机科学硕士', field='CS',
+ background='计算机科学学士且课程与 TUM B.Sc. Informatik 等同；官方明确“其他本科专业通常不具备资格”。',
+ prereq='CS 核心与数学；课程表需高度接近 TUM Informatics 本科；中国申请人需 GRE（Q164，AW4.0）。',
+ gpa_lang='需英语证明；中国申请人 GRE Q164 / AW4.0', gre='中国申请人强制（Q164, AW4.0）',
+ note='仅 CS/信息计算最匹配；AI/数据科学/工程背景通常需逐门课程比对，跨度大；中国申请者 GRE 门槛明确。',
+ url='https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/',
+ restrict=['UCST','UICS','UAIT-TC','UAIT-SIP'])
+add(tmpl='robotics', id='KTH-SCR', uni='KTH Royal Institute of Technology', uni_cn='瑞典皇家理工学院', country='瑞典',
+ name='MSc Systems, Control and Robotics', name_cn='系统、控制与机器人硕士', field='机器人/控制',
+ background='CS、电气、数学、物理、车辆工程、机械工程或相近 180 ECTS 学士；竞争按成绩与匹配度选拔。',
+ prereq='线性代数、单变量与多变量分析、概率论、编程与计算机科学；还需微分方程与控制技术（control theory）。',
+ gpa_lang='学士学位；英语 IELTS 6.5 / 同等（按 KTH 官网）', gre='不需要',
+ note='机器人/机电/电气/AI+电子匹配；UIME/UMSE 缺控制理论或编程需补；数学与微分方程/控制是明确门槛。',
+ url='https://www.kth.se/en/studies/master/systems-control-robotics/entry-requirements-for-systems-control-and-robotics-1.8734')
+add(tmpl='eee', id='TUD-EE', uni='Delft University of Technology', uni_cn='代尔夫特理工大学', country='荷兰',
+ name='MSc Electrical Engineering', name_cn='电气工程硕士', field='EEE',
+ background='电气工程或密切相关工程学士，关键科目成绩良好；非 EU 申请按 ranked batch admission 竞争。',
+ prereq='关键科目：数学（微分方程、线性代数、随机过程）、物理（电磁、电与磁）、电路（电子、线性与集成电路）、信号与系统（信号处理、系统与控制）。',
+ gpa_lang='关键科目成绩与 load；CGPA/英语按 TU Delft 要求（雅思 6.5/6.0 通常）', gre='不需要',
+ note='电子/电气/通信/机电匹配；CS/制造需补电路、电磁与信号；非 EU 名额按批次排名录取。',
+ url='https://www.tudelft.nl/en/education/programmes/masters/ee/msc-electrical-engineering/admission-and-application/admission-and-application-for-international-applicants-1')
+
+# summaries per major
+SUMMARIES = {
+ 'UAIT-TC': '主申 AI/ML、数据科学、转专业 CS 与机器人/AI 交叉项目。直接匹配：ICL AI/ML 方向、爱丁堡 AI、UCL DSML、港大 MDASC、NUS/NTU AI 与 DS、CMU ML 可冲但数学需很强；英国转换 CS（ICL/UCL/Bristol）也可作为转码路线。短板是数学深度与电子/机械几乎为零，机器人/EEE/IC 项目不建议主申。',
+ 'UAIT-SIP': 'AI + 电子/信号双核心，适合 AI、AI+机器人、通信/信号与 ECE。直接匹配：爱丁堡 AI、UCL DSML、港大 MDASC、HKUST AI（计算相关）、NUS/NTU DS、NTU 信号处理与 ML，以及港新与英国 ECE/机器人（UCL/KCL/港大/NTU）均较顺；数学偏少需补概率/线代，纯微电子/IC 与强机械制造需补课程。',
+ 'UDMT': '偏 CS/多媒体/图形与转码路线：ICL/UCL/Bristol CS 转换、爱丁堡 AI、港大 MDASC、NUS/NTU DS、港科大 IT/BDT、UCL DSML 都可申；工程背景也符合 UCL RoboAI 的定量要求。机械/机器人/EEE/IC/纯数学统计项目跨度大；注意部分英国/美国 CS 项目按 CS 背景审核时会视其为相关但非 CS，需补数学与算法证明。',
+ 'UDSB': '数据科学/AI 主申：UCL DSML、爱丁堡 DS、NUS DSML、NTU DS、港大 MDASC、HKUST BDT、UCL/ICL 转换 CS、CMU ML（数学需很强）、港新 AI 项目。优势是统计/ML/DSA/数据库齐全；短板是编程核心课少、数学学分偏少，重数学/CS 严格项目（Oxford ACS、TUM Informatics、TUD CS、CMU ML）需补学分或转申 DS。',
+ 'UMRS': '机电一体化覆盖面最广：机器人（ICL/UCL/Manchester/KCL/港大/港科大/NTU/NUS/CMU/UPenn/UMich/GT/ETH/EPFL/KTH/TUM）、EEE/ECE/通信/IC、机械（NUS/NTU/CUHK/ETH/UPenn/ETH ME）、转专业 CS（ICL/UCL/Bristol）均匹配；数学 I/II+优化与电子/机械学分扎实。短板是缺独立 DSA/OS 与纯 CS 理论，纯 CS 严格项目/深度 AI 研究型需补编程与算法。',
+ 'UEST': '电子/半导体/IC 最对口：ICL IC、港大微电子、港科大 ECE、NTU IC、USC/UMich/UPenn/Penn/CMU/UIUC/GT ECE、ETH/EPFL/TUD/TUM/KTH 电子与 IC 均强匹配；信号/通信方向（ICL COMM、NTU COMM、NTU SPML）也匹配。AI/机器学习项目（爱丁堡 AI、CMU ML、UCL DSML、NUS DSML）需补编程/统计/AI；机械/制造/机器人（机械向）跨度大。',
+ 'UEEA': '强电+控制：EEE/ECE/通信/信号（NTU COMM/SPML、港大 EEE、港科大 ECE、USC/UMich/UPenn/UIUC/GT/CMU ECE、ETH/EPFL/TUD）最匹配；机器人/控制系统可申（曼大/KCL/谢菲/KTH/TUM/NTU Robotics）但需补编程与机械/控制；转专业 CS 与 AI/DS 需补编程/AI/统计；IC/微电子只有部分电路背景，跨度较大。',
+ 'UCST': '标准 CS 路线：Oxford ACS（数学需补）、UCL/ICL CS 相关、爱丁堡 AI、港大 CS、港科大 IT/BDT/AI、CUHK CS、NUS/NTU DS、CMU ML（需数学+ML）、TUM Informatics（中国申者 GRE Q164）等；CS 转换项目（ICL/UCL/Bristol/USC-SE）不适用，应申常规 CS/AI。工程类 EEE/机器人/IC/机械匹配度低，仅 UCL RoboAI、曼大 Robotics 等可跨申但需补机械/控制。',
+ 'UTEL': '通信/信号最对口：ICL 通信与信号处理、NTU 通信/信号处理与 ML、港大/港科大/港中大/NUS/NTU/UEST 类 EEE/ECE、ETH ETIT、EPFL/TUD/KTH 电子与通信、USC/UMich/UPenn/CMU/UIUC/GT ECE。转 CS/AI/DS 需补编程、算法与统计；IC/微电子需补半导体/IC 设计；机械/制造跨度大。',
+ 'UICS': '课程表偏 CS：UCL/ICL/Bristol CS 转换不适用，主申港大 CS、港科大 IT/BDT、爱丁堡 AI/DS、NUS/NTU DS、UCL DSML、UCL RoboAI、TUM Informatics（受限）等；数学只有离散+统计一门 5 学分，Oxford ACS、CMU ML、ETH/EPFL/TUD CS、TUM Informatics 等重数学项目需补微积分/线代/概率并做好被条件录取的准备；EEE/IC/机械/机器人跨度大。',
+ 'URBE': '机器人核心强：ICL/UCL 机器人与 AI、曼大/KCL/布里斯托/谢菲/港大/港科大/NUS/NTU/CMU/UPenn/UMich/GT/ETH/EPFL/KTH/TUM 机器人，以及 UCL/ICL/Bristol 转专业 CS、NTU 信号处理与 ML、NTU COMM、UEST/UMRS 类 ECE 都可申。数学 7.5 学分与电子 15 学分偏少，重数学/EE 的 ETH、CMU、Cambridge MLMI 等需补数学/电子；纯 IC/微电子、强机械制造（UIME/NTU SMM）跨度大。',
+ 'UIME': '机械/制造/机电/热流/工业系统强：NUS/NTU/CUHK/ETH/UPenn 机械与智能制造、CUHK MAE、ETH ME、NUS/NTU ME 直接匹配；机器人/控制（曼大/KCL/谢菲/KTH/NTU Robotics、UCL RoboAI）可申但需补编程与电子；转 CS/AI/DS/EEE/IC 跨度大（编程仅 2.5 学分、数学 5 学分），布里斯托 Robotics（任意背景+编程证明）、华威 Applied AI、NEU Align、USC CS-SE 可作为有条件转码路线。',
+ 'UINT': '物联网系统栈（C/C++、DSA、网络、OS、无线传感网、IoT 安全）：CS/IT 方向（港科大 IT/BDT、港大 CS、爱丁堡 AI/DS、UCL DSML、NUS/NTU DS）较顺；EEE/ECE/通信/机器人（NTU COMM、港科大/港大 ECE、UCL RoboAI、NTU Robotics、谢菲/曼大）可申但需补信号/控制/数学；纯机械/IC 跨度大；数学 5 学分与统计/编程深度是主要短板。',
+ 'UMSE': '半导体/IC 最专：ICL IC、港大微电子、NTU IC、港科大 ECE、UEST/UMRS 类 EEE/ECE、USC/UMich/UPenn/CMU/UIUC/GT ECE、ETH ETIT/EPFL/TUD EE 可申，但纯通信/信号（ICL COMM、NTU COMM/SPML）缺信号系统与通信课，不宜主申；转专业 CS（ICL/UCL/Bristol）、USC CS-SE、NEU Align 可作转码；AI/DS/机器人（机械向）跨度大（编程仅 C、无 CS/AI/信号）。',
+}
+for m in MAJORS:
+  m['summary'] = SUMMARIES[m['code']]
+
 # add template fields
 for t in T:
   if t.get('tmpl') == 'align':
@@ -442,7 +694,7 @@ for t in T:
 out = {
   'updated': '2026-12-18',
   'scope': '西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业。',
-  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 7 类先修能力（数学、编程、CS 核心、AI、电子、机械机器人与控制、集成电路），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
+  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 8 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
   'categories': {
     'M': '数学/统计', 'P': '编程/软件', 'D': '数据结构/算法/CS 核心', 'A': 'AI/ML/数据',
     'E': '电路/电子/器件', 'S': '信号/系统/通信', 'R': '机械/机器人/控制/制造', 'I': '集成电路/半导体'
