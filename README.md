@@ -1,0 +1,91 @@
+# 西浦本科专业图鉴 · XJTLU Major Atlas
+
+面向西交利物浦大学（XJTLU）学生的本科专业与硕士申请信息网站：把 2026 年招生专业、AI 与先进技术学院 / 太仓工科培养方案、课程对比以及硕士项目匹配整理成可检索、可筛选的静态网页。
+
+- **线上站点**：<http://114.55.102.209:8000/>
+- **技术形态**：纯静态 HTML + CSS + 原生 JavaScript，无需后端或数据库
+- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；112 个硕士目标项目，覆盖 28 所海外及港新高校
+
+## 页面与功能
+
+| 页面 | 说明 |
+| --- | --- |
+| `index.html` | 首页：站点入口、核心数据概览与快捷导航 |
+| `majors.html` | 专业总览：按学院、学科门类、学位筛选全部本科专业；移动端筛选栏可收起 |
+| `major.html` | 专业详情：培养目标、课程结构、升学 / 就业信息与对应培养方案文件 |
+| `compare.html` | 工科课程对比：在 14 个工科专业之间并排比较课程覆盖与差异 |
+| `masters.html` | 硕士申请匹配：按本科专业查看硕士项目匹配度、先修缺口、GRE 口径、项目总结与差距建议 |
+| `about.html` | 关于与源文件：数据来源、培养方案 PDF、免责声明与使用说明 |
+
+### 硕士申请匹配页说明
+
+- 覆盖 14 个 AIAT / 太仓工科专业：AI 两个方向、数字媒体技术、数据科学与大数据技术、机械电子工程、电子科学与技术、电气工程及其自动化、计算机科学与技术、通信工程、信息与计算科学、机器人工程、智能制造工程、物联网工程、微电子科学与工程。
+- 112 个目标项目来自 28 所高校，全部要求均尽量依据官网 degree background / prerequisite / admission requirements 整理。
+- 用 8 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人控制、集成电路）做 0–2 级课程覆盖匹配，输出 **A 直接匹配 / B 基本匹配 / C 有条件匹配 / D 跨度较大 / X 不适用**；分数是课程匹配度，不是录取概率。
+- GRE 按官网口径细分为：`必须提交`、`部分申请人必须`、`推荐但不强制`、`可选提交`、`明确不要求`、`官网未列 GRE`。
+- 每个专业页顶部自动生成“这个专业大概可以申请哪些硕士项目”的 A/B/C 代表项目，并保留手写方向总结。
+
+## 目录结构
+
+```text
+.
+├── index.html / majors.html / major.html / compare.html / masters.html / about.html
+├── assets/
+│   ├── css/                 # 全站样式
+│   ├── js/                  # 页面交互与渲染脚本
+│   └── img/                 # 校徽、favicon 等图片
+├── data/
+│   ├── programmes.json      # 本科专业结构化数据（59 个专业）
+│   ├── programmes.js        # programmes.json 的 window 导出，供页面直接加载
+│   ├── masters.json         # 14 个工科专业 + 112 个硕士项目匹配数据
+│   └── masters.js           # masters.json 的 window.MASTERS_DATA 导出
+├── scripts/
+│   └── build_masters.py     # 生成 masters.json / masters.js 的数据构建脚本
+├── files/                   # 培养方案（Programme Specification）与就业报告 PDF
+└── README.md
+```
+
+## 本地预览
+
+在仓库根目录启动任意静态文件服务器即可（不要直接双击 HTML，部分页面需要加载本地数据脚本）：
+
+```bash
+python3 -m http.server 8123
+# 打开 http://127.0.0.1:8123/index.html
+```
+
+## 更新硕士匹配数据
+
+绝大多数硕士匹配内容都维护在 `scripts/build_masters.py` 中：
+
+- `MAJORS`：14 个工科专业的课程画像与说明；
+- `add(...)`：各目标项目，含学校、官网链接、背景、先修要求、均分 / 语言、选校提示、匹配模板与 `restrict`；
+- `GRE` / `DEFAULT_GRE`：按项目 ID 维护 GRE 状态与细则；
+- `SUMMARIES`：每个本科专业的手写方向总结。
+
+修改后执行：
+
+```bash
+python3 scripts/build_masters.py
+```
+
+脚本会依据自身位置定位 `data/`，同时重写 `data/masters.json` 与 `data/masters.js`（无需硬编码本机路径）。如果更新了静态资源，记得同步调整页面里的 `?v=YYYYMMDDx` 缓存版本号。
+
+## 部署
+
+线上使用 Nginx / 静态 Web 服务托管仓库根目录内容。常规更新流程：
+
+1. 本地修改并自测页面；
+2. 将仓库根目录内容同步到服务器站点目录（webroot），必要时刷新页面缓存版本号；
+3. 重启静态站点服务（如使用 systemd 管理）；
+4. 提交并推送到 GitHub `main` 分支。
+
+## 数据来源与免责声明
+
+- 本科专业信息、课程与培养目标整理自西交利物浦大学官网、培养方案（Programme Specification）及就业质量报告，原始文件见 `files/`。
+- 硕士项目要求整理自各高校官网公开的 admission requirements / degree background / fee & English 页面；申请季政策可能变化，**最终以目标项目官网当年申请页为准**。
+- 匹配分数只反映课程覆盖度，不构成录取预测或申请建议。
+
+## 许可
+
+本项目采用仓库根目录 `LICENSE` 中的许可协议。

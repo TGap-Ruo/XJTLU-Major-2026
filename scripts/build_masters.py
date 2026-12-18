@@ -987,7 +987,10 @@ out = {
   'majors': MAJORS,
   'targets': T
 }
-os.makedirs('/Users/zhj/Documents/Major/website/data', exist_ok=True)
-with open('/Users/zhj/Documents/Major/website/data/masters.json','w',encoding='utf-8') as f:
+DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
+os.makedirs(DATA_DIR, exist_ok=True)
+with open(os.path.join(DATA_DIR, 'masters.json'), 'w', encoding='utf-8') as f:
   json.dump(out, f, ensure_ascii=False, indent=1)
+with open(os.path.join(DATA_DIR, 'masters.js'), 'w', encoding='utf-8') as f:
+  f.write('window.MASTERS_DATA = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';')
 print('targets', len(T), 'majors', len(MAJORS))
