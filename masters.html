@@ -84,6 +84,15 @@
   .gap-chip.warn{background:#FEF2F2;border-color:#FECACA;color:#991B1B}
   .mt-block{font-size:12.5px;line-height:1.65;color:var(--muted);margin:0}
   .mt-block b{color:var(--ink);font-weight:600}
+  .mt-gre{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px;font-size:12.5px;line-height:1.6;color:var(--muted);margin:0}
+  .gre-badge{flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.6;white-space:nowrap;border:1px solid transparent}
+  .gre-required{background:#fef2f2;color:#b91c1c;border-color:#fecaca}
+  .gre-required_for_specific{background:#fff7ed;color:#b45309;border-color:#fed7aa}
+  .gre-recommended{background:#fefce8;color:#a16207;border-color:#fde68a}
+  .gre-optional{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+  .gre-not_required{background:#f0fdf4;color:#15803d;border-color:#bbf7d0}
+  .gre-not_seen{background:#f3f4f6;color:#4b5563;border-color:#e5e7eb}
+  .gre-txt{flex:1 1 220px;min-width:0}
   .mt-card .mt-link{font-size:12.5px;font-weight:600;color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;gap:4px;margin-top:auto;padding-top:2px}
   .mt-card .mt-link:hover{text-decoration:underline}
   .matrix-scroll{overflow:auto;max-height:760px;border:1px solid var(--line);border-radius:var(--radius-lg);background:#fff}
@@ -379,7 +388,7 @@
   </div>
 </footer>
 
-<script src="data/masters.js?v=20261218e"></script>
+<script src="data/masters.js?v=20261218f"></script>
 <script>
 (function () {
   'use strict';
@@ -395,6 +404,10 @@
     C: {t:'C · 有条件匹配', short:'C', desc:'缺部分核心课，需补 1–2 门或先工作'},
     D: {t:'D · 跨度较大', short:'D', desc:'核心先修缺口多，不建议作为主申'},
     X: {t:'X · 不适用', short:'X', desc:'该项目明确要求非计算机背景'}
+  };
+  var GRE_LABELS = {
+    required:'必须提交 GRE', required_for_specific:'部分申请人必须 GRE', recommended:'推荐但不强制',
+    optional:'可选提交', not_required:'明确不要求', not_seen:'官网未列 GRE'
   };
   var GAP_INFO = {
     M: {name:'数学/统计', courses:'多元微积分、线性代数、概率论与数理统计、数值方法/优化', how:'这是最常见的模型相对弱项，不等于官网硬性缺课；若目标项目官网明确要求微积分/线代/概率统计，优先用有学分课程补强并提交 syllabus 与成绩单；GRE Math 只能辅助证明，不能替代学分。'},
@@ -551,7 +564,8 @@
       '<div class="mt-gaps">' + gapChips(ev, majorBy(state.code)) + '</div>' +
       '<p class="mt-block"><b>官方背景：</b>' + esc(t.background) + '</p>' +
       '<p class="mt-block"><b>先修要求：</b>' + esc(t.prereq) + '</p>' +
-      '<p class="mt-block"><b>均分/语言：</b>' + esc(t.gpa_lang) + ' · <b>GRE：</b>' + esc(t.gre) + '</p>' +
+      '<p class="mt-block"><b>均分/语言：</b>' + esc(t.gpa_lang) + '</p>' +
+      '<div class="mt-gre"><span class="gre-badge gre-' + esc(t.gre_status || 'not_seen') + '">' + esc(GRE_LABELS[t.gre_status] || 'GRE') + '</span><span class="gre-txt"><b>GRE：</b>' + esc(t.gre) + '</span></div>' +
       (t.note ? '<p class="mt-block"><b>选校提示：</b>' + esc(t.note) + '</p>' : '') +
       '<a class="mt-link" href="' + esc(t.url) + '" target="_blank" rel="noopener">查看官网要求 ↗</a>' +
     '</article>';
