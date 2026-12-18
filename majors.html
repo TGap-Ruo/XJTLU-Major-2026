@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>专业总览 · 西浦本科专业图鉴</title>
+<meta name="description" content="按学院、学科门类与学位类型筛选西交利物浦大学 59 个本科专业，查看培养目标、课程结构与源文件。">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218b">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="西浦本科专业图鉴 首页">
+      <img class="brand-mark" src="assets/img/xjtlu-crest.png" alt="">
+      <span class="brand-name"><span class="brand-cn">西浦本科专业图鉴</span><span class="brand-en">XJTLU Major Atlas</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="展开导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="majors.html" aria-current="page">专业总览</a>
+      <a href="compare.html">工科课程对比</a>
+      <a href="about.html">关于与源文件</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span>专业总览</span></nav>
+      <h1>59 个本科专业</h1>
+      <p class="lead">按学院、学科门类或学位类型筛选，也可以直接搜索专业名、英文名或关键词。每张卡片都能进入详情页，查看培养目标、Stage 2–4 课程表并下载官方源文件。</p>
+    </div>
+  </section>
+
+  <!-- 筛选工具栏（吸顶，移动端可收起） -->
+  <div class="toolbar" role="region" aria-label="专业筛选">
+    <div class="container toolbar-inner">
+      <div class="toolbar-row toolbar-search">
+        <label class="search-box">
+          <span class="sr-only">搜索专业</span>
+          <span id="searchIcon"></span>
+          <input id="q" type="search" placeholder="搜索：专业名 / 英文 / 代码 / 关键词，如 人工智能、UEEA、芯片" autocomplete="off">
+        </label>
+        <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel" aria-label="展开或收起筛选条件">
+          <span class="filter-toggle-txt">筛选</span>
+          <span class="filter-badge" id="filterBadge" hidden></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+      <div class="filter-panel" id="filterPanel">
+        <div class="toolbar-row"><div class="filter-group" id="filterSchool"></div></div>
+        <div class="toolbar-row">
+          <div class="filter-group" id="filterDisc"></div>
+          <div class="filter-group" id="filterDegree"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="result-meta" id="resultMeta" aria-live="polite"></div>
+      <div id="majorGrid" class="grid major-grid" aria-live="polite"></div>
+      <noscript><p class="muted">需要启用 JavaScript 才能查看专业列表。</p></noscript>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>西浦本科专业图鉴</h4>
+        <p>基于西交利物浦大学 2026–27 学年本科培养方案（Programme Specification）与 Stage 1 Curriculum 整理，用于专业选择与课程对照参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="compare.html">工科课程对比</a></li>
+          <li><a href="about.html">关于与源文件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据说明</h4>
+        <ul>
+          <li>数据截止：2026-12-17</li>
+          <li>课程结构取自各专业培养方案 H / I 节</li>
+          <li>中文摘编仅供参考，以 PDF 原件为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>XJTLU Major Atlas · 非官方整理网站</span>
+      <span>来源：Xi'an Jiaotong-Liverpool University Programme Specifications</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/programmes.js?v=20261218a"></script>
+<script src="assets/js/app.js?v=20261218a"></script>
+<script>
+(function () {
+  var A = window.Atlas, esc = A.esc, ic = A.icon;
+  var all = A.programmes.slice();
+  var schoolOrder = {};
+  A.schools.forEach(function (s, i) { schoolOrder[s.cn] = i; });
+  all.sort(function (a, b) { return (schoolOrder[a.school_cn] - schoolOrder[b.school_cn]) || a.cn.localeCompare(b.cn, 'zh'); });
+
+  var state = { q: '', school: '', disc: '', degree: '' };
+  var qParam = A.qs('school'); if (qParam) state.school = qParam;
+
+  var $q = document.getElementById('q');
+  document.getElementById('searchIcon').innerHTML = ic('search');
+  document.getElementById('searchIcon').style.cssText = 'position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:#64748B;pointer-events:none;display:block';
+  document.getElementById('searchIcon').querySelector('svg').style.cssText = 'width:16px;height:16px;display:block';
+
+  var schools = A.schools.map(function (s) { return { v: s.cn, label: s.cn, n: s.count }; });
+  var discs = [];
+  var degrees = [];
+  all.forEach(function (p) {
+    if (discs.indexOf(p.disc) < 0) discs.push(p.disc);
+    if (degrees.indexOf(p.degree) < 0) degrees.push(p.degree);
+  });
+
+  function chip(label, value, active, count) {
+    return '<button type="button" class="chip" data-v="' + esc(value) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+      esc(label) + (count != null ? ' <span class="chip-count">' + count + '</span>' : '') + '</button>';
+  }
+
+  function renderFilters() {
+    document.getElementById('filterSchool').innerHTML =
+      '<span class="filter-label">学院</span>' +
+      chip('全部', '', state.school === '', all.length) +
+      schools.map(function (s) { return chip(s.label, s.v, state.school === s.v, s.n); }).join('');
+
+    document.getElementById('filterDisc').innerHTML =
+      '<span class="filter-label">学科门类</span>' + chip('全部', '', state.disc === '') +
+      discs.map(function (d) { return chip(d, d, state.disc === d, all.filter(function (p) { return p.disc === d; }).length); }).join('');
+
+    document.getElementById('filterDegree').innerHTML =
+      '<span class="filter-label">学位</span>' + chip('全部', '', state.degree === '') +
+      degrees.map(function (d) { return chip(d, d, state.degree === d, all.filter(function (p) { return p.degree === d; }).length); }).join('');
+
+    var active = 0;
+    if (state.school) active++;
+    if (state.disc) active++;
+    if (state.degree) active++;
+    badge.textContent = active;
+    badge.hidden = active === 0;
+    toggle.classList.toggle('has-active', active > 0);
+  }
+
+  function render() {
+    var q = state.q.trim().toLowerCase();
+    var list = all.filter(function (p) {
+      if (state.school && p.school_cn !== state.school) return false;
+      if (state.disc && p.disc !== state.disc) return false;
+      if (state.degree && p.degree !== state.degree) return false;
+      if (!q) return true;
+      var hay = [p.code, p.cn, p.en, p.school_cn, p.tagline, p.keywords.join(' '), p.disc, p.degree].join(' ').toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+
+    document.getElementById('resultMeta').innerHTML = '找到 <b>' + list.length + '</b> / ' + all.length + ' 个专业';
+    var grid = document.getElementById('majorGrid');
+    if (!list.length) {
+      grid.innerHTML = '<div class="empty-state"><b>没有匹配的专业</b>换一个关键词，或点击「全部」重置筛选条件。</div>';
+      return;
+    }
+    grid.innerHTML = list.map(function (p) {
+      return '<a class="card major-card" href="major.html?code=' + esc(p.code) + '">' +
+        '<div class="mc-top"><span class="mc-code">' + esc(p.code) + '</span><span class="mc-degree">' + esc(p.degree) + ' · ' + esc(p.degree_cn) + '</span></div>' +
+        '<h2 class="mc-title" style="font-size:1.22rem">' + esc(p.cn) + '</h2>' +
+        '<p class="mc-en">' + esc(p.en) + '</p>' +
+        '<p class="mc-tag">' + esc(p.tagline) + '</p>' +
+        '<div class="mc-meta"><span>' + esc(p.school_cn) + '</span><span class="dot"></span><span>' + esc(p.disc) + '</span>' + (p.is_engineering ? '<span class="dot"></span><span>可课程对比</span>' : '') + '</div>' +
+        '<div class="mc-foot"><span class="mc-kw">' + p.keywords.slice(0, 3).map(function (k) { return '<span>' + esc(k) + '</span>'; }).join('') + '</span>' +
+        '<span class="mc-link">查看详情 ' + ic('arrow') + '</span></div></a>';
+    }).join('');
+  }
+
+  var panel = document.getElementById('filterPanel');
+  var toggle = document.getElementById('filterToggle');
+  var badge = document.getElementById('filterBadge');
+  toggle.addEventListener('click', function () {
+    var open = panel.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('button.chip'); if (!btn) return;
+    var group = btn.parentElement.id, v = btn.getAttribute('data-v');
+    if (group === 'filterSchool') state.school = v;
+    if (group === 'filterDisc') state.disc = v;
+    if (group === 'filterDegree') state.degree = v;
+    renderFilters(); render();
+  });
+
+  var t;
+  $q.addEventListener('input', function () {
+    clearTimeout(t);
+    t = setTimeout(function () { state.q = $q.value; render(); }, 120);
+  });
+
+  renderFilters(); render();
+  if (state.school) $q.placeholder = '当前已按「' + state.school + '」筛选，可继续搜索或重置';
+})();
+</script>
+</body>
+</html>

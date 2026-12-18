@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西浦本科专业图鉴 · XJTLU Major Atlas</title>
+<meta name="description" content="西交利物浦大学 59 个本科专业的培养方案解读、课程结构、源文件下载，以及 19 个工学专业的课程表可视化对比。">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="西浦本科专业图鉴 首页">
+      <img class="brand-mark" src="assets/img/xjtlu-crest.png" alt="">
+      <span class="brand-name"><span class="brand-cn">西浦本科专业图鉴</span><span class="brand-en">XJTLU Major Atlas</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="展开导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="主导航">
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="majors.html">专业总览</a>
+      <a href="compare.html">工科课程对比</a>
+      <a href="about.html">关于与源文件</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">XJTLU Undergraduate Programme Atlas · 2026–27</span>
+        <h1>把 59 个本科专业<br>读成一张<em>清楚的地图</em></h1>
+        <p class="hero-lead">每一份 Programme Specification，都被拆成可比较的结构：培养目标、课程表、学分与源文件。还有一个专门为工科准备的模块，把 19 个工学专业的课表放在一起看。</p>
+        <div class="hero-actions">
+          <a class="btn" href="majors.html">浏览全部专业 <span data-icon="arrow"></span></a>
+          <a class="btn btn--ghost" href="compare.html">进入工科课程对比 <span data-icon="arrow"></span></a>
+        </div>
+        <div class="hero-meta">
+          <span data-icon="book">数据截止 2026-12-17（SITS 培养方案）</span>
+          <span data-icon="file">60 份官方 PDF 原件随站附上</span>
+          <span data-icon="grid">各专业页已补充 2025 届升学情况</span>
+        </div>
+      </div>
+      <aside class="hero-aside" aria-label="数据概览">
+        <div class="stat"><span class="stat-num">59</span><span class="stat-label"><b>本科专业</b>覆盖 12 个学院 / 学部</span></div>
+        <div class="stat"><span class="stat-num">19</span><span class="stat-label"><b>工学 BEng 专业</b>可并排对比课程表</span></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label"><b>学年制</b>Stage 1 统一 + Stage 2–4 专业课</span></div>
+        <div class="stat"><span class="stat-num">60</span><span class="stat-label"><b>源文件</b>培养方案 ×59 + Stage 1 课程框架</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== 学院导航 ===== -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-index">01 / SCHOOLS</span>
+          <h2 class="section-title">按学院找专业</h2>
+          <p class="section-desc">12 个学院 / 行业学院共开设 59 个本科专业。点击任一学院，进入已筛选的专业列表。</p>
+        </div>
+        <a class="section-link" href="majors.html">查看全部 59 个专业 <span data-icon="arrow"></span></a>
+      </div>
+      <div id="schoolGrid" class="grid grid--3" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ===== 工科对比入口 ===== -->
+  <section class="section section--tight reveal">
+    <div class="container">
+      <div class="feature-band">
+        <div class="feature-main">
+          <span class="section-index">02 / ENGINEERING COMPARE</span>
+          <h3>工科课程表 · 直观对比</h3>
+          <p>把电气、电子、通信、计算机、人工智能、机器人、智能制造等 19 个工学专业的 Stage 2–4 课程放上同一张桌子：并排课程表、共享课程热力图、学分结构条形图、高频公共课矩阵，一眼看清楚「哪些专业其实很像」。</p>
+          <div class="hero-actions" style="margin-top:26px">
+            <a class="btn" href="compare.html">开始对比 <span data-icon="arrow"></span></a>
+          </div>
+        </div>
+        <div class="feature-side" aria-hidden="true">
+          <span class="fs-label">Same base, different branches</span>
+          <div class="fs-big">12 门共享课<br>决定工科的底色</div>
+          <p>Stage 2 阶段：电气 / 电子 / 通信三专业共享 12 门课程；计算机与数字媒体共享 9 门；计算机与人工智能（智能系统）共享 8 门。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 最近更新 / 新设专业 ===== -->
+  <section class="section section--tight reveal">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-index">03 / WHAT'S NEW</span>
+          <h2 class="section-title">值得先看的几个专业</h2>
+          <p class="section-desc">2025–2027 年新设、更名或首次招生的专业，以及更换了学位的方向。</p>
+        </div>
+      </div>
+      <div id="featuredGrid" class="grid grid--3"></div>
+    </div>
+  </section>
+
+  <!-- ===== 文档与源文件 ===== -->
+  <section class="section section--tight reveal">
+    <div class="container">
+      <div class="grid grid--2">
+        <div class="card">
+          <span class="card-kicker">Document</span>
+          <h3 class="card-title">专业说明与对照文档</h3>
+          <p class="card-text">把 59 个专业的培养目标、课程结构、学分对照、工科课表对比与全部源文件索引，整理成一份可离线阅读的完整文档（Word / PDF）。</p>
+          <div class="card-foot">
+            <a class="btn btn--sm" href="files/西浦本科专业说明与对照文档.docx" download>下载 Word 版 <span data-icon="download"></span></a>
+            <a class="btn btn--sm btn--ghost" href="files/西浦本科专业说明与对照文档.pdf" target="_blank" rel="noopener">PDF 版</a>
+            <a class="btn btn--sm btn--ghost" href="about.html">文档说明</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="card-kicker">Source Files</span>
+          <h3 class="card-title">60 份官方源文件</h3>
+          <p class="card-text">每个专业详情页都附有对应的 Programme Specification PDF，可在线预览或下载原件；另附《Stage 1 Curriculum AY2026-2027》统一课程框架。</p>
+          <div class="card-foot">
+            <a class="btn btn--sm btn--ghost" href="about.html#sources">查看源文件清单 <span data-icon="arrow"></span></a>
+            <span class="small muted">PDF · 约 7.4 MB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>西浦本科专业图鉴</h4>
+        <p>基于西交利物浦大学 2026–27 学年本科培养方案（Programme Specification）与 Stage 1 Curriculum 整理，用于专业选择与课程对照参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="majors.html">专业总览</a></li>
+          <li><a href="compare.html">工科课程对比</a></li>
+          <li><a href="about.html">关于与源文件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据说明</h4>
+        <ul>
+          <li>数据截止：2026-12-17</li>
+          <li>课程结构取自各专业培养方案 H / I 节</li>
+          <li>中文摘编仅供参考，以 PDF 原件为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>XJTLU Major Atlas · 非官方整理网站</span>
+      <span>来源：Xi'an Jiaotong-Liverpool University Programme Specifications</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/programmes.js?v=20261217h"></script>
+<script src="assets/js/app.js?v=20261217h"></script>
+<script>
+(function () {
+  var A = window.Atlas, esc = A.esc, ic = A.icon;
+  document.querySelectorAll('[data-icon]').forEach(function (el) {
+    el.insertAdjacentHTML('afterbegin', ic(el.getAttribute('data-icon')));
+    el.style.display = 'inline-flex'; el.style.alignItems = 'center'; el.style.gap = '6px';
+  });
+
+  // 学院卡片
+  var sg = document.getElementById('schoolGrid');
+  sg.innerHTML = A.schools.map(function (s) {
+    return '<a class="card school-tile" href="majors.html?school=' + encodeURIComponent(s.cn) + '">' +
+      '<span class="school-abbr" aria-hidden="true">' + esc(s.short || 'XJ') + '</span>' +
+      '<span><span class="school-name" style="display:block">' + esc(s.cn) + '</span><span class="school-en" style="display:block">' + esc(s.en) + '</span></span>' +
+      '<span class="school-count">' + s.count + '<small>个专业</small></span></a>';
+  }).join('');
+
+  // 精选专业
+  var feat = ['UAPH', 'UFDA', 'UPSY', 'UDIM', 'UBMS', 'UAIT-SIP'];
+  var fg = document.getElementById('featuredGrid');
+  fg.innerHTML = feat.map(function (code) {
+    var p = A.byCode(code); if (!p) return '';
+    return '<a class="card major-card" href="major.html?code=' + code + '">' +
+      '<div class="mc-top"><span class="mc-code">' + esc(p.code) + '</span><span class="mc-degree">' + esc(p.degree) + ' · ' + esc(p.degree_cn) + '</span></div>' +
+      '<h3 class="mc-title">' + esc(p.cn) + '</h3><p class="mc-en">' + esc(p.en) + '</p>' +
+      '<p class="mc-tag">' + esc(p.tagline) + '</p>' +
+      '<div class="mc-meta"><span>' + esc(p.school_cn) + '</span><span class="dot"></span><span>' + esc(p.disc) + '</span></div>' +
+      '<div class="mc-foot"><span class="mc-kw">' + p.keywords.slice(0, 2).map(function (k) { return '<span>' + esc(k) + '</span>'; }).join('') + '</span>' +
+      '<span class="mc-link">查看详情 ' + ic('arrow') + '</span></div></a>';
+  }).join('');
+})();
+</script>
+</body>
+</html>

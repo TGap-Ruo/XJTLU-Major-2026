@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>专业详情 · 西浦本科专业图鉴</title>
+<meta id="metaDesc" name="description" content="专业培养目标、课程结构、Stage 1 要求与官方源文件。">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="西浦本科专业图鉴 首页">
+      <img class="brand-mark" src="assets/img/xjtlu-crest.png" alt="">
+      <span class="brand-name"><span class="brand-cn">西浦本科专业图鉴</span><span class="brand-en">XJTLU Major Atlas</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="展开导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="majors.html">专业总览</a>
+      <a href="compare.html">工科课程对比</a>
+      <a href="about.html">关于与源文件</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="app"><div class="container" style="padding:80px 24px"><p class="muted">正在加载专业信息…</p></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>西浦本科专业图鉴</h4>
+        <p>基于西交利物浦大学 2026–27 学年本科培养方案（Programme Specification）与 Stage 1 Curriculum 整理，用于专业选择与课程对照参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="majors.html">专业总览</a></li>
+          <li><a href="compare.html">工科课程对比</a></li>
+          <li><a href="about.html">关于与源文件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据说明</h4>
+        <ul>
+          <li>数据截止：2026-12-17</li>
+          <li>课程结构取自各专业培养方案 H / I 节</li>
+          <li>中文摘编仅供参考，以 PDF 原件为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>XJTLU Major Atlas · 非官方整理网站</span>
+      <span>来源：Xi'an Jiaotong-Liverpool University Programme Specifications</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/programmes.js?v=20261217h"></script>
+<script src="assets/js/app.js?v=20261217h"></script>
+<script>
+(function () {
+  var A = window.Atlas, esc = A.esc, ic = A.icon;
+  var code = A.qs('code').toUpperCase();
+  var p = A.byCode(code) || A.byCode('UEEA');
+  var app = document.getElementById('app');
+  document.title = p.cn + '（' + p.code + '）· 西浦本科专业图鉴';
+  document.getElementById('metaDesc').setAttribute('content', p.cn + '：' + p.tagline + '。培养目标、课程结构、Stage 1 要求与官方培养方案源文件。');
+
+  var STAGE_CN = { 1: '第一学年 · 适应与探索', 2: '第二学年 · 专业基础', 3: '第三学年 · 专业深化', 4: '第四学年 · 综合与毕业设计' };
+
+  function stageTitle(stage) {
+    var m = /Level\s*(\d+)/.exec(stage.title || '');
+    var lvl = m ? m[1] : String(stage.stage - 1);
+    var fheq = stage.fheq || (stage.stage + 2);
+    return { main: 'Stage ' + stage.stage + ' · ' + (STAGE_CN[stage.stage] || ''),
+      sub: 'Level ' + lvl + ' · FHEQ Level ' + fheq + ' · 培养方案标注 Total ' + (stage.total != null ? stage.total : '—') + ' credits' };
+  }
+
+  function moduleRows(stage) {
+    var html = '', lastGroup = null;
+    stage.modules.forEach(function (m) {
+      if (m.group !== lastGroup) {
+        html += '<tr class="group-row"><td colspan="5">' + esc(m.group) + '</td></tr>';
+        lastGroup = m.group;
+      }
+      var tags = '';
+      if (m.gtype === 'optional') tags += '<span class="tagline tag-elec">专业选修</span>';
+      else if (m.gtype === 'pathway') tags += '<span class="tagline tag-elec">方向选修</span>';
+      else tags += '<span class="tagline tag-comp">专业必修</span>';
+      if (m.degree === 'D3') tags += '<span class="tagline tag-d3" title="中英双学位均须通过">D3 双学位</span>';
+      else if (m.degree) tags += '<span class="tagline tag-deg" title="学位要求模块">' + esc(m.degree) + '</span>';
+      html += '<tr>' +
+        '<td class="code">' + esc(m.code) + '</td>' +
+        '<td class="ti">' + esc(m.title) + tags + (m.zh ? '<div class="zh">' + esc(m.zh) + '</div>' : '') + '</td>' +
+        '<td class="mono">' + (m.credits != null ? m.credits : '—') + '</td>' +
+        '<td class="mono">' + esc(m.semester || '—') + '</td>' +
+        '<td class="small">' + (m.prereq ? esc(m.prereq) : '<span class="muted">—</span>') + '</td>' +
+        '</tr>';
+    });
+    return html;
+  }
+
+  var stagesHtml = p.stages.map(function (st) {
+    var t = stageTitle(st);
+    var notes = (st.notes || []).map(function (n) { return '<div class="stage-note">' + ic('info') + ' ' + esc(n) + '</div>'; }).join('');
+    return '<div class="stage-block">' +
+      '<div class="stage-head"><div><h3>' + esc(t.main) + '</h3><div class="stage-en">' + esc(t.sub) + '</div></div>' +
+      '<span class="stage-stat">' + st.modules.length + ' 门模块</span></div>' +
+      '<div class="table-wrap"><table class="mod"><thead><tr><th>模块代码</th><th>课程名称（英文 / 中文）</th><th>学分</th><th>学期</th><th>先修要求</th></tr></thead><tbody>' +
+      moduleRows(st) + '</tbody></table></div>' + notes +
+      '</div>';
+  }).join('');
+
+  var s1 = p.stage1_req || {};
+  var s1Grid = '<div class="s1-grid">' +
+    '<div class="s1-item"><span class="k">大一上 · 数学要求（S1 Mathematics）</span><span class="v">' + esc(s1.s1_math || '—') + '</span></div>' +
+    '<div class="s1-item"><span class="k">大一下 · 数学 / 物理（S2 Mathematics &amp; Physics）</span><span class="v">' + esc(s1.s2_math_phy || '—') + '</span></div>' +
+    '<div class="s1-item"><span class="k">推荐学术衔接模块（Degree Readiness）</span><span class="v">' + esc(s1.readiness || '—') + '</span></div>' +
+    '<div class="s1-item"><span class="k">推荐 Investigative Futures Seminar</span><span class="v">' + esc(s1.seminar || '—') + '</span></div>' +
+    '</div>';
+  var s1Html = s1.note
+    ? '<div class="note-box">' + esc(s1.note) + '</div>'
+    : s1Grid + '<div class="note-box">Stage 1（大一）为全校统一课程框架：EAP 学术英语、思政与体育、数学（MTH026 / MTH028 等）以及学术视野（Academic Horizons）等模块。以上为该专业在《Stage 1 Curriculum AY2026-2027》中的数学 / 物理要求与推荐模块；国际生与港澳台学生的数学选课以原件说明为准。</div>';
+
+  function pnum(x) { if (x == null) return '—'; return String(Math.round(x * 100) / 100); }
+  var META = window.MAJOR_DATA || {};
+  var OV = META.overall2025 || {};
+
+  function overallStrip() {
+    return '<div class="prog-kpis">' +
+      '<div class="prog-kpi"><span class="k">2025 届毕业生</span><span class="v">' + (OV.total || '—') + '</span><span class="s">国内统招本科 · 全校</span></div>' +
+      '<div class="prog-kpi"><span class="k">升学率</span><span class="v">' + pnum(OV.sx_pct) + '<small>%</small></span><span class="s">' + (OV.sx || '—') + ' 人升学（含境外硕士、国内读研与直博）</span></div>' +
+      '<div class="prog-kpi"><span class="k">毕业去向落实率</span><span class="v">' + pnum(OV.rel) + '<small>%</small></span><span class="s">升学 + 就业 ' + ((OV.sx || 0) + (OV.jy || 0)) + ' 人</span></div>' +
+      '<div class="prog-kpi"><span class="k">待定</span><span class="v">' + (OV.dd || '—') + '</span><span class="s">' + pnum(OV.dd_pct) + '% 尚未明确去向</span></div>' +
+    '</div>';
+  }
+
+  function progHtml(p) {
+    var pr = p.prog2025;
+    if (!pr) return '';
+    var srcHtml = '<div class="prog-src"><b>数据依据：</b>毕业去向与升学质量取自《2025 届国内统招本科毕业生就业质量报告》第 6–7 页（分专业毕业去向）与第 11–12 页（分专业升学质量 · 攻读境外硕士）；海外院校分布取自西交利物浦 AI-X Career 平台「院校库」已整理的 78 所高校页面（2024、2025 年度按专业标注的 OFFER 数）。' +
+      '平台数据为往届学生自主填报的<b>录取通知书数量</b>（非人数，一人可获多份），仅供参考。' +
+      ' <a href="files/' + encodeURIComponent('2025届西浦毕业生就业质量报告.pdf') + '" target="_blank" rel="noopener">查看就业质量报告原件</a> · <a href="about.html#progSources">数据来源说明</a></div>';
+
+    if (!pr.has) {
+      return '<div class="note-box">' + esc(pr.msg) + '</div>' +
+        '<div class="prog-sub">全校口径（2025 届）</div>' + overallStrip() + srcHtml;
+    }
+    var o = pr.outcome, t = pr.top, u = pr.univ;
+    var alias = pr.alias ? '<div class="note-box">口径说明：' + esc(pr.alias) + '。</div>' : '';
+    var kpis = '<div class="prog-kpis">' +
+      '<div class="prog-kpi"><span class="k">毕业生总数</span><span class="v">' + o.total + '</span><span class="s">报告口径：「' + esc(pr.key) + '」</span></div>' +
+      '<div class="prog-kpi"><span class="k">升学</span><span class="v">' + o.sx + '<small>人 · ' + pnum(o.sx_pct) + '%</small></span><span class="s">攻读境外硕士、国内读研及直博</span></div>' +
+      '<div class="prog-kpi"><span class="k">就业</span><span class="v">' + o.jy + '<small>人 · ' + pnum(o.jy_pct) + '%</small></span><span class="s">签约就业</span></div>' +
+      '<div class="prog-kpi"><span class="k">待定</span><span class="v">' + o.dd + '<small>人 · ' + pnum(o.dd_pct) + '%</small></span><span class="s">报告标注所属学院落实率 ' + esc(o.school_rel || '—') + '</span></div>' +
+    '</div>';
+
+    function track(label, n, pct) {
+      var bar = pct == null ? '' : '<div class="bar-mini"><i style="width:' + Math.min(100, pct) + '%"></i></div>';
+      return '<div class="s1-item"><span class="k">' + label + '</span><span class="v">' + n + ' 人' + (pct == null ? '' : ' · ' + pnum(pct) + '%') + '</span>' + bar + '</div>';
+    }
+    var trackHtml = '<div class="prog-track">' +
+      track('TOP10 大学', t.t10, t.t10p) +
+      track('TOP50 大学', t.t50, t.t50p) +
+      track('TOP100 大学', t.t100, null) +
+    '</div>';
+
+    var topList = u.list.slice(0, 10);
+    var maxV = Math.max.apply(null, topList.map(function (x) { return x.tot; }).concat([1]));
+    var rows = topList.map(function (x) {
+      var w24 = Math.round(x.c24 / maxV * 100), w25 = Math.round(x.c25 / maxV * 100);
+      var rank = [];
+      if (x.qs) rank.push('QS ' + x.qs);
+      if (x.the) rank.push('THE ' + x.the);
+      if (x.usnews) rank.push('USNews ' + x.usnews);
+      return '<div class="prog-uni-row">' +
+        '<div class="nm"><b>' + esc(x.cn) + '</b><small>' + esc(x.en) + ' · ' + esc(x.country || '') + (rank.length ? ' · ' + rank.join(' / ') : '') + '</small></div>' +
+        '<div class="tr" title="2024：' + x.c24 + ' · 2025：' + x.c25 + '"><i class="y24" style="width:' + w24 + '%"></i><i class="y25" style="width:' + w25 + '%"></i></div>' +
+        '<div class="vv">2025 · ' + x.c25 + ' ｜ 2024 · ' + x.c24 + '</div>' +
+      '</div>';
+    }).join('');
+    var allRows = u.list.map(function (x, i) {
+      return '<tr><td class="n">' + (i + 1) + '</td><td>' + esc(x.cn) + '</td><td>' + esc(x.country || '') + '</td><td class="n">' + (x.qs || '—') + '</td><td class="n">' + x.c24 + '</td><td class="n">' + x.c25 + '</td><td class="n">' + x.tot + '</td></tr>';
+    }).join('');
+
+    return alias +
+      '<p class="body" style="margin-bottom:12px">下表为该专业在 2025 届官方就业质量报告中的毕业去向与升学质量，以及 AI-X Career 平台中同名专业近年获得海外院校录取（OFFER）的分布，数据均标有出处、未作推算。</p>' +
+      '<div class="prog-sub">毕业去向 · 2025 届（官方报告，按专业）</div>' + kpis +
+      '<div class="prog-sub">升学质量 · 攻读境外硕士（官方报告，按专业）</div>' + trackHtml +
+      '<p class="small muted" style="margin-top:6px">报告原表中 TOP10 / TOP50 的「比例」按攻读境外硕士人数计，与上表升学人数（含国内读研、直博）口径略有差异，此处按报告原值列示。</p>' +
+      '<div class="prog-sub">海外院校 OFFER 分布（AI-X Career 平台，2024–2025）</div>' +
+      '<div class="prog-uni">' +
+        '<div class="prog-uni-row" style="display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap"><span>覆盖院校 <b>' + u.n + '</b> 所</span><span>2024 年 OFFER <b>' + u.off24 + '</b></span><span>2025 年 OFFER <b>' + u.off25 + '</b></span><span>图例：<i style="display:inline-block;width:10px;height:10px;background:var(--navy);border-radius:2px;vertical-align:-1px"></i> 2024 <i style="display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:2px;vertical-align:-1px;margin-left:6px"></i> 2025</span></div>' +
+        rows +
+        (u.list.length > 10 ? '<details class="prog-all"><summary>展开全部 ' + u.list.length + ' 所院校</summary><div class="table-wrap" style="border-top:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius)"><table class="prog-tbl"><thead><tr><th class="n">#</th><th>院校</th><th>国家/地区</th><th class="n">QS</th><th class="n">2024</th><th class="n">2025</th><th class="n">合计</th></tr></thead><tbody>' + allRows + '</tbody></table></div></details>' : '') +
+      '</div>' + srcHtml;
+  }
+
+  var sameSchool = A.programmes.filter(function (x) { return x.school === p.school && x.code !== p.code; });
+
+  app.innerHTML =
+    '<section class="page-head"><div class="container">' +
+      '<nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="majors.html">专业总览</a><span aria-hidden="true">/</span><span>' + esc(p.cn) + '</span></nav>' +
+      '<div class="detail-hero">' +
+        '<div>' +
+          '<div class="detail-tags">' +
+            '<span class="chip chip--navy">' + esc(p.code) + '</span>' +
+            '<span class="chip chip--accent">' + esc(p.degree) + ' · ' + esc(p.degree_cn) + '</span>' +
+            '<span class="chip">' + esc(p.disc) + '</span>' +
+            (p.is_engineering ? '<a class="chip chip--ok" href="compare.html?majors=' + encodeURIComponent(p.code) + '">工学 · 参与课程对比 →</a>' : '') +
+          '</div>' +
+          '<h1 class="detail-title">' + esc(p.cn) + '</h1>' +
+          '<p class="detail-en">' + esc(p.uol_award || p.en) + '</p>' +
+          '<p class="detail-tagline">' + esc(p.tagline) + '</p>' +
+          '<div class="detail-actions">' +
+            '<a class="btn" href="' + A.fileUrl(p) + '" target="_blank" rel="noopener">在线查看源文件 PDF ' + ic('external') + '</a>' +
+            '<a class="btn btn--ghost" href="' + A.fileUrl(p) + '" download>下载源文件 ' + ic('download') + '</a>' +
+          '</div>' +
+        '</div>' +
+        '<aside class="fact-box" aria-label="专业速览">' +
+          '<h2>专业速览</h2>' +
+          '<dl class="fact-list">' +
+            '<div class="fact"><dt>所属学院</dt><dd>' + esc(p.school_cn) + '</dd></div>' +
+            '<div class="fact"><dt>教育部代码</dt><dd class="mono">' + esc(p.moe || '—') + '</dd></div>' +
+            '<div class="fact"><dt>学制</dt><dd>4 年 · 全日制（西浦）</dd></div>' +
+            '<div class="fact"><dt>西浦学位</dt><dd>' + esc(p.award) + '</dd></div>' +
+            '<div class="fact"><dt>利物浦学位</dt><dd>' + esc(p.uol_award) + '</dd></div>' +
+            '<div class="fact"><dt>专业认证</dt><dd>' + esc(p.accreditation || '—') + '</dd></div>' +
+            '<div class="fact"><dt>课程规模</dt><dd>Stage 2–4 共 ' + p.stats.modules + ' 门模块</dd></div>' +
+          '</dl>' +
+        '</aside>' +
+      '</div>' +
+    '</div></section>' +
+
+    '<div class="container"><div class="detail-body">' +
+      '<div class="detail-main">' +
+
+        '<section id="overview"><h2><span class="num">01</span>专业概览</h2>' +
+          '<p class="body">' + esc(p.intro) + '</p>' +
+          '<div class="grid grid--2" style="margin-top:18px">' +
+            '<div class="s1-item"><span class="k">典型发展方向</span><span class="v" style="font-weight:400">' + esc(p.careers) + '</span></div>' +
+            '<div class="s1-item"><span class="k">关键词</span><span class="v kw-list" style="margin-top:4px">' + p.keywords.map(function (k) { return '<span class="chip">' + esc(k) + '</span>'; }).join('') + '</span></div>' +
+          '</div>' +
+        '</section>' +
+
+        '<section id="progression"><h2><span class="num">02</span>升学情况 · 2025 届</h2>' +
+          progHtml(p) +
+        '</section>' +
+
+        '<section id="structure"><h2><span class="num">03</span>课程结构 · Stage 2–4</h2>' +
+          '<p class="body" style="margin-bottom:16px">下表来自培养方案 Modular Structure 一节。每行是一门模块，含模块代码、中英文课程名、学分、开课学期与先修要求；<span class="tagline tag-comp">专业必修</span> / <span class="tagline tag-elec">专业选修</span> 为该课程在本专业培养方案中的归属，<b>D3</b> 表示中英双学位均须通过的学位要求模块。培养方案中 Stage 2–4 的标注总量为 50 / 40 / 40 学分，实际修读以必修 + 选修规则为准。</p>' +
+          stagesHtml +
+        '</section>' +
+
+        '<section id="stage1"><h2><span class="num">04</span>Stage 1（大一）选课要求</h2>' +
+          s1Html +
+          '<p class="small muted" style="margin-top:12px">来源：<a href="files/Stage%201%20Curriculum%20AY2627.pdf" target="_blank" rel="noopener">Stage 1 Curriculum AY2026-2027</a> 附表。</p>' +
+        '</section>' +
+
+        '<section id="source"><h2><span class="num">05</span>源文件</h2>' +
+          '<div class="side-card" style="padding:18px 20px">' +
+            '<div class="file-row" style="border-bottom:1px solid var(--line-soft)"><span>' + ic('file') + '</span><span><b>' + esc(p.pdf) + '</b><small>Undergraduate Programme Specification · Cut-off ' + esc(p.cutoff || '2026-12-17') + '</small></span></div>' +
+            '<div class="detail-actions" style="margin-top:14px">' +
+              '<button class="btn btn--sm" type="button" id="previewBtn">在页面内预览 PDF</button>' +
+              '<a class="btn btn--sm btn--ghost" href="' + A.fileUrl(p) + '" target="_blank" rel="noopener">新窗口打开 ' + ic('external') + '</a>' +
+              '<a class="btn btn--sm btn--ghost" href="' + A.fileUrl(p) + '" download>下载原件 ' + ic('download') + '</a>' +
+            '</div>' +
+            '<div id="pdfBox" hidden style="margin-top:14px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#F1F5F9">' +
+              '<iframe title="' + esc(p.pdf) + ' 预览" style="width:100%;height:560px;border:0;display:block"></iframe>' +
+            '</div>' +
+          '</div>' +
+        '</section>' +
+
+        '<section id="aims"><h2><span class="num">06</span>培养目标（原文）</h2>' +
+          '<details class="side-card" style="padding:0;overflow:hidden"><summary style="cursor:pointer;padding:14px 20px;font-weight:600;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:48px">展开 Programme Aims 英文原文 <span class="small muted">Section A</span></summary>' +
+          '<div style="padding:0 20px 18px;border-top:1px solid var(--line-soft)"><p class="small" style="white-space:pre-line;color:#334155;line-height:1.75;margin-top:14px">' + esc(p.aims_en) + '</p></div></details>' +
+        '</section>' +
+
+      '</div>' +
+
+      '<aside class="sticky-side" aria-label="侧栏">' +
+        '<div class="side-card"><h3>官方源文件</h3>' +
+          '<div class="file-row"><span>' + ic('file') + '</span><span><b>' + esc(p.pdf) + '</b><small>Programme Specification · PDF</small></span></div>' +
+          '<a class="btn" href="' + A.fileUrl(p) + '" target="_blank" rel="noopener">查看 / 下载源文件 ' + ic('download') + '</a>' +
+        '</div>' +
+        '<div class="side-card"><h3>同学院其它专业</h3><div style="display:flex;flex-direction:column;gap:2px">' +
+          sameSchool.map(function (x) {
+            return '<a class="file-row" style="align-items:center;padding:8px 0" href="major.html?code=' + esc(x.code) + '"><span class="mono" style="font-size:11px;color:var(--accent-700);font-weight:700;flex:none">' + esc(x.code) + '</span><span style="font-size:13px">' + esc(x.cn) + '</span></a>';
+          }).join('') +
+        '</div></div>' +
+        '<div class="side-card"><h3>对照文档</h3><p>需要离线阅读？下载《西浦本科专业说明与对照文档》，含全部 59 个专业与工科课表对照。</p>' +
+          '<a class="btn btn--ghost" href="files/西浦本科专业说明与对照文档.docx" download>下载 Word 文档 ' + ic('download') + '</a><a class="btn btn--ghost" href="files/西浦本科专业说明与对照文档.pdf" target="_blank" rel="noopener">查看 PDF 版</a></div>' +
+      '</aside>' +
+    '</div></div>';
+
+  // 懒加载 PDF 预览
+  var btn = document.getElementById('previewBtn');
+  var box = document.getElementById('pdfBox');
+  btn.addEventListener('click', function () {
+    if (box.hidden) {
+      var ifr = box.querySelector('iframe');
+      if (!ifr.src) ifr.src = A.fileUrl(p) + '#view=FitH';
+      box.hidden = false; btn.textContent = '收起 PDF 预览';
+    } else { box.hidden = true; btn.textContent = '在页面内预览 PDF'; }
+  });
+})();
+</script>
+</body>
+</html>

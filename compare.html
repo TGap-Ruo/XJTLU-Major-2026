@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工科课程表对比 · 西浦本科专业图鉴</title>
+<meta name="description" content="西交利物浦大学 19 个工学 BEng 专业的课程表并排对比：共享课程热力图、学分结构、公共课矩阵与专业专属课。">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+<style>
+  .sbs-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  .sbs{min-width:min(100%, var(--sbs-min, 760px))}
+  .mx-scroll{max-height:660px;overflow:auto;border:1px solid var(--line);border-radius:var(--radius-lg);background:#fff}
+  .mx-scroll table.mx thead th{top:0}
+  .cmp-note{font-size:12.5px;color:var(--soft);margin-top:12px;line-height:1.65}
+  .toolbar-inline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .check{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:0 12px;height:38px;cursor:pointer;user-select:none}
+  .check input{width:16px;height:16px;accent-color:var(--navy)}
+  .sbs-empty{font-size:12px;color:var(--soft);padding:4px 2px}
+  .heat-legend-note{font-size:12.5px;color:var(--muted);line-height:1.7;margin-top:10px;max-width:60em}
+  .tab-desc{font-size:13.5px;color:var(--muted);line-height:1.7;margin-bottom:16px;max-width:62em}
+  .cell-hint{font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="西浦本科专业图鉴 首页">
+      <img class="brand-mark" src="assets/img/xjtlu-crest.png" alt="">
+      <span class="brand-name"><span class="brand-cn">西浦本科专业图鉴</span><span class="brand-en">XJTLU Major Atlas</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="展开导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="majors.html">专业总览</a>
+      <a href="compare.html" aria-current="page">工科课程对比</a>
+      <a href="about.html">关于与源文件</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="cmp-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span>工科课程对比</span></nav>
+      <h1>工学专业课程表 · 并排看</h1>
+      <p class="lead">把 19 个 BEng 工学专业（Stage 2–4）放在一起：并排课程表看具体开课学期，热力图看两两重合度，条形图看必修 / 选修学分，矩阵看高频公共课由谁开设。全部数据来自各专业培养方案的 Modular Structure 一节。</p>
+      <div class="kpi-strip" id="kpiStrip">
+        <div class="kpi"><div class="k">工学专业</div><div class="v">14<small>个 BEng</small></div></div>
+        <div class="kpi"><div class="k">共享课程</div><div class="v" id="kpiShared">—<small>门</small></div></div>
+        <div class="kpi"><div class="k">最高重合专业对</div><div class="v" id="kpiTop">—</div></div>
+        <div class="kpi"><div class="k">Stage 2–4 模块总数</div><div class="v" id="kpiTotal">—<small>门</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cmp-tabs" role="tablist" aria-label="对比视图">
+      <button class="cmp-tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><span class="n">01</span>并排课程表</button>
+      <button class="cmp-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="n">02</span>共享课程热力图</button>
+      <button class="cmp-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="n">03</span>学分结构</button>
+      <button class="cmp-tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1"><span class="n">04</span>公共课矩阵</button>
+      <button class="cmp-tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1"><span class="n">05</span>专业专属课</button>
+    </div>
+
+    <!-- ===== 01 并排课程表 ===== -->
+    <section class="cmp-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+      <div class="picker-bar">
+        <div class="picker-head">
+          <h2>选择要对比的专业（最多 4 个）</h2>
+          <span class="hint">点击专业加入 / 移出对比 · 卡片按开课学期排列</span>
+        </div>
+        <div class="picker-list" id="picker"></div>
+      </div>
+      <div class="sbs-tools">
+        <label class="check"><input type="checkbox" id="onlyCommon"> 只看共有课程</label>
+        <label class="check"><input type="checkbox" id="hideAlt"> 隐藏语言 / 替代模块（CLT 等）</label>
+        <span class="cell-hint" id="sbsHint"></span>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="lg-common"></i>所选全部专业共有课程（当前选中的每个专业都开设）</span>
+        <span><i class="lg-comp"></i>专业必修</span>
+        <span><i class="lg-opt"></i>专业选修</span>
+      </div>
+      <div class="sbs-wrap" id="sbsWrap">
+        <div class="sbs" id="sbs" style="--sbs-min: 760px"></div>
+      </div>
+      <p class="cmp-note">说明：每列对应一个专业，按 Stage 2–4 → 学期（Semester 1 / 2 / 全年）顺序排列。「共有」只标记<b>当前所选的 2 / 3 / 4 个专业全部开设</b>的课程（古铜色），选 2 个就按 2 个比、选 4 个就按 4 个比；未选专业的课程不会参与判断。课程按英文名称归并同名课程——例如 UAIT-TC 的 SOE108TC 与 UAIT-SIP 的 SOE110 同名「Python for AI」，视为同一门课。「专业必修 / 专业选修」取自该专业培养方案的模块分组。「全年」即培养方案标注的 1 and 2 学期（通常为毕业设计等跨学期模块）。</p>
+    </section>
+
+    <!-- ===== 02 热力图 ===== -->
+    <section class="cmp-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+      <p class="tab-desc">数字 = 两个专业在 Stage 2–4 中<b>同一门课程</b>的门数：模块代码相同，或课程英文名称相同，都视为同一门（已排除 CLT 中文语言等替代模块）。这样太仓 TC 专业与苏州校区专业之间即使代码体系不同，只要课程同名就能对上。方格颜色越深，重合度越高。点击任意方格，会把这两个专业送入「并排课程表」。</p>
+      <div class="heat-wrap" id="heatWrap"></div>
+      <div class="heat-legend-note">重合度高，不代表专业相同：公共基础课（数学、电路、编程、创业素养等）由学校统一开设；真正区分专业的是 Stage 3–4 的专业核心课与选修方向——可在「专业专属课」标签查看各专业的独有课程。<br>关于同名归并：20 组不同代码的模块英文名称完全相同（如 UAIT-TC 的 SOE108TC「Python for AI」与 UAIT-SIP 的 SOE110「Python for AI」、AIP202TC「Machine Learning」与 AIP204「Machine Learning」、各专业的「Final year project」），按同一门课统计。课程名称不同的模块（即使内容相近）仍计为不同课程——因此跨校区数字偏低只说明「同名课程少」，不代表内容没有关联。</div>
+    </section>
+
+    <!-- ===== 03 学分结构 ===== -->
+    <section class="cmp-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+      <p class="tab-desc">每个专业的 Stage 2–4 模块按培养方案标注分为<b>必修</b>与<b>选修</b>（已排除 CLT 中文语言等按学生背景替换的替代模块）。条形长度按 19 个专业中最高总学分等比缩放，右端数字为「必修 / 选修」学分。</p>
+      <div class="bar-key" aria-hidden="true">
+        <span><i class="bar-comp"></i>必修模块学分</span>
+        <span><i class="bar-opt"></i>选修模块学分</span>
+        <span><i class="bar-path"></i>方向 / 路径模块学分</span>
+      </div>
+      <div class="bars" id="bars" style="margin-top:10px"></div>
+      <p class="cmp-note">注：学院统一开设的模块（如数学 MTH、编程 SOE、工程素养 PSP 等）也计入必修学分，因此各专业必修学分普遍在 60–100 之间；对比时可重点关注选修学分占比与 Stage 4 的方向选择空间。</p>
+    </section>
+
+    <!-- ===== 04 公共课矩阵 ===== -->
+    <section class="cmp-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+      <p class="tab-desc">选择学年阶段，查看该阶段中<b>至少被两个工学专业开设</b>的课程（同名课程归并为一门），以及每个专业的修读情况（● 深蓝 = 专业必修，● 古铜 = 专业选修，· = 未开设）。按开设专业数从多到少排序。</p>
+      <div class="toolbar-inline" style="margin-bottom:14px">
+        <div class="seg" id="mxStage" role="group" aria-label="选择学年阶段">
+          <button type="button" data-stage="2" aria-pressed="true">Stage 2</button>
+          <button type="button" data-stage="3" aria-pressed="false">Stage 3</button>
+          <button type="button" data-stage="4" aria-pressed="false">Stage 4</button>
+        </div>
+        <span class="cell-hint" id="mxHint"></span>
+      </div>
+      <div class="mx-scroll" id="mxWrap"></div>
+      <p class="cmp-note">只列出在该阶段被至少 2 个工学专业开设的模块；各专业完全独有的模块请见「专业专属课」。</p>
+    </section>
+
+    <!-- ===== 05 专属课 ===== -->
+    <section class="cmp-panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+      <p class="tab-desc">「专属课」= 在 19 个工学专业中<b>仅出现在这一个专业</b>的课程（按英文名称归并同名课程后统计，含必修与选修，已排除 CLT 等替代模块）。专属课越多，专业方向越独特。</p>
+      <div class="uniq-grid" id="uniqGrid"></div>
+      <p class="cmp-note">注：同名课程在不同专业可能使用不同代码（如 FYP 各专业代码不同），已按同一门课统计；同一门课在不同专业也可能分别算作必修 / 选修。这里只按课程名称归并后统计，用于快速识别专业特色，不代表课程内容的全部差异。</p>
+    </section>
+  </div>
+
+  <div style="height:48px"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>西浦本科专业图鉴</h4>
+        <p>基于西交利物浦大学 2026–27 学年本科培养方案（Programme Specification）与 Stage 1 Curriculum 整理，用于专业选择与课程对照参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="majors.html">专业总览</a></li>
+          <li><a href="about.html">关于与源文件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据说明</h4>
+        <ul>
+          <li>工学 = 授予 BEng 学位的 19 个专业</li>
+          <li>课程数据取自培养方案 H / I 节</li>
+          <li>以 PDF 原件为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>XJTLU Major Atlas · 非官方整理网站</span>
+      <span>来源：Xi'an Jiaotong-Liverpool University Programme Specifications</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/programmes.js?v=20261217h"></script>
+<script src="assets/js/app.js?v=20261217h"></script>
+<script>
+(function () {
+  var A = window.Atlas, esc = A.esc, ic = A.icon;
+  var ORDER = ['UEEA','UEST','UTEL','UMRS','UCST','UDMT','UAIT-SIP','UAIT-TC','UDSB','UINT','UMSE','UIME','URBE','UMTS','UARC','UCEN-CEE','UCEN-IAEM','UIDS','UUPD'];
+  var ENG = ORDER.map(function (c) { return A.byCode(c); }).filter(Boolean);
+  var MAX = 4;
+
+  function isAlt(m) { return m.code.indexOf('/') >= 0 || /^CLT/.test(m.code); }
+  // 同名课程归并后的唯一键：代码相同或英文名称相同（归一化后）即视为同一门
+  function keyOf(m) { return m.key || m.code; }
+  function stageOf(p) {
+    var out = [];
+    p.stages.forEach(function (s) { if (s.stage >= 2) out.push(s); });
+    return out;
+  }
+  function codesAll(p, includeAlt) {
+    var set = {};
+    stageOf(p).forEach(function (s) {
+      s.modules.forEach(function (m) { if (includeAlt || !isAlt(m)) set[keyOf(m)] = m; });
+    });
+    return set;
+  }
+  function codesStage(p, stage) {
+    var set = {};
+    var st = stageOf(p).filter(function (s) { return s.stage === stage; })[0];
+    if (st) st.modules.forEach(function (m) { if (!isAlt(m)) set[keyOf(m)] = m; });
+    return set;
+  }
+  function keys(o) { return Object.keys(o); }
+  function inter(a, b) { return keys(a).filter(function (k) { return b[k]; }); }
+  function semGroup(sem) {
+    var s = String(sem || '').toLowerCase();
+    if (s.indexOf('and') >= 0 || s.indexOf(',') >= 0 || s.indexOf('&') >= 0) return 'year';
+    if (s.indexOf('1') >= 0) return 's1';
+    if (s.indexOf('2') >= 0) return 's2';
+    return 'other';
+  }
+  var SEM_LABEL = { s1: 'Semester 1 · 第一学期', s2: 'Semester 2 · 第二学期', year: '全年 · Semester 1 & 2', other: '其他' };
+  var SEM_ORDER = ['s1', 's2', 'year', 'other'];
+  var STAGE_NAME = { 2: 'Stage 2 · 第二学年', 3: 'Stage 3 · 第三学年', 4: 'Stage 4 · 第四学年' };
+
+  // ---------- KPI ----------
+  var codeCount = {};
+  ENG.forEach(function (p) { keys(codesAll(p)).forEach(function (k) { codeCount[k] = (codeCount[k] || 0) + 1; }); });
+  var sharedGlobal = keys(codeCount).filter(function (k) { return codeCount[k] >= 2; });
+  var totalCodes = keys(codeCount).length;
+  var topPair = null;
+  for (var i = 0; i < ENG.length; i++) for (var j = i + 1; j < ENG.length; j++) {
+    var n = inter(codesAll(ENG[i]), codesAll(ENG[j])).length;
+    if (!topPair || n > topPair.n) topPair = { a: ENG[i], b: ENG[j], n: n };
+  }
+  document.getElementById('kpiShared').innerHTML = sharedGlobal.length + '<small>门被 ≥2 专业共享</small>';
+  document.getElementById('kpiTop').innerHTML = topPair.n + '<small>门 · ' + esc(topPair.a.code + ' × ' + topPair.b.code) + '</small>';
+  document.getElementById('kpiTotal').innerHTML = totalCodes + '<small>门（同名归并）</small>';
+
+  // ---------- Tabs ----------
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.cmp-tab'));
+  function activate(idx, focus) {
+    tabs.forEach(function (t, i) {
+      var on = i === idx;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById('panel-' + (i + 1)).hidden = !on;
+    });
+    if (focus) tabs[idx].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { activate(i); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); activate((i + 1) % tabs.length, true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); activate((i - 1 + tabs.length) % tabs.length, true); }
+    });
+  });
+
+  // ---------- 01 并排课程表 ----------
+  var sel = (A.qs('majors') || '').split(',').map(function (s) { return s.trim().toUpperCase(); }).filter(function (c) { return ORDER.indexOf(c) >= 0; });
+  sel = sel.filter(function (c, i, arr) { return arr.indexOf(c) === i; }).slice(0, MAX);
+  if (!sel.length) sel = ['UEEA', 'UCST', 'UMRS', 'UMSE'];
+
+  function renderPicker() {
+    document.getElementById('picker').innerHTML = ENG.map(function (p) {
+      var on = sel.indexOf(p.code) >= 0;
+      var dis = !on && sel.length >= MAX;
+      return '<button type="button" class="pick" data-code="' + p.code + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (dis ? ' disabled' : '') + '>' +
+        '<span class="swatch"></span><span class="pk-code">' + p.code + '</span><span>' + esc(p.cn) + '</span></button>';
+    }).join('');
+  }
+
+  function renderSBS() {
+    var onlyCommon = document.getElementById('onlyCommon').checked;
+    var hideAlt = document.getElementById('hideAlt').checked;
+    var wrap = document.getElementById('sbsWrap');
+    var cols = sel.map(function (c) { return A.byCode(c); });
+
+    // 每门课程（同名归并后的 key）出现在所选几个专业中——只统计当前所选专业
+    var inProg = {};
+    cols.forEach(function (p) {
+      var ks = {};
+      stageOf(p).forEach(function (st) {
+        st.modules.forEach(function (m) { if (!isAlt(m)) ks[keyOf(m)] = 1; });
+      });
+      Object.keys(ks).forEach(function (k) { inProg[k] = (inProg[k] || 0) + 1; });
+    });
+    var commonTotal = 0;
+    if (cols.length > 1) Object.keys(inProg).forEach(function (k) { if (inProg[k] === cols.length) commonTotal++; });
+
+    var html = cols.map(function (p) {
+      var comp = 0, opt = 0;
+      var body = '';
+      stageOf(p).forEach(function (st) {
+        var groups = { s1: [], s2: [], year: [], other: [] };
+        st.modules.forEach(function (m) {
+          if (hideAlt && isAlt(m)) return;
+          var isCommon = cols.length > 1 && !isAlt(m) && inProg[keyOf(m)] === cols.length;
+          if (onlyCommon && !isCommon) return;
+          if (!isAlt(m)) { if (m.gtype === 'optional') opt += m.credits || 0; else comp += m.credits || 0; }
+          groups[semGroup(m.semester)].push({ m: m, common: isCommon });
+        });
+        var stageHtml = '';
+        SEM_ORDER.forEach(function (sg) {
+          if (!groups[sg].length) return;
+          stageHtml += '<div><div class="sem-label">' + SEM_LABEL[sg] + '<span class="cnt">' + groups[sg].length + ' 门</span></div>' +
+            groups[sg].map(function (x) {
+              var m = x.m;
+              var isOpt = m.gtype === 'optional';
+              var cls = 'mod-card' + (x.common ? ' is-common' : '');
+              var badges = '<span class="mini ' + (isOpt ? 'mini--opt' : 'mini--comp') + '">' + (isOpt ? '专业选修' : '专业必修') + '</span>';
+              if (x.common) badges += '<span class="mini mini--common">所选 ' + cols.length + ' 专业共有</span>';
+              return '<div class="' + cls + '"><div class="mc-line1"><span class="c">' + esc(m.code) + '</span><span class="cr">' + (m.credits != null ? m.credits : '—') + ' cr</span></div>' +
+                '<div class="t">' + esc(m.title) + '</div>' + (m.zh ? '<div class="zh">' + esc(m.zh) + '</div>' : '') + '<div class="meta">' + badges + '</div></div>';
+            }).join('') + '</div>';
+        });
+        if (stageHtml) body += '<div><div class="sem-label" style="color:var(--navy);font-size:12.5px;font-weight:700;margin-bottom:8px">' + STAGE_NAME[st.stage] + '</div>' + stageHtml + '</div>';
+      });
+      if (!body) body = '<div class="sbs-empty">' + (onlyCommon && cols.length < 2 ? '请再选择至少一个专业，才能筛选出共有课程。' : '该专业没有符合条件的课程。') + '</div>';
+      return '<div class="sbs-col">' +
+        '<div class="sbs-col-head"><div class="c">' + p.code + '</div><h3>' + esc(p.cn) + '</h3><div class="s">' + esc(p.school_cn) + ' · ' + esc(p.degree) + '</div></div>' +
+        '<div class="sbs-col-body">' +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip" style="height:26px;font-size:11.5px">专业必修 ' + comp + ' 学分</span><span class="chip chip--accent" style="height:26px;font-size:11.5px">专业选修 ' + opt + ' 学分</span></div>' +
+          body +
+        '</div></div>';
+    }).join('');
+
+    var sbs = document.getElementById('sbs');
+    sbs.style.gridTemplateColumns = 'repeat(' + cols.length + ', minmax(255px, 1fr))';
+    sbs.style.setProperty('--sbs-min', (cols.length * 255) + 'px');
+    sbs.innerHTML = html;
+    wrap.style.display = 'block';
+    var hint;
+    if (cols.length < 2) hint = '已选 1 个专业 · 至少选择 2 个专业后才会标出共有课程';
+    else if (commonTotal) hint = '已选 ' + cols.length + ' 个专业 · 这 ' + cols.length + ' 个专业共有 ' + commonTotal + ' 门课程（古铜色标出）';
+    else hint = '已选 ' + cols.length + ' 个专业 · 这 ' + cols.length + ' 个专业之间没有同名课程';
+    document.getElementById('sbsHint').textContent = hint;
+    var url = 'compare.html?majors=' + encodeURIComponent(sel.join(','));
+    if (history.replaceState) history.replaceState(null, '', url);
+  }
+
+  document.getElementById('picker').addEventListener('click', function (e) {
+    var b = e.target.closest('.pick'); if (!b) return;
+    var c = b.getAttribute('data-code');
+    var idx = sel.indexOf(c);
+    if (idx >= 0) { if (sel.length > 1) sel.splice(idx, 1); }
+    else if (sel.length < MAX) sel.push(c);
+    renderPicker(); renderSBS();
+  });
+  document.getElementById('onlyCommon').addEventListener('change', renderSBS);
+  document.getElementById('hideAlt').addEventListener('change', renderSBS);
+
+  // ---------- 02 热力图 ----------
+  var maxShared = topPair.n;
+  function heatColor(n) {
+    var t = maxShared ? n / maxShared : 0;
+    // white -> navy blend
+    var stops = [[248,250,252],[219,230,242],[154,182,211],[63,105,148],[30,58,95]];
+    var x = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(x)), f = x - i;
+    var c = stops[i].map(function (v, k) { return Math.round(v + (stops[i + 1][k] - v) * f); });
+    return 'rgb(' + c.join(',') + ')';
+  }
+  function renderHeat() {
+    var h = '<table class="heat"><thead><tr><th></th>' + ENG.map(function (p) { return '<th title="' + esc(p.cn) + '">' + p.code + '</th>'; }).join('') + '</tr></thead><tbody>';
+    ENG.forEach(function (a) {
+      h += '<tr><th title="' + esc(a.cn) + '">' + a.code + ' ' + esc(a.cn.length > 10 ? a.cn.slice(0, 9) + '…' : a.cn) + '</th>';
+      ENG.forEach(function (b) {
+        if (a.code === b.code) { h += '<td class="diag" title="' + esc(a.code) + '">—</td>'; return; }
+        var n = inter(codesAll(a), codesAll(b)).length;
+        var u = codesAll(a); keys(codesAll(b)).forEach(function (k) { u[k] = 1; });
+        var jac = Math.round(n / keys(u).length * 100);
+        var dark = n / maxShared > 0.58;
+        h += '<td data-a="' + a.code + '" data-b="' + b.code + '" style="background:' + heatColor(n) + ';color:' + (dark ? '#fff' : '#0F172A') + '" title="' + esc(a.cn + ' × ' + b.cn + '：共享 ' + n + ' 门，Jaccard ' + jac + '%') + '">' + n + '</td>';
+      });
+      h += '</tr>';
+    });
+    h += '</tbody></table>';
+    h += '<div class="heat-scale"><span>少</span><div class="bar">' + [0.05, 0.3, 0.55, 0.8, 1].map(function (t) { return '<i style="background:' + heatColor(t * maxShared) + '"></i>'; }).join('') + '</div><span>多（最多 ' + maxShared + ' 门）</span></div>';
+    document.getElementById('heatWrap').innerHTML = h;
+  }
+  document.getElementById('heatWrap').addEventListener('click', function (e) {
+    var td = e.target.closest('td[data-a]'); if (!td) return;
+    sel = [td.getAttribute('data-a'), td.getAttribute('data-b')];
+    renderPicker(); renderSBS(); activate(0);
+    window.scrollTo({ top: document.querySelector('.cmp-tabs').offsetTop - 70, behavior: 'smooth' });
+  });
+
+  // ---------- 03 学分结构 ----------
+  function barData(p) {
+    var comp = 0, opt = 0, path = 0;
+    stageOf(p).forEach(function (st) {
+      st.modules.forEach(function (m) {
+        if (isAlt(m)) return;
+        var c = m.credits || 0;
+        if (m.gtype === 'optional') opt += c; else if (m.gtype === 'pathway') path += c; else comp += c;
+      });
+    });
+    return { comp: comp, opt: opt, path: path, total: comp + opt + path };
+  }
+  function renderBars() {
+    var rows = ENG.map(function (p) { return { p: p, d: barData(p) }; });
+    var maxT = Math.max.apply(null, rows.map(function (r) { return r.d.total; })) || 1;
+    document.getElementById('bars').innerHTML = rows.map(function (r) {
+      var w1 = r.d.comp / maxT * 100, w2 = r.d.opt / maxT * 100, w3 = r.d.path / maxT * 100;
+      return '<div class="bar-row"><div class="bar-name"><a href="major.html?code=' + r.p.code + '" style="color:inherit">' + esc(r.p.cn) + '</a><small>' + r.p.code + ' · ' + esc(r.p.school_short) + '</small></div>' +
+        '<div class="bar-track" title="必修 ' + r.d.comp + ' · 选修 ' + r.d.opt + ' · 方向 ' + r.d.path + ' 学分">' +
+          '<i class="bar-comp" style="width:' + w1 + '%"></i><i class="bar-opt" style="width:' + w2 + '%"></i>' + (r.d.path ? '<i class="bar-path" style="width:' + w3 + '%"></i>' : '') + '</div>' +
+        '<div class="bar-val">' + r.d.comp + ' / ' + r.d.opt + (r.d.path ? ' / ' + r.d.path : '') + ' 学分</div></div>';
+    }).join('');
+  }
+
+  // ---------- 04 公共课矩阵 ----------
+  var mxStage = 2;
+  function renderMatrix() {
+    var mods = {};
+    ENG.forEach(function (p) {
+      var set = codesStage(p, mxStage);
+      keys(set).forEach(function (k) {
+        if (!mods[k]) mods[k] = { m: set[k], who: {} };
+        mods[k].who[p.code] = set[k].gtype;
+      });
+    });
+    var rows = keys(mods).filter(function (k) { return keys(mods[k].who).length >= 2; });
+    rows.sort(function (a, b) { return keys(mods[b].who).length - keys(mods[a].who).length || a.localeCompare(b); });
+    document.getElementById('mxHint').textContent = 'Stage ' + mxStage + '：' + rows.length + ' 门共享模块';
+    var h = '<table class="mx"><thead><tr><th>模块（代码 · 课程）</th>' + ENG.map(function (p) { return '<th title="' + esc(p.cn) + '">' + p.code + '</th>'; }).join('') + '</tr></thead><tbody>';
+    rows.forEach(function (k) {
+      var mm = mods[k].m, cnt = keys(mods[k].who).length;
+      var codeList = {};
+      ENG.forEach(function (p) { var q = codesStage(p, mxStage)[k]; if (q) codeList[q.code] = 1; });
+      var codesTxt = keys(codeList).join(' / ');
+      h += '<tr><th><div><span class="c">' + esc(codesTxt) + '</span>' + esc(mm.title) + '</div>' +
+        (mm.zh ? '<div class="mx-zh">' + esc(mm.zh) + '</div>' : '') +
+        '<div class="muted" style="font-weight:400;font-size:11px">' + (mm.credits != null ? mm.credits : '—') + ' cr · ' + cnt + ' 个专业</div></th>';
+      ENG.forEach(function (p) {
+        var g = mods[k].who[p.code];
+        if (!g) h += '<td class="no" title="未开设"></td>';
+        else h += '<td class="yes' + (g === 'optional' ? ' opt' : '') + '" title="' + esc(p.cn + '：' + (g === 'optional' ? '选修' : g === 'pathway' ? '方向模块' : '必修')) + '"></td>';
+      });
+      h += '</tr>';
+    });
+    h += '</tbody></table>';
+    document.getElementById('mxWrap').innerHTML = h;
+  }
+  document.getElementById('mxStage').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-stage]'); if (!b) return;
+    mxStage = parseInt(b.getAttribute('data-stage'), 10);
+    this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    renderMatrix();
+  });
+
+  // ---------- 05 专属课 ----------
+  function renderUnique() {
+    var perMajor = {};
+    ENG.forEach(function (p) { perMajor[p.code] = keys(codesAll(p)).filter(function (k) { return codeCount[k] === 1; }); });
+    var sorted = ENG.slice().sort(function (a, b) { return perMajor[b.code].length - perMajor[a.code].length; });
+    document.getElementById('uniqGrid').innerHTML = sorted.map(function (p) {
+      var codes = perMajor[p.code];
+      var modMap = codesAll(p);
+      var items = codes.slice(0, 8).map(function (k) { var mm = modMap[k]; return '<li><code>' + esc(mm.code) + '</code><span>' + esc(mm.title) + (mm.zh ? '<em class="zh">' + esc(mm.zh) + '</em>' : '') + '</span></li>'; }).join('');
+      if (codes.length > 8) items += '<li><span class="muted">… 另有 ' + (codes.length - 8) + ' 门，见专业详情页</span></li>';
+      if (!codes.length) items = '<li><span class="muted">该专业没有仅在本专业出现的模块代码。</span></li>';
+      return '<div class="uniq-card"><h4><a href="major.html?code=' + p.code + '" style="color:inherit">' + esc(p.cn) + '</a><span class="n">' + p.code + ' · ' + codes.length + ' 门专属</span></h4><ul>' + items + '</ul></div>';
+    }).join('');
+  }
+
+  renderPicker(); renderSBS(); renderHeat(); renderBars(); renderMatrix(); renderUnique();
+})();
+</script>
+</body>
+</html>
