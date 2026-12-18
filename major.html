@@ -137,12 +137,25 @@
     return '<div class="mod-list-m">' + html + '</div>';
   }
 
+  function uniqCount(stage) {
+    var seen = {};
+    (stage.modules || []).forEach(function (m) { if (m.code) seen[m.code] = 1; });
+    return Object.keys(seen).length;
+  }
+  function stageCount(stage) {
+    var n = (stage.modules || []).length, u = uniqCount(stage);
+    return n + ' 门模块' + (u < n ? '（按方向去重后 ' + u + ' 门）' : '');
+  }
+
+  function allRows(p) {
+    return (p.stages || []).reduce(function (a, st) { return a + (st.modules || []).length; }, 0);
+  }
   var stagesHtml = p.stages.map(function (st) {
     var t = stageTitle(st);
     var notes = (st.notes || []).map(function (n) { return '<div class="stage-note">' + ic('info') + ' ' + esc(n) + '</div>'; }).join('');
     return '<div class="stage-block">' +
       '<div class="stage-head"><div><h3>' + esc(t.main) + '</h3><div class="stage-en">' + esc(t.sub) + '</div></div>' +
-      '<span class="stage-stat">' + st.modules.length + ' 门模块</span></div>' +
+      '<span class="stage-stat">' + stageCount(st) + '</span></div>' +
       '<div class="table-wrap"><table class="mod"><thead><tr><th>模块代码</th><th>课程名称（英文 / 中文）</th><th>学分</th><th>学期</th><th>先修要求</th></tr></thead><tbody>' +
       moduleRows(st) + '</tbody></table></div>' + moduleCards(st) + notes +
       '</div>';
@@ -263,7 +276,7 @@
             '<div class="fact"><dt>西浦学位</dt><dd>' + esc(p.award) + '</dd></div>' +
             '<div class="fact"><dt>利物浦学位</dt><dd>' + esc(p.uol_award) + '</dd></div>' +
             '<div class="fact"><dt>专业认证</dt><dd>' + esc(p.accreditation || '—') + '</dd></div>' +
-            '<div class="fact"><dt>课程规模</dt><dd>Stage 2–4 共 ' + p.stats.modules + ' 门模块</dd></div>' +
+            '<div class="fact"><dt>课程规模</dt><dd>Stage 2–4 共 ' + p.stats.modules + ' 门模块' + (allRows(p) > p.stats.modules ? '（去重后；分方向共 ' + allRows(p) + ' 行）' : '') + '</dd></div>' +
           '</dl>' +
         '</aside>' +
       '</div>' +
