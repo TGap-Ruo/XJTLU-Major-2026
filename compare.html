@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>工科课程表对比 · 西浦本科专业图鉴</title>
 <meta name="description" content="西交利物浦大学 19 个工学 BEng 专业的课程表并排对比：共享课程热力图、学分结构、公共课矩阵与专业专属课。">
-<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 <style>
   .sbs-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
   .sbs{min-width:min(100%, var(--sbs-min, 760px))}
@@ -68,11 +68,15 @@
 
     <!-- ===== 01 并排课程表 ===== -->
     <section class="cmp-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
-      <div class="picker-bar">
+      <div class="picker-bar" id="pickerBar">
         <div class="picker-head">
-          <h2>选择要对比的专业（最多 4 个）</h2>
-          <span class="hint">点击专业加入 / 移出对比 · 卡片按开课学期排列</span>
+          <div>
+            <h2>选择要对比的专业（最多 4 个）</h2>
+            <span class="hint">点击专业加入 / 移出对比 · 卡片按开课学期排列</span>
+          </div>
+          <button class="picker-toggle" type="button" id="pickerToggle" aria-expanded="false" aria-controls="picker">修改专业</button>
         </div>
+        <div class="picker-summary" id="pickerSummary"></div>
         <div class="picker-list" id="picker"></div>
       </div>
       <div class="sbs-tools">
@@ -85,6 +89,7 @@
         <span><i class="lg-comp"></i>专业必修</span>
         <span><i class="lg-opt"></i>专业选修</span>
       </div>
+      <div class="sbs-nav" id="sbsNav" aria-label="快速跳到专业"></div>
       <div class="sbs-wrap" id="sbsWrap">
         <div class="sbs" id="sbs" style="--sbs-min: 760px"></div>
       </div>
@@ -167,8 +172,8 @@
   </div>
 </footer>
 
-<script src="data/programmes.js?v=20261217h"></script>
-<script src="assets/js/app.js?v=20261217h"></script>
+<script src="data/programmes.js?v=20261218c"></script>
+<script src="assets/js/app.js?v=20261218c"></script>
 <script>
 (function () {
   var A = window.Atlas, esc = A.esc, ic = A.icon;
@@ -255,6 +260,13 @@
       return '<button type="button" class="pick" data-code="' + p.code + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (dis ? ' disabled' : '') + '>' +
         '<span class="swatch"></span><span class="pk-code">' + p.code + '</span><span>' + esc(p.cn) + '</span></button>';
     }).join('');
+    var summary = document.getElementById('pickerSummary');
+    if (summary) {
+      summary.innerHTML = sel.map(function (c) {
+        var p = A.byCode(c);
+        return '<span class="psel"><span class="swatch"></span><b>' + c + '</b>' + (p ? esc(p.cn) : '') + '</span>';
+      }).join('');
+    }
   }
 
   function renderSBS() {
@@ -304,7 +316,7 @@
         if (stageHtml) body += '<div><div class="sem-label" style="color:var(--navy);font-size:12.5px;font-weight:700;margin-bottom:8px">' + STAGE_NAME[st.stage] + '</div>' + stageHtml + '</div>';
       });
       if (!body) body = '<div class="sbs-empty">' + (onlyCommon && cols.length < 2 ? '请再选择至少一个专业，才能筛选出共有课程。' : '该专业没有符合条件的课程。') + '</div>';
-      return '<div class="sbs-col">' +
+      return '<div class="sbs-col" id="col-' + p.code + '">' +
         '<div class="sbs-col-head"><div class="c">' + p.code + '</div><h3>' + esc(p.cn) + '</h3><div class="s">' + esc(p.school_cn) + ' · ' + esc(p.degree) + '</div></div>' +
         '<div class="sbs-col-body">' +
           '<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip" style="height:26px;font-size:11.5px">专业必修 ' + comp + ' 学分</span><span class="chip chip--accent" style="height:26px;font-size:11.5px">专业选修 ' + opt + ' 学分</span></div>' +
@@ -316,6 +328,8 @@
     sbs.style.gridTemplateColumns = 'repeat(' + cols.length + ', minmax(255px, 1fr))';
     sbs.style.setProperty('--sbs-min', (cols.length * 255) + 'px');
     sbs.innerHTML = html;
+    var nav = document.getElementById('sbsNav');
+    if (nav) nav.innerHTML = cols.map(function (p) { return '<a href="#col-' + p.code + '"><b>' + p.code + '</b>' + esc(p.cn) + '</a>'; }).join('');
     wrap.style.display = 'block';
     var hint;
     if (cols.length < 2) hint = '已选 1 个专业 · 至少选择 2 个专业后才会标出共有课程';
@@ -326,6 +340,16 @@
     if (history.replaceState) history.replaceState(null, '', url);
   }
 
+  var pickerToggle = document.getElementById('pickerToggle');
+  var pickerBar = document.getElementById('pickerBar');
+  if (pickerToggle && pickerBar) {
+    pickerToggle.addEventListener('click', function () {
+      var open = pickerBar.classList.toggle('is-open');
+      pickerToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      pickerToggle.textContent = open ? '收起' : '修改专业';
+      if (!open) pickerBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
   document.getElementById('picker').addEventListener('click', function (e) {
     var b = e.target.closest('.pick'); if (!b) return;
     var c = b.getAttribute('data-code');

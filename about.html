@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>关于与源文件 · 西浦本科专业图鉴</title>
 <meta name="description" content="数据来源、整理方法、60 份官方源文件清单与对照文档下载。">
-<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -39,7 +39,7 @@
 
   <section class="section section--tight">
     <div class="container">
-      <div class="grid" style="grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start">
+      <div class="about-grid">
         <div class="prose">
           <h2>数据来源</h2>
           <p>本站全部专业信息来自 <b>西交利物浦大学（XJTLU）本科培养方案（Undergraduate Programme Specification）</b>，文件由 SITS 生成，截止日期为 <b>2026 年 12 月 17 日</b>；大一课程要求来自《<b>Stage 1 Curriculum AY2026–2027</b>》。原文件共 60 份，全部随站托管，可在下方清单或各专业详情页查看、下载。</p>
@@ -112,6 +112,7 @@
         </div>
       </div>
       <div id="sourceList" class="doc-list"></div>
+      <button class="btn btn--ghost doc-more" id="docMore" type="button" aria-expanded="false">展开全部 60 份源文件</button>
     </div>
   </section>
 </main>
@@ -147,8 +148,8 @@
   </div>
 </footer>
 
-<script src="data/programmes.js?v=20261217h"></script>
-<script src="assets/js/app.js?v=20261217h"></script>
+<script src="data/programmes.js?v=20261218c"></script>
+<script src="assets/js/app.js?v=20261218c"></script>
 <script>
 (function () {
   var A = window.Atlas, esc = A.esc, ic = A.icon;
@@ -165,6 +166,17 @@
   html += '<a class="doc-item" href="files/Stage%201%20Curriculum%20AY2627.pdf" target="_blank" rel="noopener"><span>' + ic('file') + '</span><span class="nm"><b>Stage 1</b> · Stage 1 Curriculum AY2627.pdf</span><span class="dl">PDF ↗</span></a>';
   document.getElementById('sourceList').innerHTML = html;
   document.querySelectorAll('#sourceList .doc-item > span:first-child').forEach(function (s) { s.style.cssText = 'display:inline-flex;color:var(--accent-700);flex:none'; var sv = s.querySelector('svg'); if (sv) sv.style.cssText = 'width:16px;height:16px'; });
+
+  var docMore = document.getElementById('docMore');
+  if (docMore) {
+    docMore.addEventListener('click', function () {
+      var listEl = document.getElementById('sourceList');
+      var open = listEl.classList.toggle('is-open');
+      docMore.setAttribute('aria-expanded', open ? 'true' : 'false');
+      docMore.textContent = open ? '收起源文件清单' : '展开全部 60 份源文件';
+      if (!open && listEl.getBoundingClientRect().top < 0) listEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
 })();
 </script>
 </body>

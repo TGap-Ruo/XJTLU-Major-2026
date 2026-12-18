@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>专业总览 · 西浦本科专业图鉴</title>
 <meta name="description" content="按学院、学科门类与学位类型筛选西交利物浦大学 59 个本科专业，查看培养目标、课程结构与源文件。">
-<link rel="stylesheet" href="assets/css/style.css?v=20261218b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -44,7 +44,7 @@
         <label class="search-box">
           <span class="sr-only">搜索专业</span>
           <span id="searchIcon"></span>
-          <input id="q" type="search" placeholder="搜索：专业名 / 英文 / 代码 / 关键词，如 人工智能、UEEA、芯片" autocomplete="off">
+          <input id="q" type="search" placeholder="搜索专业名 / 英文 / 关键词" autocomplete="off">
         </label>
         <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel" aria-label="展开或收起筛选条件">
           <span class="filter-toggle-txt">筛选</span>
@@ -102,8 +102,8 @@
   </div>
 </footer>
 
-<script src="data/programmes.js?v=20261218a"></script>
-<script src="assets/js/app.js?v=20261218a"></script>
+<script src="data/programmes.js?v=20261218c"></script>
+<script src="assets/js/app.js?v=20261218c"></script>
 <script>
 (function () {
   var A = window.Atlas, esc = A.esc, ic = A.icon;
@@ -209,7 +209,7 @@
   });
 
   renderFilters(); render();
-  if (state.school) $q.placeholder = '当前已按「' + state.school + '」筛选，可继续搜索或重置';
+  if (state.school) $q.placeholder = '已按「' + state.school + '」筛选，可继续搜索';
 })();
 </script>
 </body>

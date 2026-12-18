@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>专业详情 · 西浦本科专业图鉴</title>
 <meta id="metaDesc" name="description" content="专业培养目标、课程结构、Stage 1 要求与官方源文件。">
-<link rel="stylesheet" href="assets/css/style.css?v=20261217h">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -64,8 +64,8 @@
   </div>
 </footer>
 
-<script src="data/programmes.js?v=20261217h"></script>
-<script src="assets/js/app.js?v=20261217h"></script>
+<script src="data/programmes.js?v=20261218c"></script>
+<script src="assets/js/app.js?v=20261218c"></script>
 <script>
 (function () {
   var A = window.Atlas, esc = A.esc, ic = A.icon;
@@ -109,6 +109,32 @@
     return html;
   }
 
+  function moduleCards(stage) {
+    var html = '', lastGroup = null;
+    stage.modules.forEach(function (m) {
+      if (m.group !== lastGroup) {
+        html += '<div class="mi-group">' + esc(m.group) + '</div>';
+        lastGroup = m.group;
+      }
+      var tags = '';
+      if (m.gtype === 'optional') tags += '<span class="tagline tag-elec">专业选修</span>';
+      else if (m.gtype === 'pathway') tags += '<span class="tagline tag-elec">方向选修</span>';
+      else tags += '<span class="tagline tag-comp">专业必修</span>';
+      if (m.degree === 'D3') tags += '<span class="tagline tag-d3" title="中英双学位均须通过">D3 双学位</span>';
+      else if (m.degree) tags += '<span class="tagline tag-deg" title="学位要求模块">' + esc(m.degree) + '</span>';
+      var meta = (m.credits != null ? m.credits : '—') + ' 学分';
+      if (m.semester) meta += ' · 学期 ' + esc(m.semester);
+      html += '<div class="mod-item">' +
+        '<div class="mi-head"><span class="mi-code">' + esc(m.code) + '</span><span class="mi-meta">' + meta + '</span></div>' +
+        '<div class="mi-title">' + esc(m.title) + '</div>' +
+        (m.zh ? '<div class="mi-zh">' + esc(m.zh) + '</div>' : '') +
+        '<div class="mi-tags">' + tags + '</div>' +
+        '<div class="mi-prereq"><b>先修：</b>' + (m.prereq ? esc(m.prereq) : '无') + '</div>' +
+        '</div>';
+    });
+    return '<div class="mod-list-m">' + html + '</div>';
+  }
+
   var stagesHtml = p.stages.map(function (st) {
     var t = stageTitle(st);
     var notes = (st.notes || []).map(function (n) { return '<div class="stage-note">' + ic('info') + ' ' + esc(n) + '</div>'; }).join('');
@@ -116,7 +142,7 @@
       '<div class="stage-head"><div><h3>' + esc(t.main) + '</h3><div class="stage-en">' + esc(t.sub) + '</div></div>' +
       '<span class="stage-stat">' + st.modules.length + ' 门模块</span></div>' +
       '<div class="table-wrap"><table class="mod"><thead><tr><th>模块代码</th><th>课程名称（英文 / 中文）</th><th>学分</th><th>学期</th><th>先修要求</th></tr></thead><tbody>' +
-      moduleRows(st) + '</tbody></table></div>' + notes +
+      moduleRows(st) + '</tbody></table></div>' + moduleCards(st) + notes +
       '</div>';
   }).join('');
 
