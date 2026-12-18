@@ -36,7 +36,7 @@ MAJORS = [
  {'code':'UDMT','cn':'数字媒体技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':1,'S':1,'R':0},
   'note':'编程、数据结构、数据库、网络、嵌入式齐全，另有 AI/图像处理/计算机视觉；共享大量电子核心课，但机械/控制几乎空白。适合 CS/HCI/多媒体/图形/转换型 CS。'},
  {'code':'UDSB','cn':'数据科学与大数据技术','school':'人工智能与先进技术学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':2,'E':0,'S':0,'R':0},
-  'note':'统计建模、数值方法、DSA、数据库/分布式、数据挖掘、ML/DL/NLP/强化学习覆盖强；但编程核心只有 C++ 一门，数学学分偏少（5 学分 AI 数学 + 2.5 数值方法）。'},
+  'note':'统计建模、数值方法、DSA、数据库/分布式、数据挖掘、ML/DL/NLP/强化学习覆盖强，选修另有模式识别与计算机视觉；但编程核心只有 C++ 一门，数学学分偏少（5 学分 AI 数学 + 2.5 数值方法）。'},
  {'code':'UMRS','cn':'机械电子工程','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':1,'E':2,'S':1,'R':2},
   'note':'机电一体化的“万金油”：数学 I/II + 优化、电子核心 47.5 学分、机械/机器人/控制 60 学分，另有 ML 与机器视觉；编程只有 C 与软件工程，缺独立 DSA/OS 课程。'},
  {'code':'UEST','cn':'电子科学与技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':2,'R':1,'I':2},
@@ -49,14 +49,14 @@ MAJORS = [
   'note':'通信/信号/电磁/光通信核心完整，数学 I–III；编程仅 C，嵌入式/网络基础有但无 DSA/OS，AI 弱。'},
  {'code':'UICS','cn':'信息与计算科学','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':0,'S':0,'R':0},
   'note':'课程表偏 CS：Java/OOP/软件工程、DSA、算法复杂度、OS、网络、数据库、安全、图形、AI/ML/大数据；数学仅离散数学与统计（1 门 5 学分），申请重数学项目需补微积分/线代。'},
- {'code':'URBE','cn':'机器人工程（智能机器人）','school':'智能机器人学院','campus':'太仓','profile':{'M':1,'P':2,'D':1,'A':1,'E':1,'S':0,'R':2},
-  'note':'机器人核心强：C/C++、ROS、DSA、机器人建模与控制、机电、移动机器人、机器视觉/深度学习；数学 7.5 学分偏少，电子仅 15 学分。'},
+ {'code':'URBE','cn':'机器人工程（智能机器人）','school':'智能机器人学院','campus':'太仓','profile':{'M':1,'P':2,'D':1,'A':2,'E':1,'S':0,'R':2},
+  'note':'机器人核心强：C/C++、ROS、机器人建模与控制、机电、移动机器人、微处理器与嵌入式；AI 侧有机器学习数学基础、计算机视觉与深度学习、NLP 与深度学习、生成式 AI 与 AI 控制选修。必修数学 7.5 学分、电子 17.5 学分（电路、电子电路、微处理器、PLC），无信号与通信课。'},
  {'code':'UIME','cn':'智能制造工程','school':'智能制造学院','campus':'太仓','profile':{'M':1,'P':0,'D':0,'A':1,'E':1,'S':0,'R':2},
-  'note':'机械/制造/机电/热流/传感器/工业系统强，含 AI 数据分析与 NLP/深度学习；编程仅 2.5 学分基础，无 DSA/OS，数学 5 学分。'},
+  'note':'机械/制造/机电/热流/传感器/工业系统强，含增材制造、AI 数据分析与 NLP/深度学习；编程仅 2.5 学分基础，无 DSA/OS，数学 5 学分。'},
  {'code':'UINT','cn':'物联网工程','school':'物联网学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':1,'E':1,'S':1,'R':1},
-  'note':'物联网系统栈：C/C++、DSA、网络、计算机体系/OS、无线传感网、IoT 安全、移动应用；电子/传感器/控制各有一组，数学 5 学分。'},
+  'note':'物联网系统栈：C/C++、DSA、网络、计算机体系/OS、无线传感网、IoT 安全、移动应用；电子/传感器/控制各有一组，另有 RF 工程与 RFID、嵌入式系统选修，数学 5 学分。'},
  {'code':'UMSE','cn':'微电子科学与工程','school':'芯片学院','campus':'太仓','profile':{'M':1,'P':1,'D':0,'A':0,'E':2,'S':0,'R':1,'I':2},
-  'note':'半导体/IC 最专：IC 设计制造、CMOS、模拟 IC、数字 VLSI/EDA、光子学、传感器；编程仅 C，CS 核心与 AI 基本空白，数学 5 学分。'},
+  'note':'半导体/IC 最专：IC 设计制造、CMOS、模拟 IC、数字 VLSI/EDA、光子学、传感器；选修含 RF 工程与电磁、连续与离散时间信号与系统、半导体存储器件。编程仅 C，CS 核心与 AI 基本空白，数学 5 学分。'},
 ]
 
 T = []
@@ -961,10 +961,10 @@ SUMMARIES = {
  'UCST': '标准 CS 路线：Oxford ACS（数学需补）、UCL/ICL CS 相关、爱丁堡 AI、港大 CS、港科大 IT/BDT/AI、CUHK CS、NUS/NTU DS、CMU ML（需数学+ML）、TUM Informatics（中国申者 GRE Q164）等；CS 转换项目（ICL/UCL/Bristol/USC-SE）不适用，应申常规 CS/AI。工程类 EEE/机器人/IC/机械匹配度低，仅 UCL RoboAI、曼大 Robotics 等可跨申但需补机械/控制。',
  'UTEL': '通信/信号最对口：ICL 通信与信号处理、NTU 通信/信号处理与 ML、港大/港科大/港中大/NUS/NTU/UEST 类 EEE/ECE、ETH ETIT、EPFL/TUD/KTH 电子与通信、USC/UMich/UPenn/CMU/UIUC/GT ECE。转 CS/AI/DS 需补编程、算法与统计；IC/微电子需补半导体/IC 设计；机械/制造跨度大。',
  'UICS': '课程表偏 CS：UCL/ICL/Bristol CS 转换不适用，主申港大 CS、港科大 IT/BDT、爱丁堡 AI/DS、NUS/NTU DS、UCL DSML、UCL RoboAI、TUM Informatics（受限）等；数学只有离散+统计一门 5 学分，Oxford ACS、CMU ML、ETH/EPFL/TUD CS、TUM Informatics 等重数学项目需补微积分/线代/概率并做好被条件录取的准备；EEE/IC/机械/机器人跨度大。',
- 'URBE': '机器人核心强：ICL/UCL 机器人与 AI、曼大/KCL/布里斯托/谢菲/港大/港科大/NUS/NTU/CMU/UPenn/UMich/GT/ETH/EPFL/KTH/TUM 机器人，以及 UCL/ICL/Bristol 转专业 CS、NTU 信号处理与 ML、NTU COMM、UEST/UMRS 类 ECE 都可申。数学 7.5 学分与电子 15 学分偏少，重数学/EE 的 ETH、CMU、Cambridge MLMI 等需补数学/电子；纯 IC/微电子、强机械制造（UIME/NTU SMM）跨度大。',
+ 'URBE': '机器人核心强：ICL/UCL 机器人与 AI、曼大/KCL/布里斯托/谢菲/港大/港科大/NUS/NTU/CMU/UPenn/UMich/GT/ETH/EPFL/KTH/TUM 机器人，以及 UCL/ICL/Bristol 转专业 CS、NTU 信号处理与 ML、UEST/UMRS 类 ECE 都可申。大三新增微处理器与嵌入式、动态系统，AI 侧有机器学习数学基础、CV/NLP 与生成式 AI 选修；必修数学 7.5 学分、无信号与通信课，ETH/CMU/Cambridge MLMI 等重数学或重信号项目仍需补课；纯 IC/微电子、强机械制造（UIME/NTU SMM）跨度大。',
  'UIME': '机械/制造/机电/热流/工业系统强：NUS/NTU/CUHK/ETH/UPenn 机械与智能制造、CUHK MAE、ETH ME、NUS/NTU ME 直接匹配；机器人/控制（曼大/KCL/谢菲/KTH/NTU Robotics、UCL RoboAI）可申但需补编程与电子；转 CS/AI/DS/EEE/IC 跨度大（编程仅 2.5 学分、数学 5 学分），布里斯托 Robotics（任意背景+编程证明）、华威 Applied AI、NEU Align、USC CS-SE 可作为有条件转码路线。',
  'UINT': '物联网系统栈（C/C++、DSA、网络、OS、无线传感网、IoT 安全）：CS/IT 方向（港科大 IT/BDT、港大 CS、爱丁堡 AI/DS、UCL DSML、NUS/NTU DS）较顺；EEE/ECE/通信/机器人（NTU COMM、港科大/港大 ECE、UCL RoboAI、NTU Robotics、谢菲/曼大）可申但需补信号/控制/数学；纯机械/IC 跨度大；数学 5 学分与统计/编程深度是主要短板。',
- 'UMSE': '半导体/IC 最专：ICL IC、港大微电子、NTU IC、港科大 ECE、UEST/UMRS 类 EEE/ECE、USC/UMich/UPenn/CMU/UIUC/GT ECE、ETH ETIT/EPFL/TUD EE 可申，但纯通信/信号（ICL COMM、NTU COMM/SPML）缺信号系统与通信课，不宜主申；转专业 CS（ICL/UCL/Bristol）、USC CS-SE、NEU Align 可作转码；AI/DS/机器人（机械向）跨度大（编程仅 C、无 CS/AI/信号）。',
+ 'UMSE': '半导体/IC 最专：ICL IC、港大微电子、NTU IC、港科大 ECE、UEST/UMRS 类 EEE/ECE、USC/UMich/UPenn/CMU/UIUC/GT ECE、ETH ETIT/EPFL/TUD EE 可申；纯通信/信号（ICL COMM、NTU COMM/SPML）仅有 2.5 学分信号系统选修、无通信课，需补课后才建议申；转专业 CS（ICL/UCL/Bristol）、USC CS-SE、NEU Align 可作转码；AI/DS/机器人（机械向）跨度大（编程仅 C、无 CS/AI/信号）。',
 }
 for m in MAJORS:
   m['summary'] = SUMMARIES[m['code']]

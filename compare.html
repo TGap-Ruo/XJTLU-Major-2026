@@ -48,9 +48,9 @@
     <div class="container">
       <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span>工科课程对比</span></nav>
       <h1>工学专业课程表 · 并排看</h1>
-      <p class="lead">把 19 个 BEng 工学专业（Stage 2–4）放在一起：并排课程表看具体开课学期，热力图看两两重合度，条形图看必修 / 选修学分，矩阵看高频公共课由谁开设。全部数据来自各专业培养方案的 Modular Structure 一节。</p>
+      <p class="lead">把 <span class="engN">19</span> 个 BEng 工学专业（Stage 2–4）放在一起：并排课程表看具体开课学期，热力图看两两重合度，条形图看必修 / 选修学分，矩阵看高频公共课由谁开设。全部数据来自各专业培养方案的 Modular Structure 一节。</p>
       <div class="kpi-strip" id="kpiStrip">
-        <div class="kpi"><div class="k">工学专业</div><div class="v">14<small>个 BEng</small></div></div>
+        <div class="kpi"><div class="k">工学专业</div><div class="v"><span class="engN">19</span><small>个 BEng</small></div></div>
         <div class="kpi"><div class="k">共享课程</div><div class="v" id="kpiShared">—<small>门</small></div></div>
         <div class="kpi"><div class="k">最高重合专业对</div><div class="v" id="kpiTop">—</div></div>
         <div class="kpi"><div class="k">Stage 2–4 模块总数</div><div class="v" id="kpiTotal">—<small>门</small></div></div>
@@ -106,7 +106,7 @@
 
     <!-- ===== 03 学分结构 ===== -->
     <section class="cmp-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
-      <p class="tab-desc">每个专业的 Stage 2–4 模块按培养方案标注分为<b>必修</b>与<b>选修</b>（已排除 CLT 中文语言等按学生背景替换的替代模块）。条形长度按 19 个专业中最高总学分等比缩放，右端数字为「必修 / 选修」学分。</p>
+      <p class="tab-desc">每个专业的 Stage 2–4 模块按培养方案标注分为<b>必修</b>与<b>选修</b>（已排除 CLT 中文语言等按学生背景替换的替代模块）。条形长度按 <span class="engN">19</span> 个专业中最高总学分等比缩放，右端数字为「必修 / 选修」学分。</p>
       <div class="bar-key" aria-hidden="true">
         <span><i class="bar-comp"></i>必修模块学分</span>
         <span><i class="bar-opt"></i>选修模块学分</span>
@@ -133,7 +133,7 @@
 
     <!-- ===== 05 专属课 ===== -->
     <section class="cmp-panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" hidden>
-      <p class="tab-desc">「专属课」= 在 19 个工学专业中<b>仅出现在这一个专业</b>的课程（按英文名称归并同名课程后统计，含必修与选修，已排除 CLT 等替代模块）。专属课越多，专业方向越独特。</p>
+      <p class="tab-desc">「专属课」= 在 <span class="engN">19</span> 个工学专业中<b>仅出现在这一个专业</b>的课程（按英文名称归并同名课程后统计，含必修与选修，已排除 CLT 等替代模块）。专属课越多，专业方向越独特。</p>
       <div class="uniq-grid" id="uniqGrid"></div>
       <p class="cmp-note">注：同名课程在不同专业可能使用不同代码（如 FYP 各专业代码不同），已按同一门课统计；同一门课在不同专业也可能分别算作必修 / 选修。这里只按课程名称归并后统计，用于快速识别专业特色，不代表课程内容的全部差异。</p>
     </section>
@@ -161,7 +161,7 @@
       <div>
         <h4>数据说明</h4>
         <ul>
-          <li>工学 = 授予 BEng 学位的 19 个专业</li>
+          <li>工学 = 授予 BEng 学位的 <span class="engN">19</span> 个专业</li>
           <li>课程数据取自培养方案 H / I 节</li>
           <li>以 PDF 原件为准</li>
         </ul>
@@ -227,6 +227,7 @@
     var n = inter(codesAll(ENG[i]), codesAll(ENG[j])).length;
     if (!topPair || n > topPair.n) topPair = { a: ENG[i], b: ENG[j], n: n };
   }
+  Array.prototype.forEach.call(document.querySelectorAll('.engN'), function (e) { e.textContent = ENG.length; });
   document.getElementById('kpiShared').innerHTML = sharedGlobal.length + '<small>门被 ≥2 专业共享</small>';
   document.getElementById('kpiTop').innerHTML = topPair.n + '<small>门 · ' + esc(topPair.a.code + ' × ' + topPair.b.code) + '</small>';
   document.getElementById('kpiTotal').innerHTML = totalCodes + '<small>门（同名归并）</small>';

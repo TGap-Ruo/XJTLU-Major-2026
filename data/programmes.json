@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "source": "XJTLU Programme Specifications (cut-off 17 Dec 2026) + Stage 1 Curriculum AY2026-27",
  "schools": [
   {
@@ -1412,7 +1412,7 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": false,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "人工智能创意与战略",
        "key": "ENT111TC"
@@ -1538,7 +1538,7 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Optional Modules Choose 1 from 3",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "optional",
        "zh": "战略情报",
        "key": "ENT105TC"
@@ -1552,7 +1552,7 @@
        "prereq": "DTS108TC OR SOE109TC",
        "semester": "2",
        "shared": false,
-       "group": "Optional Modules Choose 1 from 3",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "optional",
        "zh": "人工智能软件工程",
        "key": "ISA102TC"
@@ -1566,15 +1566,13 @@
        "prereq": "",
        "semester": "2",
        "shared": false,
-       "group": "Optional Modules Choose 1 from 3",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "optional",
        "zh": "智能用户交互",
        "key": "ISA103TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 9,
      "optional_count": 3,
      "compulsory_credits": 45.0,
@@ -1596,7 +1594,7 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": false,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "人工智能创业开发实验室",
        "key": "ENT211TC"
@@ -1670,6 +1668,118 @@
        "gtype": "compulsory",
        "zh": "模式识别与计算机视觉",
        "key": "ISA201TC"
+      },
+      {
+       "code": "ADS204TC",
+       "title": "Optimisation",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "DTS109TC OR ADS106TC",
+       "semester": "1",
+       "shared": false,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "最优化方法",
+       "key": "ADS204TC"
+      },
+      {
+       "code": "CSI205TC",
+       "title": "Networking and Distributed Computing",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "网络与分布式计算",
+       "key": "CSI205TC"
+      },
+      {
+       "code": "ISA202TC",
+       "title": "Multi-Agent Systems",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "1",
+       "shared": false,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "多智能体系统",
+       "key": "ISA202TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "行业准备度",
+       "key": "ENT208TC"
+      },
+      {
+       "code": "ISA203TC",
+       "title": "AI in Autonomous Vehicles",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "自动驾驶中的人工智能",
+       "key": "ISA203TC"
+      },
+      {
+       "code": "ISA204TC",
+       "title": "AI in Healthcare and Biomedical Engineering",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "医疗健康与生物医学工程中的人工智能",
+       "key": "ISA204TC"
+      },
+      {
+       "code": "ISA205TC",
+       "title": "AI in XR, Gaming and Entertainment Industry",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "人工智能在 XR、游戏与娱乐产业中的应用",
+       "key": "ISA205TC"
+      },
+      {
+       "code": "ISA206TC",
+       "title": "AI for Multimodal data",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D3",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "optional",
+       "zh": "多模态数据人工智能",
+       "key": "ISA206TC"
       }
      ],
      "notes": [],
@@ -1694,7 +1804,7 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": false,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "人工智能创业综合项目",
        "key": "ENT304TC"
@@ -1966,9 +2076,7 @@
        "key": "RBE309TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 5,
      "optional_count": 15,
      "compulsory_credits": 30.0,
@@ -1983,7 +2091,7 @@
     "seminar": "PSP003TC"
    },
    "stats": {
-    "modules": 38,
+    "modules": 46,
     "compulsory_credits": 105.0
    },
    "aims_en": "Artificial Intelligence (AI) is globally regarded as a rapidly advancing discipline and a strategically important industry. It represents key areas for research\nand industry improvement due to the increasing integration of Artificial Intelligence (AI) technologies in various sectors, including the deployment of\nintelligent systems, the Internet of Things, robotics, healthcare, etc.\nStudents who complete the BEng in Artificial Intelligence programme will not only have expertise in computer science and AI-related fields, including\nprogramming, machine learning, natural language processing and computer vision, but also know how to combine these tools to solve real-world problems\nacross various domains. To capture the breadth of the discipline and provide students with the greatest opportunity to study this fast-developing discipline,\nthe Schools of AIAC and SAT have joined forces to roll out a programme with two pathways: Advanced Industrial Artificial Intelligence - XJTLU\nEntrepreneur College (AIAI-XEC) and Intelligent Systems – XJTLU Suzhou Industrial Park (IS-SIP). \nA.1. BEng AI - Advanced Industrial Artificial Intelligence (AIAI-XEC) Pathway\nThe AIAI-XEC pathway is designed following the Syntegrative Education model, where students are able to work creatively in a project-based\nenvironment, mentored by academic staff as well as industrial mentors, and explore the links between theory and applications. The AIAI-XEC pathway\noffers a variety of interdisciplinary subjects with an emphasis on equipping students with the skills necessary to create value through the development and\napplication of AI technologies. Quantitative and qualitative topics will be combined to enable graduates to innovate and lead in an industrial context by\ndeveloping AI systems and solutions. Students will gain hands-on industrial experience (either on campus or with a local company) through internships and\na final-year project.\nFollowing the Syntegrative Education model, this programme aims to:\n•Provide a comprehensive introduction to the main areas of AI, including programming, machine learning, deep learning, natural language processing, and\ncomputer vision.\n•Equip students with broad industrial knowledge and experience, as well as the skills enabling them to analyze and solve real-world problems using AI\ntechnologies with consideration for ethical, environmental, and societal impacts, promoting sustainable development practices in industry.\n•Develop students’ ability to efficiently communicate AI-related concepts, ideas, problems, and solutions in English to both specialist and non-specialist\naudiences.\n•Prepare graduates to create value through inclusive AI solutions that address diverse societal needs, fostering equality, diversity, and inclusion across\napplications in industry and society.\n•Build an entrepreneurial mindset, crucial collaborative abilities, increasing employability, fostering market-ready expertise, and deepening commercial\nunderstanding.\nThis programme opens a wide range of career paths, allowing students to move on to graduate school in disciplines including AI, computer science,\nrobotics, cognitive science, finance, and management. Graduates can choose industrial career paths in AI-driven companies (IT, robotics, autonomous\nsystems, data science). They can also pursue careers in the public sector, including urban planning, health care, law enforcement, and government\nagencies.\nA.2. BEng AI - Intelligent Systems (IS-SIP) Pathway\nThis Intelligent Systems (IS-SIP) Pathway enables students to:\n•Demonstrate a working knowledge of electrical and electronic circuits and computer system/architect and the ability to implement AI solutions with such\nknowledge.\n•Demonstrate an understanding of mathematical principles of machine learning algorithms and the algorithms commonly used for intelligent systems.\n•Develop intelligence systems with AI technologies with consideration of ethics, environment, risks, societal and cultural impacts, and the principles of\nequality, diversity, and inclusion. \n•Apply knowledge to solve complex problems related to AI systems such as robot techniques, pattern recognition, data modelling and information retrieval\nwhile evaluating their impact on sustainability and inclusivity in various contexts.\nThe IS-SIP pathway provides an intellectually stimulating, rigorous, challenging and rewarding experience for the students on this pathway, together with\nexposure to the state-of-the-art algorithms and tools for developing AI systems.",
@@ -6886,7 +6994,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -6900,15 +7008,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 10,
      "optional_count": 0,
      "compulsory_credits": 50.0,
@@ -7004,6 +7110,76 @@
        "gtype": "compulsory",
        "zh": "CMOS 数字集成电路",
        "key": "EEE201"
+      },
+      {
+       "code": "MES211TC",
+       "title": "Semiconductor Memory Devices and Circuits",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "1",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "半导体存储器件与电路",
+       "key": "MES211TC"
+      },
+      {
+       "code": "MES208TC",
+       "title": "RF Engineering and Applied Electromagnetics",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "射频工程与应用电磁学",
+       "key": "MES208TC"
+      },
+      {
+       "code": "MES210TC",
+       "title": "Continuous and Discrete Time Signals and Systems",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "连续与离散时间信号与系统",
+       "key": "MES210TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
      "notes": [],
@@ -7168,15 +7344,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 2,
      "optional_count": 9,
      "compulsory_credits": 20.0,
@@ -7191,8 +7365,8 @@
     "seminar": "MES003TC"
    },
    "stats": {
-    "modules": 27,
-    "compulsory_credits": 95.0
+    "modules": 32,
+    "compulsory_credits": 105.0
    },
    "aims_en": "The Bachelor of Engineering in Microelectronics Science and Engineering with Contemporary Entrepreneurialism aims to educate the next generation of\ntechnical and entrepreneurial leaders in the fast-moving industry of microelectronics. The programme specializations/contents cover from design\nmethodology to layout automation, manufacturing, testing, and packaging. Syntegrative Education is adopted within the programme and integrates\ntechnical, industrial and management knowledge to educate future engineers and entrepreneurs with the global vision and the ability to lead development in\nindustry.\nFollowing the Syntegrative Education model, this programme aims to:\n• Provide knowledge and application experience of the scientific fundamental mechanism governing solid-state microelectronic devices and the related\napplication for integrated circuits.\n• Provide knowledge of the advanced technology of the specified process and devices.\n• Facilitate students in deep understanding of existing or emerging aspects of microelectronics, such as circuit design, materials, device engineering and\nfabrication processes.\n• Equip students with the investigation ability of advanced fabrication process and cutting-edge devices application.\n• Create and enhance the ability to be entrepreneurial leaders with the global vision and the ability to lead future development in industry.\n• Foster independent and critical thinking in the system integration, integrated circuit design, fabrication and the relevant applications\n• Develop managing and life-long learning skills.\n• Foster the creative attitudes and critical skills needed for collaborative learning and teamwork in and through practice.\nIntegral to this programme is the minor in Contemporary Entrepreneurialism, delivered by the Entrepreneurship and Enterprise Hub (EEH) and forming a\nkey element of the Syntegrative Education philosophy. It equips students with the ability to apply their technical skills from their major to real-world\ncontexts while building an entrepreneurial mindset, crucial collaborative abilities, increasing employability, fostering market-ready expertise, and deepening\ncommercial understanding. With a current world-wide shortage of graduates in this field, BEng Microelectronic Science graduates have multiple career\noptions within micro-electronic engineering and electrical engineering, with graduates being well equipped for employment with leading organisations.\nThrough the entrepreneur degree, the department also aims to produce graduates with wider transferable skills such as communication, team-working,\norganisational awareness, and project management, who are able to meet the needs of a wide spectrum of employers both within and outside the electronic\nsector.\nThe programme will also provide a sound foundation for further studies at Masters and PhD levels in microelectronics, and electronics related fields.",
    "prog2025": {
@@ -8556,7 +8730,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -8570,15 +8744,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 10,
      "optional_count": 0,
      "compulsory_credits": 50.0,
@@ -8688,6 +8860,48 @@
        "gtype": "optional",
        "zh": "并行计算基础",
        "key": "CSI204TC"
+      },
+      {
+       "code": "ISA201TC",
+       "title": "Pattern Recognition and Computer Vision",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "MTH008 OR MTH004 OR MTH014 OR MTH002 OR MTH007 OR MTH015 OR MTH017 OR MTH113TC",
+       "semester": "2",
+       "shared": true,
+       "group": "Optional Modules Students should choose one optional module for Semester-1 and one optional module for Semester-2.",
+       "gtype": "optional",
+       "zh": "模式识别与计算机视觉",
+       "key": "ISA201TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
      "notes": [],
@@ -8824,15 +9038,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 3,
      "optional_count": 6,
      "compulsory_credits": 25.0,
@@ -8847,8 +9059,8 @@
     "seminar": "PSP001, PSP003TC"
    },
    "stats": {
-    "modules": 26,
-    "compulsory_credits": 95.0
+    "modules": 29,
+    "compulsory_credits": 105.0
    },
    "aims_en": "Data science and big data technology are globally regarded as a rising discipline and a strategically important industry. They point to hotspot areas for\nresearch and industry improvement due to the large amount of data and trails left behind by today's huge number of mobile and social media users,\ndeployment of Artificial Intelligence, the Internet of Things and cloud computing.\nStudents who complete the BEng in Data Science and Big Data Technology programme will not only have expertise in computer science and statistics,\nincluding programming, machine learning, data acquisition and visualisation, statistical modelling, big data analytics and data mining, but also know how to\ncombine these tools to solve real world problems in physical science and engineering. The degree programme is designed following the Syntegrative\nEducation model, for which students are able to work creatively in a project-based environment, mentored by academic staff as well as industrial mentors,\nand explore the links between theory and applications.\nBEng in Data Science and Big Data Technology programme offers a variety of quantitative subjects with an emphasis on interdisciplinary skills.\nQuantitative topics will be combined to enable graduates to create value in an industrial context out of Big Data (through analysis and prediction). Hands-on\nindustrial experience (in an on-campus or local company) will be gained by the students through internships and a final-year project.\nFollowing Syntegrative Education model, this programme, aims to:\n• Provide a comprehensive introduction to the main areas of programming, data acquisition, management and visualisation, machine learning, statistical\nmodelling, and big data analytics.\n• Equip students with a broad industrial knowledge and experience, as well as skills enabling them to analyse and solve real-world problems using Big Data\ntechnology.\n• Equip students with the skills and ability to efficiently communicate statistical and industrial information, ideas, problems and solutions arising from data-\nintensive fields in English to both specialist and non-specialist audiences.\n• Pave the way for the graduates of this programme to become the leading experts in the data science and big data era.\nThis programme opens a wide range of career paths allowing the students to move on to graduate school in disciplines including data science, computer\nscience, engineering, life science, bioinformatics, finance and management. Graduates can choose industrial career paths in data-driven companies (IT,\nservices or manufacturing). They can also pursue careers in the public sector, including urban planning, health care, law enforcement and government\nagencies.\nIn addition to the major, students will also have the opportunity to take part in a minor in Contemporary Entrepreneurialism which aims to bring theoretical\nunderstanding as well as practical skills to handle different problems and opportunities related to business-driven innovation and entrepreneurship.",
    "prog2025": {
@@ -9600,7 +9812,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -9614,15 +9826,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 11,
      "optional_count": 0,
      "compulsory_credits": 50.0,
@@ -9704,6 +9914,48 @@
        "gtype": "compulsory",
        "zh": "面向客户的大规模定制与制造系统规划（海尔）",
        "key": "MFE206TC"
+      },
+      {
+       "code": "MFE208TC",
+       "title": "Additive Manufacturing",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Compulsory Modules",
+       "gtype": "compulsory",
+       "zh": "增材制造",
+       "key": "MFE208TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
      "notes": [],
@@ -9826,15 +10078,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 4,
      "optional_count": 4,
      "compulsory_credits": 30.0,
@@ -9849,8 +10099,8 @@
     "seminar": "MFE001TC"
    },
    "stats": {
-    "modules": 24,
-    "compulsory_credits": 105.0
+    "modules": 27,
+    "compulsory_credits": 120.0
    },
    "aims_en": "This programme aims at developing graduates competent in the fundamentals of Intelligent Manufacturing Engineering. School of Intelligent Manufacturing\nEcosystem, Taicang also aims to produce graduates with wider transferable skills (communication, team-working, organisational awareness, project\nmanagement etc.) to who are able to meet the needs of a wide spectrum of employers both within and outside the Manufacturing sector.\nFollowing Syntegrative Education model, this programme, aims to:\n• Develop an understanding at B.Eng. level of the fundamentals of Manufacturing Engineering;\n• Acquire knowledge and skills in IT/computing, electrical and electronic, mechanical and manufacturing;\n• Achieve transferable skills such as analysis, problem solving, communications, team-working and management, and entrepreneurship through\nprofessional practice;\n• Develop high level technical and communication skills in the presentation of critical creative and professional work;\n• Foster the creative attitude and critical skills for collaborative learning in and through practice. School of Intelligent Manufacturing Ecosystem, Taicang\nalso aims to provide an intellectually stimulating, rigorous, challenging and rewarding experience for the students on this programme along with an\nexposure to the state of the art tools used for developing manufacturing systems.\nThere is an expectation that students will progress through the language levels each year. Students will be expected to pass the language modules each year\nto be able to continue to study on this programme.\nIntegral to this programme is the minor in Contemporary Entrepreneurialism, delivered by the Entrepreneurship and Enterprise Hub (EEH) and forming a\nkey element of the Syntegrative Education philosophy. It equips students with the ability to apply their technical skills from their major to real-world\ncontexts while building an entrepreneurial mindset, crucial collaborative abilities, increasing employability, fostering market-ready expertise, and deepening\ncommercial understanding.",
    "prog2025": {
@@ -10250,7 +10500,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -10264,15 +10514,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 11,
      "optional_count": 0,
      "compulsory_credits": 50.0,
@@ -10368,9 +10616,109 @@
        "gtype": "compulsory",
        "zh": "智能机器人项目实践",
        "key": "RBE206TC"
+      },
+      {
+       "code": "RBE207TC",
+       "title": "Microprocessor and Embedded Computer System",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "IOT202TC AND RBE103TC",
+       "semester": "2",
+       "shared": false,
+       "group": "Compulsory Modules",
+       "gtype": "compulsory",
+       "zh": "微处理器与嵌入式计算机系统",
+       "key": "RBE207TC"
+      },
+      {
+       "code": "RBE211TC",
+       "title": "Dynamic Systems",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "RBE101TC AND MTH007",
+       "semester": "2",
+       "shared": false,
+       "group": "Compulsory Modules",
+       "gtype": "compulsory",
+       "zh": "动态系统",
+       "key": "RBE211TC"
+      },
+      {
+       "code": "MFE201TC",
+       "title": "Principle of Mechanical Design",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "机械设计原理",
+       "key": "MFE201TC"
+      },
+      {
+       "code": "RBE208TC",
+       "title": "Control Systems with AI: Theory and Practical Applications",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "RBE203TC",
+       "semester": "1",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "人工智能控制系统的理论与实践",
+       "key": "RBE208TC"
+      },
+      {
+       "code": "RBE210TC",
+       "title": "Mathematical Fundamentals of Machine Learning",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "RBE102TC",
+       "semester": "1",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "机器学习的数学基础",
+       "key": "RBE210TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
-     "notes": [],
+     "notes": [
+      "可选模块仅需从下列三门中选 1 门（5 学分）：MFE201TC / RBE208TC / RBE210TC；具体路径以学院公告为准。"
+     ],
      "compulsory_count": 6,
      "optional_count": 0,
      "compulsory_credits": 17.5,
@@ -10532,15 +10880,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 5,
      "optional_count": 6,
      "compulsory_credits": 30.0,
@@ -10555,8 +10901,8 @@
     "seminar": "RBE002TC"
    },
    "stats": {
-    "modules": 28,
-    "compulsory_credits": 97.5
+    "modules": 35,
+    "compulsory_credits": 115.0
    },
    "aims_en": "The BEng Intelligent Robotics Engineering programme at XJTLU is a new cutting-edge major for nowadays fast-growing demands from almost every\nsector of society. The programme is interdisciplinary which allows students to mix creative freedom and an understanding of theory and practice to enable\nthem to explore a range of creative technological approaches, directions, and roles to develop their own subject understanding and practice as a\npractitioner. Students will systematically learn and apply knowledge and technologies relevant to mechatronics, robotics and intelligent systems. More\nimportantly, this degree program is designed following the Syntegrative Education model, for which students are able to work creatively, in a project-based\nenvironment, mentored by industrial partners and explore link between theory learnt and the up to date industrial applications. Students will create, apply\ntheory and reflect upon the results in an academic framework. The programme will also equip the students with the research, analytical and creative skills\nspecifically to the disciplinary field of mechatronics, robotics and intelligent systems, as well as offering them an international outlook and proficient\nEnglish language skills.\nThe overall aims are to:\n• Familiarise students with a range of theoretical and methodological approaches to the study of technologies relevant to mechatronics, robotics and\nintelligent systems and their applications including both industrial and non-industrial fields.\n• Develop in students a critical approach to their own and others’ creative work.\n• Use theoretical understanding to inform practice and practice to inform theory.\n• Introduce students to the range of basic knowledge, learning methods and methodological practices appropriate to a number of areas essential to\nmechatronics, robotics and intelligent systems, e.g. mechanical engineering; electrical and electronics engineering; control engineering, scientific\ncomputing, artificial intelligence, machine learning (deep learning, reinforcement learning) and computer vision, etc.\n• Produce graduates with advanced and specialist skills in mechatronics, robotics and intelligent systems and any other field relevant.\n• Produce graduates with specific knowledge on mechatronics, robotics and intelligent systems, research and routines/processes within the relevant areas.\n• Produce graduates capable of independent thought, creative and questioning work in the context of R&D, system integration and application of\nmechatronics, robotics and intelligent systems and any other relevant.\n• Develop in students a high level of communication skills in the presentation of critical, creative and professional work.\n• Enable students to take responsibility for managing and evaluating their own learning.\n• Foster the creative attitudes and critical skills needed for collaborative learning in and through practice.\nIntegral to this programme is the minor in Contemporary Entrepreneurialism, delivered by the Entrepreneurship and Enterprise Hub (EEH) and forming a\nkey element of the Syntegrative Education philosophy. It equips students with the ability to apply their technical skills from their major to real-world\ncontexts while building an entrepreneurial mindset, crucial collaborative abilities, increasing employability, fostering market-ready expertise, and deepening\ncommercial understanding.",
    "prog2025": {
@@ -12614,7 +12960,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -12628,15 +12974,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 10,
      "optional_count": 0,
      "compulsory_credits": 50.0,
@@ -12760,6 +13104,62 @@
        "gtype": "compulsory",
        "zh": "面向物联网的机器学习",
        "key": "IOT215TC"
+      },
+      {
+       "code": "IOT213TC",
+       "title": "RF Engineering and RFID",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "1",
+       "shared": false,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "射频工程与 RFID",
+       "key": "IOT213TC"
+      },
+      {
+       "code": "IOT214TC",
+       "title": "Embedded Systems",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Optional Modules",
+       "gtype": "optional",
+       "zh": "嵌入式系统",
+       "key": "IOT214TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
      "notes": [],
@@ -12910,15 +13310,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 6,
      "optional_count": 4,
      "compulsory_credits": 37.5,
@@ -12933,8 +13331,8 @@
     "seminar": "IOT005TC"
    },
    "stats": {
-    "modules": 28,
-    "compulsory_credits": 115.0
+    "modules": 32,
+    "compulsory_credits": 125.0
    },
    "aims_en": "Following Syntegrative Education model, this programme, aims to:\n• Understand the knowledge of fundamental computer science and engineering, and electrical and electronic engineering as well as the ability to follow\nemerging technologies in defined aspects of the discipline, i.e. Internet of Things (IOT) and other relevant disciplines.\n• Achieve relevant knowledge and technical skills in mathematics, computer science, electronic engineering, design and management which are contributing\nto core professional competence in the field of IOT within relevant industry context.\n• Gain generic and professional skills in enquiry, analysis, problem solving, communication, team-working and project management, in order to meet the\nneeds of a wide spectrum of employers in IOT and relevant industry.\n• Apply the knowledge, skills and understanding effectively to investigate and solve complex problems in research and industrial environments.\nThe School of Internet of Things, Taicang provides intellectually stimulating, rigorous, challenging, and rewarding experiences for students in this\nprogramme, which has been designed to meet the educational requirements of a B.Eng. degree accredited by the British Computer Society (BCS) and/or\nthe Institution of Engineering and Technology (IET). To achieve the accreditations, the programme is designed to cover science, mathematics, and\nengineering principles, fundamental engineering analysis knowledge, and technical and business industry-oriented design skills considering important\nsocietal impacts (sustainability, ethics, risk, security, equality, diversity, and inclusion). Alongside professional technical knowledge and skills, the\nprogramme cultivates various practical engineering and project skills including management, teamwork, and communication skills and allows students to\nplan and explore various projects based on their interests, which can be strong milestone for self and lifelong learning.\nIntegral to this programme is the minor in Contemporary Entrepreneurialism, delivered by the Entrepreneurship and Enterprise Hub (EEH) and forming a\nkey element of the Syntegrative Education philosophy. It equips students with the ability to apply their technical skills from their major to real-world\ncontexts while building an entrepreneurial mindset, crucial collaborative abilities, increasing employability, fostering market-ready expertise, and deepening\ncommercial understanding.",
    "prog2025": {
@@ -44211,7 +44609,7 @@
        "prereq": "",
        "semester": "1",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "创新者工具箱",
        "key": "ENT103TC"
@@ -44225,15 +44623,13 @@
        "prereq": "",
        "semester": "2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "战略情报",
        "key": "ENT105TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 10,
      "optional_count": 3,
      "compulsory_credits": 47.5,
@@ -44385,6 +44781,48 @@
        "gtype": "optional",
        "zh": "精益思维",
        "key": "IFB217TC"
+      },
+      {
+       "code": "IFB219TC",
+       "title": "Digital Marketing",
+       "credits": 2.5,
+       "mandatory": "",
+       "degree": "",
+       "prereq": "",
+       "semester": "2",
+       "shared": false,
+       "group": "Optional Modules Choose 1 from Semester 2 Modules",
+       "gtype": "optional",
+       "zh": "数字营销",
+       "key": "IFB219TC"
+      },
+      {
+       "code": "ENT207TC",
+       "title": "Digital Startup Lab",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "1",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "数字创业实验室",
+       "key": "ENT207TC"
+      },
+      {
+       "code": "ENT208TC",
+       "title": "Industry Readiness",
+       "credits": 5.0,
+       "mandatory": "",
+       "degree": "D2",
+       "prereq": "",
+       "semester": "2",
+       "shared": true,
+       "group": "Minor (Contemporary Entrepreneurialism)",
+       "gtype": "compulsory",
+       "zh": "行业准备",
+       "key": "ENT208TC"
       }
      ],
      "notes": [],
@@ -44521,15 +44959,13 @@
        "prereq": "",
        "semester": "1 and 2",
        "shared": true,
-       "group": "Compulsory Modules",
+       "group": "Minor (Contemporary Entrepreneurialism)",
        "gtype": "compulsory",
        "zh": "团队科技创业",
        "key": "ENT303TC"
       }
      ],
-     "notes": [
-      "Minor (Contemporary Entrepreneurialism)"
-     ],
+     "notes": [],
      "compulsory_count": 6,
      "optional_count": 3,
      "compulsory_credits": 37.5,
@@ -44544,8 +44980,8 @@
     "seminar": "IFB003TC"
    },
    "stats": {
-    "modules": 32,
-    "compulsory_credits": 112.5
+    "modules": 35,
+    "compulsory_credits": 122.5
    },
    "aims_en": "1. Alignment with Institutional Strategy\nThis programme is purpose-built to embody and advance the university’s core strategic missions of research-led education, societal impact, and global\nleadership. It directly supports the institution's commitment to Syntegrative Education. By fusing advanced technological instruction in AI, big data, IoT,\nand cloud computing with core business and entrepreneurial principles, the programme creates a transformative educational experience that bridges the gap\nbetween theory and industry practice, enhancing both graduate employability and the university's reputation for innovation.\n2. Programme Purpose and Intellectual Challenge\nThis programme exists to cultivate a new generation of strategic practitioners who can master and transform modern supply chains. Its core purpose is to\nequip students with the skills, knowledge and understanding to design and manage intelligent, resilient, and optimised supply chain operations and technical\nsolutions.\nThe key intellectual challenge requires students to synthesise knowledge across three demanding domains:\n• Advanced Operations Management & Strategy: Developing a sound understanding of supply chain strategies, operations management thinking, and\ncomplex business models.\n• Technological Integration & Data Analytics: Gaining a thorough understanding of the design and application of computer-based systems, using data and\nprogramming tools (e.g., Python, SQL, supply chain modelling software) to develop and optimise operations disrupted by AI, IoT, and cloud computing.\n• Evidence-Based Decision-Making & Entrepreneurial Action: Cultivating the ability to make strategic and operational decisions based on data evidence,\napplied within an entrepreneurial and commercially astute framework provided by the Contemporary Entrepreneurialism minor.\n3. Graduate Attributes and Employability\nUpon completion, graduates will be distinguished by a powerful combination of technical mastery, strategic acumen, and professional agility, making them\nimmediately effective and long-term assets.\n• Technically Proficient Problem-Solvers: Graduates will be proficient in using data, programming tools, and systems thinking to diagnose operational\nproblems, optimise networks, and implement technical solutions.\n• Commercially Aware Strategists: With integrated knowledge in marketing, accounting, and general management, graduates can align supply chain strategy\nwith overall business objectives and financial performance.\n• Entrepreneurial Innovators: Through the EEH-delivered minor, graduates possess an entrepreneurial mindset, enabling them to identify market\nopportunities, lead change, and drive innovation within existing organisations or new ventures.\n• Collaborative and Ethical Leaders: Graduates will possess the high-level soft skills—communication, coordination, problem-solving, change management,\nand leadership—expected by global employers, applied with social and ethical awareness.\n4. Interdisciplinary and Research-informed Learning\nThe programme’s pedagogy is founded on the deliberate integration of multiple disciplines, informed by cutting-edge research and industry practice.\n• Interdisciplinary Synthesis: The curriculum synthesises the QAA Subject Benchmark for Business and Management with computer science, data\nanalytics, and engineering principles. This is essential for understanding how new technologies redefine traditional operations.\n• Syntegrative Education in Practice: Learning is contextualised through direct application. The Contemporary Entrepreneurialism minor is not an add-on\nbut a core integrative element, challenging students to apply technical supply chain skills to real-world commercial contexts, fostering market-ready\nexpertise.\n• Research-Informed Content: Modules are infused with contemporary research on digital transformation, sustainable operations, and supply chain\nresilience, ensuring students engage with the latest academic and industry-led thinking.\n5. Inclusivity and Accessibility\nWe are committed to providing an outstanding, accessible education to all students with the potential to succeed.\n• Diverse Participation: We actively recruit from a wide range of backgrounds, believing diverse cohorts enrich problem-solving and discussion around\nglobal supply chain challenges.\n• Support for Success: Recognising the challenging blend of technical, business, and soft skills, we provide robust support including foundational skills\nworkshops in data tools and business communication, dedicated academic tutoring, and tailored pastoral care.\n• Universal Design for Learning (UDL): Teaching materials and assessments are designed with flexibility to support different learning styles, ensuring all\nstudents can engage fully with complex technical and conceptual material.\n6. Global and Ethical Perspectives\nGraduates will be responsible global citizens, equipped to operate internationally with ethical integrity.\n• Globally Aware Practitioners: The curriculum examines supply chain strategies across different international contexts, preparing graduates for roles in\nglobal corporations.\n• Ethical and Sustainable Decision-Makers: A core aim is to foster the ability to engage in socially, ethically, and internationally aware approaches to\ncomplex business situations. Students critically evaluate the environmental and social impact of supply chains, learning to design systems that are not only\nefficient but also sustainable and responsible.\n7. Student Progression and Development\nThe programme facilitates a coherent intellectual journey across four levels:\nLevel 0 (Foundation): Establishes core academic literacies in English, quantitative methods, and cross-cultural contexts.\nLevel 1 (Core): Introduces the fundamental pillars of operations management, data analysis, and core technologies, while initiating the entrepreneurial\nmindset.\nLevel 2 (Application): Focuses on integrating and applying knowledge to core supply chain functions and practical project-based innovation.\nLevel 3 (Synthesis): Demands strategic synthesis through advanced modelling, sustainable strategy, and dual capstone projects in independent research and\nteam-based venture creation.\nThis structure ensures a clear trajectory from foundational knowledge to applied integration and, finally, to autonomous strategic innovation, producing\ntechnically expert and commercially astute graduates.",
    "prog2025": {
