@@ -24,10 +24,10 @@
     "D": 2,
     "A": 2,
     "E": 0,
-    "S": 1,
+    "S": 0,
     "R": 0
    },
-   "note": "AI 课程覆盖最广（ML/DL/CV/NLP/生成式 AI/数据分析），编程（Python/OOP/AI 软件工程）与 DSA/体系结构/OS/网络/数据建模齐全；选修含 1 门信号与图像处理（ADS203），信号类只到入门级；数学集中在 1 门 5 学分“Mathematics for AI and Data Science”+ 选修最优化，电子/机械与控制核心为零。",
+   "note": "AI 课程覆盖最广（ML/DL/CV/NLP/生成式 AI/数据分析），编程（Python/OOP/AI 软件工程）与 DSA/体系结构/OS/网络/数据建模齐全；数学集中在 1 门 5 学分“Mathematics for AI and Data Science”+ 选修最优化。选修池里虽有 1 门信号与图像处理（ADS203，5 学分），但只是单门选修，不构成信号/系统能力（S=0）；电子/机械与控制核心为零。",
    "summary": "主申 AI/ML、数据科学、转专业 CS 与机器人/AI 交叉项目。直接匹配：ICL AI/ML 方向、爱丁堡 AI、UCL DSML、港大 MDASC、NUS/NTU AI 与 DS、CMU ML 可冲但数学需很强；英国转换 CS（ICL/UCL/Bristol）也可作为转码路线。短板是数学深度与电子/机械几乎为零，机器人/EEE/IC 项目不建议主申。"
   },
   {
@@ -57,11 +57,11 @@
     "P": 2,
     "D": 2,
     "A": 1,
-    "E": 2,
+    "E": 1,
     "S": 1,
     "R": 0
    },
-   "note": "编程（Java/高级 OOP）、数据结构、数据库、网络、嵌入式齐全，另有 AI 导论/图像处理/计算机视觉/信号处理；电子核心与 UEEA/UCST 同源（电路 I、电子电路、数字电子 I/II、电子电路与系统，合计 20 学分），E=2；机械/控制几乎空白。适合 CS/HCI/多媒体/图形/转换型 CS。",
+   "note": "编程（Java/高级 OOP）、数据结构、数据库、网络、嵌入式齐全，另有 AI 导论/图像处理/计算机视觉/信号处理；电子课与电子专业同源（电路 I、电子电路、数字电子 I/II、电子电路与系统共 20 学分）但都是 Level 1 服务课，没有信号与系统/电磁/电力/IC 方向课，只算 E=1；机械/控制几乎空白。适合 CS/HCI/多媒体/图形/转换型 CS。",
    "summary": "偏 CS/多媒体/图形与转码路线：ICL/UCL/Bristol CS 转换、爱丁堡 AI、港大 MDASC、NUS/NTU DS、港科大 IT/BDT、UCL DSML 都可申；工程背景也符合 UCL RoboAI 的定量要求。机械/机器人/EEE/IC/纯数学统计项目跨度大；注意部分英国/美国 CS 项目按 CS 背景审核时会视其为相关但非 CS，需补数学与算法证明。"
   },
   {
@@ -70,7 +70,7 @@
    "school": "人工智能与先进技术学院",
    "campus": "太仓",
    "profile": {
-    "M": 2,
+    "M": 1,
     "P": 1,
     "D": 2,
     "A": 2,
@@ -78,8 +78,8 @@
     "S": 0,
     "R": 0
    },
-   "note": "统计建模、数值方法、DSA、数据库/分布式、数据挖掘、ML/DL/NLP/强化学习覆盖强，选修另有模式识别与计算机视觉；数学类合计 12.5 学分（AI 与数据科学数学基础 5 + 数值方法 2.5 + 应用线性统计模型 5），M=2；编程核心只有 C++ 一门（P=1）。",
-   "summary": "数据科学/AI 主申：UCL DSML、爱丁堡 DS、NUS DSML、NTU DS、港大 MDASC、HKUST BDT、UCL/ICL 转换 CS、CMU ML（数学需很强）、港新 AI 项目。优势是统计/ML/DSA/数据库齐全，数学类共 12.5 学分（AI 数学 5 + 数值方法 2.5 + 应用线性统计模型 5）达到 M=2；短板是编程核心只有 C++ 一门、CS 核心无 OS/体系结构，重 CS 项目（Oxford ACS、TUM Informatics、TUD CS）仍需补课。"
+   "note": "统计建模、数值方法、DSA、数据库/分布式、数据挖掘、ML/DL/NLP/强化学习覆盖强，选修另有模式识别与计算机视觉；数学相关 3 门共 12.5 学分（AI 与数据科学数学基础 5 + 数值方法 2.5 + 应用线性统计模型 5），但只有 1 门工程数学打底，没有微积分/线代/概率的完整序列，统计型项目可申、重数学分析的项目仍不足，M=1；编程核心只有 C++ 一门（P=1）。",
+   "summary": "数据科学/AI 主申：UCL DSML、爱丁堡 DS、NUS DSML、NTU DS、港大 MDASC、HKUST BDT、UCL/ICL 转换 CS、CMU ML（数学需很强）、港新 AI 项目。优势是统计/ML/DSA/数据库齐全，数学相关 3 门共 12.5 学分（AI 数学 5 + 数值方法 2.5 + 应用线性统计模型 5）但缺微积分/线代的完整序列（M=1）；短板是编程核心只有 C++ 一门、CS 核心无 OS/体系结构，重数学/重 CS 项目（Oxford ACS/STAT、ETH DS、TUM Informatics、TUD CS）仍需补课。"
   },
   {
    "code": "UMRS",
@@ -107,14 +107,14 @@
     "M": 2,
     "P": 1,
     "D": 1,
-    "A": 1,
+    "A": 0,
     "E": 2,
     "S": 2,
     "R": 1,
     "I": 2
    },
-   "note": "电子/半导体/IC 最纯：模拟/数字电路、CMOS、数字/模拟 IC、集成电路设计与制造、微纳制造、DSP 与通信；数学 I–III 完整。S2 选修有 1 门 AI 应用设计（ISA104，5 学分）故 A=1，但无 ML/DL；编程仅 C，机械几乎为零。",
-   "summary": "电子/半导体/IC 最对口：ICL IC、港大微电子、港科大 ECE、NTU IC、USC/UMich/UPenn/Penn/CMU/UIUC/GT ECE、ETH/EPFL/TUD/TUM/KTH 电子与 IC 均强匹配；信号/通信方向（ICL COMM、NTU COMM、NTU SPML）也匹配。AI 方面只有 1 门 AI 应用设计选修（ISA104），AI/ML 项目（爱丁堡 AI、CMU ML、UCL DSML、NUS DSML）需补编程/统计/AI/ML；机械/制造/机器人（机械向）跨度大。"
+   "note": "电子/半导体/IC 最纯：模拟/数字电路、CMOS、数字/模拟 IC、集成电路设计与制造、微纳制造、DSP 与通信；数学 I–III 完整。S2 选修只有 1 门 AI 应用设计（ISA104，5 学分）的入门课，没有 ML/DL 与数学基础课，不构成 AI 能力（A=0）；编程仅 C，机械几乎为零。",
+   "summary": "电子/半导体/IC 最对口：ICL IC、港大微电子、港科大 ECE、NTU IC、USC/UMich/UPenn/Penn/CMU/UIUC/GT ECE、ETH/EPFL/TUD/TUM/KTH 电子与 IC 均强匹配；信号/通信方向（ICL COMM、NTU COMM、NTU SPML）也匹配。AI 方面仅有 1 门 AI 应用设计选修（ISA104，5 学分），不构成 ML/AI 能力，AI/ML 项目（爱丁堡 AI、CMU ML、UCL DSML、NUS DSML）需补编程/统计/AI/ML；机械/制造/机器人（机械向）跨度大。"
   },
   {
    "code": "UEEA",
@@ -125,13 +125,13 @@
     "M": 2,
     "P": 1,
     "D": 1,
-    "A": 1,
+    "A": 0,
     "E": 2,
     "S": 1,
     "R": 1,
     "I": 1
    },
-   "note": "强电 + 控制：电路、电子、电力电子、电力系统、继电保护、自动控制、PLC/仪器；数学 I–III + 优化。信号/通信方面必修仅 1 门信号与系统（COS202），DSP/信息论/光通信均在 S4 选修池中，故 S=1；S2 选修有 1 门 AI 应用设计（ISA104）故 A=1；编程仅 C。",
+   "note": "强电 + 控制：电路、电子、电力电子、电力系统、继电保护、自动控制、PLC/仪器；数学 I–III + 优化。信号/通信方面必修仅 1 门信号与系统（COS202），DSP/信息论/光通信都在 S4 选修池里任选 15 学分，故 S=1；S2 的 AI 应用设计（ISA104）只是单门入门选修，不构成 AI 能力（A=0）；编程仅 C。",
    "summary": "强电+控制：EEE/ECE（港大 EEE、港科大 ECE、USC/UMich/UPenn/UIUC/GT/CMU ECE、ETH/EPFL/TUD）最匹配；信号/通信只在 S4 选修池（DSP、信息论、光通信），必修仅 1 门信号与系统，通信类项目需按选修课证明；机器人/控制系统可申（曼大/KCL/谢菲/KTH/TUM/NTU Robotics）但需补编程与机械/控制；转专业 CS 与 AI/DS 需补编程/AI/统计；IC/微电子只有部分电路背景，跨度较大。"
   },
   {
@@ -144,11 +144,11 @@
     "P": 2,
     "D": 2,
     "A": 1,
-    "E": 2,
+    "E": 1,
     "S": 1,
     "R": 0
    },
-   "note": "标准 CS 核心：Java/OOP/软件工程、DSA、数据库、网络、体系结构/OS、安全；电子核心与电子专业同源（电路 I、电子电路、数字电子 I/II、电子电路与系统、集成电路电子学与设计、HDL，合计 27.5 学分），E=2；AI 为大数据分析 + 机器视觉/模式识别 + AI 应用设计选修，数学为工程数学 I/II。",
+   "note": "标准 CS 核心：Java/OOP/软件工程、DSA、数据库、网络、体系结构/OS、安全；电子课与电子专业同源（电路 I、电子电路、数字电子 I/II、电子电路与系统、HDL 等 27.5 学分）但都是 Level 1 服务课，没有信号与系统/电磁/电力等深化课，只算 E=1，不构成 EEE 方向申请能力；AI 为大数据分析 + 机器视觉/模式识别（AI 应用设计为选修），数学为工程数学 I/II。",
    "summary": "标准 CS 路线：Oxford ACS（数学需补）、UCL/ICL CS 相关、爱丁堡 AI、港大 CS、港科大 IT/BDT/AI、CUHK CS、NUS/NTU DS、CMU ML（需数学+ML）、TUM Informatics（中国申者 GRE Q164）等；CS 转换项目（ICL/UCL/Bristol/USC-SE）不适用，应申常规 CS/AI。工程类 EEE/机器人/IC/机械匹配度低，仅 UCL RoboAI、曼大 Robotics 等可跨申但需补机械/控制。"
   },
   {
@@ -160,14 +160,14 @@
     "M": 2,
     "P": 1,
     "D": 1,
-    "A": 1,
+    "A": 0,
     "E": 2,
     "S": 2,
     "R": 1,
     "I": 1
    },
-   "note": "通信/信号/电磁/光通信核心完整（信号与系统、DSP、通信 I/II、信息论、无线系统、天线、微波），数学 I–III；S2 选修有 1 门 AI 应用设计（ISA104）故 A=1，无 ML/DL；编程仅 C，嵌入式/网络基础有但无 DSA/OS。",
-   "summary": "通信/信号最对口：ICL 通信与信号处理、NTU 通信/信号处理与 ML、港大/港科大/港中大/NUS/NTU/UEST 类 EEE/ECE、ETH ETIT、EPFL/TUD/KTH 电子与通信、USC/UMich/UPenn/CMU/UIUC/GT ECE。AI 仅 1 门 AI 应用设计选修（ISA104），转 CS/AI/DS 需补编程、算法、统计与 ML；IC/微电子需补半导体/IC 设计；机械/制造跨度大。"
+   "note": "通信/信号/电磁/光通信核心完整（信号与系统、DSP、通信 I/II、信息论、无线系统、天线、微波），数学 I–III；S2 选修只有 1 门 AI 应用设计（ISA104，5 学分）的入门课，没有 ML/DL，不构成 AI 能力（A=0）；编程仅 C，嵌入式/网络基础有但无 DSA/OS。",
+   "summary": "通信/信号最对口：ICL 通信与信号处理、NTU 通信/信号处理与 ML、港大/港科大/港中大/NUS/NTU/UEST 类 EEE/ECE、ETH ETIT、EPFL/TUD/KTH 电子与通信、USC/UMich/UPenn/CMU/UIUC/GT ECE。AI 仅有 1 门 AI 应用设计选修（ISA104），不构成 ML/AI 能力，转 CS/AI/DS 需补编程、算法、统计与 ML；IC/微电子需补半导体/IC 设计；机械/制造跨度大。"
   },
   {
    "code": "UICS",
@@ -210,14 +210,14 @@
    "campus": "太仓",
    "profile": {
     "M": 1,
-    "P": 1,
+    "P": 0,
     "D": 0,
     "A": 1,
     "E": 1,
     "S": 0,
     "R": 2
    },
-   "note": "机械/制造/机电/热流/传感器/工业系统强，含增材制造、AI 数据分析与 NLP/深度学习；编程有 1 门 2.5 学分编程基础（MFE113TC）故 P=1，但仍无 DSA/OS，数学 5 学分。",
+   "note": "机械/制造/机电/热流/传感器/工业系统强，含增材制造、AI 数据分析与 NLP/深度学习；编程只有 1 门 2.5 学分入门选修（MFE113TC 编程基础），无 DSA/OS，不足以支撑 CS/软工类申请（P=0），数学 5 学分。",
    "summary": "机械/制造/机电/热流/工业系统强：NUS/NTU/CUHK/ETH/UPenn 机械与智能制造、CUHK MAE、ETH ME、NUS/NTU ME 直接匹配；机器人/控制（曼大/KCL/谢菲/KTH/NTU Robotics、UCL RoboAI）可申但需补编程与电子；转 CS/AI/DS/EEE/IC 跨度大（编程仅 2.5 学分、数学 5 学分），布里斯托 Robotics（任意背景+编程证明）、华威 Applied AI、NEU Align、USC CS-SE 可作为有条件转码路线。"
   },
   {
