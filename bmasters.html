@@ -76,6 +76,15 @@
   .fit-score{font-family:var(--mono);font-size:11px;color:var(--soft)}
   .fit-score.conv{color:#1D6F42;font-weight:600}
   .mt-checked{font-size:11px;color:var(--soft);margin-top:6px}
+  .grade-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 2px}
+  .gr-label{font-size:11px;color:var(--soft)}
+  .gpill{font-family:var(--mono);font-size:11px;padding:1px 7px;border:1px solid var(--line);border-radius:999px;background:#F8FAFC;color:var(--ink)}
+  .ev-details{margin-top:10px;font-size:12px}
+  .ev-details summary{cursor:pointer;color:var(--accent-700);font-weight:600}
+  .ev-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
+  .ev-table th,.ev-table td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+  .ev-table td:nth-child(2),.ev-table td:nth-child(3){font-family:var(--mono);white-space:nowrap}
+  .ev-c{color:var(--muted);line-height:1.6}
   .mt-card h3{font-size:1.02rem;line-height:1.35;margin:0}
   .mt-card h3 .en{display:block;font-family:var(--sans);font-size:11.5px;font-weight:500;color:var(--soft);margin-top:2px;line-height:1.45}
   .mt-uni{font-size:12px;color:var(--muted)}
@@ -493,6 +502,15 @@
       return '<div class="bar-line"><span class="bl">' + esc(CAT_CN[k]) + '</span><div class="bar-track">' +
         '<i class="' + (lv >= 1 ? 'on' : '') + '"></i><i class="' + (lv >= 2 ? 'on' : '') + '"></i></div><span class="bv">' + lv + '/2</span></div>';
     }).join('');
+    var evd = m.evidence || {};
+    var evRows2 = CATS.map(function(k){
+      var e = evd[k] || {r:0, o:0, c:[]};
+      var cs = (e.c || []).map(function(x){ return esc(x[1]) + '（' + x[2] + '，' + (x[3] === 'O' ? '选修' : '必修') + '）'; }).join('、');
+      return '<tr><td>' + esc(CAT_CN[k]) + '</td><td>' + (e.r || 0) + '</td><td>' + (e.o || 0) + '</td><td class="ev-c">' + (cs || '—') + '</td></tr>';
+    }).join('');
+    var evTable = '<details class="ev-details"><summary>查看能力学分的课程支撑（来自 programmes.json）</summary>' +
+      '<table class="ev-table"><thead><tr><th>能力类</th><th>必修关联学分</th><th>选修池上限学分</th><th>关联课程（可跨类）</th></tr></thead><tbody>' + evRows2 + '</tbody></table>' +
+      '<p class="mp-note" style="font-size:12px;color:var(--muted)">学分由培养方案模块名关键词自动归类，同一门课可同时计入多类（如工程数学同时计入数学与统计）；「选修池上限学分」= 把该专业全部选修模块都选成该类时的关联学分，用来提示选某一门选修可以加哪类能力。该表是画像的课程级证据，画像等级仍以人工复核为准。</p></details>';
     var rows = allEvaluated(m);
     var counts = {A:0,B:0,C:0,D:0,X:0};
     rows.forEach(function(r){ counts[r.ev.level]++; });
@@ -513,6 +531,7 @@
         '<p class="mp-note">' + esc(m.note) + '</p>' +
         '<div class="mp-legend"><span><i class="on"></i>已覆盖</span><span><i></i>空白/不足</span><span>每类 0–2 级（2 = 强覆盖）</span></div></div>' +
         '<div class="mp-card"><h3 style="font-size:1rem;margin-bottom:6px">课程能力画像</h3><div class="bars">' + bars + '</div>' +
+        evTable +
         '<p class="mp-note" style="font-size:12px;color:var(--muted);margin-top:12px">画像只概括课程表覆盖，不代表课程难度或成绩；具体课程名称可在「专业总览」对应专业页查看。</p></div>' +
       '</div>' +
       '<div class="mp-summary">' +
@@ -556,6 +575,18 @@
     document.getElementById('fitNote').textContent = note;
   }
 
+  function gradeBadges(t) {
+    var g = t.grade;
+    if (!g) return '';
+    var parts = [];
+    if (g.cls) parts.push('学位 ' + g.cls);
+    if (g.ielts) parts.push('IELTS ' + g.ielts);
+    if (g.toefl) parts.push('TOEFL ' + g.toefl);
+    if (g.gpa) parts.push('GPA ' + g.gpa);
+    if (!parts.length) return '';
+    return '<div class="grade-row"><span class="gr-label">成绩门槛</span>' + parts.map(function(x){ return '<span class="gpill">' + esc(x) + '</span>'; }).join('') + '</div>';
+  }
+
   function cardHtml(r) {
     var t = r.t, ev = r.ev, lb = LABELS[ev.level];
     var scoreTxt = t.is_conv ? '不限背景 · 可申' : (ev.score == null ? '—' : '课程匹配 ' + ev.score + '%');
@@ -567,6 +598,7 @@
       '<p class="mt-block"><b>官方背景：</b>' + esc(t.background) + '</p>' +
       '<p class="mt-block"><b>先修要求：</b>' + esc(t.prereq) + '</p>' +
       '<p class="mt-block"><b>均分/语言：</b>' + esc(t.gpa_lang) + '</p>' +
+      gradeBadges(t) +
       '<div class="mt-gre"><span class="gre-badge gre-' + esc(t.gre_status || 'not_seen') + '">' + esc(GRE_LABELS[t.gre_status] || 'GRE') + '</span><span class="gre-txt"><b>GMAT/GRE：</b>' + esc(t.gre) + '</span></div>' +
       (t.note ? '<p class="mt-block"><b>选校提示：</b>' + esc(t.note) + '</p>' : '') +
       '<a class="mt-link" href="' + esc(t.url) + '" target="_blank" rel="noopener">查看官网要求 ↗</a>' +

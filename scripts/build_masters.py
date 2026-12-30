@@ -1259,6 +1259,9 @@ out = {
 }
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
 os.makedirs(DATA_DIR, exist_ok=True)
+# P1：画像学分化证据（majors[].evidence）+ 成绩/语言门槛结构化（targets[].grade）
+import p1_enrich as _P1
+_P1.enrich('masters', out['majors'], out['targets'])
 with open(os.path.join(DATA_DIR, 'masters.json'), 'w', encoding='utf-8') as f:
   json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(DATA_DIR, 'masters.js'), 'w', encoding='utf-8') as f:

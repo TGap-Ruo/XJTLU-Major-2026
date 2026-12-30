@@ -70,10 +70,20 @@
 │   ├── build_bmasters.py    # 生成 bmasters.json / bmasters.js 的数据构建脚本
 │   ├── bmasters_uk.py       # 商科英国 14 校 197 个项目数据模块
 │   ├── build_smasters.py    # 生成 smasters.json / smasters.js 的数据构建脚本
-│   └── audit_matches.py     # 匹配质量审计：复算三页等级/分数、输出矛盾与饱和清单
+│   ├── p1_enrich.py         # P1 数据增强：画像学分证据 evidence + 成绩门槛结构化 grade
+│   └── audit_matches.py     # 匹配质量审计：复算三页等级/分数、输出矛盾/饱和/画像漂移清单
 ├── files/                   # 培养方案（Programme Specification）与就业报告 PDF
 └── README.md
 ```
+
+## 匹配数据字段说明（2026-12-30 起）
+
+- `targets[].checked`：该项目的官网核对日期（2026-12-30），页面卡片底部显示；每个申请季全量复核后统一更新。
+- `targets[].credit_gate`：工科项目中官网设 ECTS / 学分组别硬门槛者（9 个：ED-DS、TUM-ROBO、KTH 5 个、DTU 2 个）为 true；前端不显示百分比、显示「学分门槛未量化」并提示按官网逐项核算。
+- `targets[].is_conv`：转换型 / 不限背景项目（工科 8 个 conversion_cs/align、商科 14 个 CONV）为 true；前端显示「不限背景 · 可申」，不显示 100%。
+- `targets[].grade`：由 `gpa_lang` 抽取的结构化门槛 `{cls, ielts, toefl, gpa}`（仅摘录原文出现的数字），卡片显示为「成绩门槛」徽章；原文仍保留在 `gpa_lang`。
+- `majors[].evidence`：按页内能力类别（工科 10 类 / 商科 8 类 / 理科 8 类）给出 `{r: 必修关联学分, o: 选修池上限学分, c: [[模块代码, 中文名, 学分, 'C'|'O'], ...]}`；由 `scripts/p1_enrich.py` 对 `data/programmes.json` 模块名做关键词归类（同一门课可计入多类），在专业画像面板「查看能力学分的课程支撑」展开查看。它是画像的课程级证据与选修池上限提示，画像 0–2 级仍以人工复核为准。
+- `data/match_audit.md`：`scripts/audit_matches.py` 生成，含三页等级分布、A/100 分饱和、note 与等级矛盾候选、画像等级 vs 必修关联学分漂移候选（自动扫描，需人工裁决）。
 
 ## 本地预览
 

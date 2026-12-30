@@ -121,10 +121,21 @@ def audit():
         credit_gate = [t['id'] for t in targets if t.get('credit_gate')]
         conv = [t['id'] for t in targets if t.get('is_conv') or t.get('tpl') == 'CONV']
 
+        # —— 画像-学分漂移扫描（P1 evidence：必修关联学分 vs 画像等级）——
+        drift = []
+        for m in majors:
+            evd = m.get('evidence') or {}
+            for k, v in (m.get('profile') or {}).items():
+                e = evd.get(k) or {}
+                if v >= 1 and (e.get('r') or 0) == 0:
+                    drift.append((m['code'], k, '画像 %d 但必修关联学分 0' % v))
+                if v == 0 and (e.get('r') or 0) >= 5:
+                    drift.append((m['code'], k, '画像 0 但有必修关联学分 %.1f' % e.get('r')))
+
         summary.append(dict(key=key, title=title, majors=len(majors), targets=len(targets),
                             eligible=len(eligible), a=a_cnt, b=b_cnt, c=c_cnt, d=d_cnt, x=x_cnt,
                             hundred=hundred, opt=len(opt), pes=len(pes), sat=len(saturated),
-                            credit=len(credit_gate), conv=len(conv)))
+                            credit=len(credit_gate), conv=len(conv), drift=len(drift)))
 
         lines.append('\n## %s（`%s`）\n' % (title, fn))
         lines.append('- 专业 %d × 项目 %d；可申组合 %d（X 不适用 %d）' % (len(majors), len(targets), len(eligible), x_cnt))
@@ -149,7 +160,14 @@ def audit():
         lines.append('|---|---|---|---|---|')
         for r in pes[:200]:
             lines.append('| %s | %s | %s | %s | %s |' % r)
-        lines.append('\n### 3) 饱和项目（≥80%% 可申专业判 A，%d 个）\n' % len(saturated))
+        lines.append('\n### 3) 画像等级 vs 必修关联学分漂移（%d 条，自动归类关键词表见 scripts/p1_enrich.py，需人工复核）\n' % len(drift))
+        lines.append('| 专业 | 能力类 | 漂移描述 |')
+        lines.append('|---|---|---|')
+        for r in drift[:120]:
+            lines.append('| %s | %s | %s |' % r)
+        if len(drift) > 120:
+            lines.append('| … | 另有 %d 条 | |' % (len(drift) - 120))
+        lines.append('\n### 4) 饱和项目（≥80%% 可申专业判 A，%d 个）\n' % len(saturated))
         lines.append('| 项目 | 中文名 | 大学 | A 数 / 可申数 |')
         lines.append('|---|---|---|---|')
         for r in saturated:
@@ -160,9 +178,9 @@ def audit():
         f.write('\n'.join(lines) + '\n')
     print('wrote', out)
     for s in summary:
-        print('%-9s majors %2d targets %3d eligible %4d A %4d B %3d C %3d D %3d X %4d | 100分 %3d | 乐观矛盾 %3d 悲观矛盾 %3d 饱和 %2d credit %2d conv %2d' % (
+        print('%-9s majors %2d targets %3d eligible %4d A %4d B %3d C %3d D %3d X %4d | 100分 %3d | 乐观矛盾 %3d 悲观矛盾 %3d 饱和 %2d credit %2d conv %2d drift %3d' % (
             s['key'], s['majors'], s['targets'], s['eligible'], s['a'], s['b'], s['c'], s['d'], s['x'],
-            s['hundred'], s['opt'], s['pes'], s['sat'], s['credit'], s['conv']))
+            s['hundred'], s['opt'], s['pes'], s['sat'], s['credit'], s['conv'], s['drift']))
 
 
 if __name__ == '__main__':

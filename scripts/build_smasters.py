@@ -647,6 +647,9 @@ out = {
     'majors': majors_out,
     'targets': targets_out,
 }
+# P1：画像学分化证据 + 成绩/语言门槛结构化
+import p1_enrich as _P1
+_P1.enrich('smasters', out['majors'], out['targets'])
 with open(os.path.join(ROOT, 'data', 'smasters.json'), 'w', encoding='utf-8') as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(ROOT, 'data', 'smasters.js'), 'w', encoding='utf-8') as f:

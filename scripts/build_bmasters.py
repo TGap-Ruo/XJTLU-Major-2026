@@ -674,6 +674,9 @@ def main():
                         profile=m['profile'], note=m['note'], summary=m['summary']) for m in MAJORS],
         'targets': targets,
     }
+    # P1：画像学分化证据 + 成绩/语言门槛结构化
+    import p1_enrich as _P1
+    _P1.enrich('bmasters', data['majors'], data['targets'])
     with open(os.path.join(DATA, 'bmasters.json'), 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DATA, 'bmasters.js'), 'w', encoding='utf-8') as f:
