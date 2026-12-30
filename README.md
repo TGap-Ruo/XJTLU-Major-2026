@@ -4,7 +4,7 @@
 
 - **线上站点**：<http://114.55.102.209:8000/>
 - **技术形态**：纯静态 HTML + CSS + 原生 JavaScript，无需后端或数据库
-- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；129 个工科硕士目标项目覆盖 41 所高校；11 个商科专业 × 19 所商学院 277 个商科硕士项目
+- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；138 个工科硕士目标项目覆盖 41 所高校；11 个商科专业 × 19 所商学院 277 个商科硕士项目；14 个理科专业（AoLNS 10 + SMP 4）× 英国 6 所大学 32 个理科硕士项目
 
 ## 页面与功能
 
@@ -16,13 +16,14 @@
 | `compare.html` | 工科课程对比：在 14 个工科专业之间并排比较课程覆盖与差异 |
 | `masters.html` | 工科硕士匹配：面向 14 个工科专业，按本科专业查看硕士项目匹配度、先修缺口、GRE 口径、项目总结与差距建议 |
 | `bmasters.html` | 商科硕士匹配：IBSS 10 个商科专业 + 太仓智能供应链，覆盖 19 所商学院 277 个硕士项目（会计、金融、经济、管理、营销、商业分析、供应链、精算、金融科技、房地产、ESG、人力资源） |
+| `smasters.html` | 理科硕士匹配：AoLNS 10 个 + SMP 4 个理科专业，覆盖英国 6 所大学 32 个理科硕士项目（生物医学、生物信息、化学、材料、环境、统计、数据科学、精算、心理学、物理、数学） |
 | `about.html` | 关于与源文件：数据来源、培养方案 PDF、免责声明与使用说明 |
 
 ### 工科硕士匹配页说明
 
 - 覆盖 14 个 AIAT / 太仓工科专业：AI 两个方向、数字媒体技术、数据科学与大数据技术、机械电子工程、电子科学与技术、电气工程及其自动化、计算机科学与技术、通信工程、信息与计算科学、机器人工程、智能制造工程、物联网工程、微电子科学与工程。
-- 129 个目标项目来自 41 所高校，全部要求均尽量依据官网 degree background / prerequisite / admission requirements 整理。
-- 用 8 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人控制、集成电路）做 0–2 级课程覆盖匹配，输出 **A 直接匹配 / B 基本匹配 / C 有条件匹配 / D 跨度较大 / X 不适用**；分数是课程匹配度，不是录取概率。
+- 138 个目标项目来自 41 所高校（含 2026-12-30 新增的 9 个过程/能源方向项目：化工过程、过程安全、能源系统与电力系统），全部要求均尽量依据官网 degree background / prerequisite / admission requirements 整理。
+- 用 9 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人控制、集成电路、化学/化工过程）做 0–2 级课程覆盖匹配，输出 **A 直接匹配 / B 基本匹配 / C 有条件匹配 / D 跨度较大 / X 不适用**；分数是课程匹配度，不是录取概率。
 - GRE 按官网口径细分为：`必须提交`、`部分申请人必须`、`推荐但不强制`、`可选提交`、`明确不要求`、`官网未列 GRE`。
 - 每个专业页顶部自动生成“这个专业大概可以申请哪些硕士项目”的 A/B/C 代表项目，并保留手写方向总结。
 
@@ -37,11 +38,18 @@
 - 用 8 类先修能力（数学与统计 Q、经济学原理 E、金融与财务 F、会计与审计 A、管理/战略/运营 M、市场营销 K、数据分析与编程 D、研究方法与论文 R）做 0–2 级课程覆盖匹配，评分与等级规则和工科页一致。
 - 转换型项目（Warwick Business with X、Edinburgh / Glasgow / Birmingham MSc Management、Southampton MSc Management 等官网写明不限本科专业或用 CONV 模板）用 CONV 模板，只要求管理类基础，因此所有商科专业判 A —— 语义是“可直接申”，不代表录取。
 
+### 理科硕士匹配页说明
+
+- 覆盖 14 个理科专业：生命与自然科学学院（AoLNS）10 个（生物医学科学、药学、材料科学与工程、环境科学、生物制药、应用化学、应用统计、心理学、生物信息学、生物科学）与数学与物理学院（SMP）4 个（应用物理、数学与应用数学、精算学、金融数学）。
+- 首批 32 个目标项目来自英国 6 所大学：谢菲尔德（14）、曼彻斯特（7）、南安普顿（6）、伦敦国王学院（2）、利兹（2）、华威（1）；全部要求依据 2026-12-30 可访问的官网项目页 / 入学要求页整理。
+- 用 8 类理科能力（生物/医学 B、化学 C、物理 P、数学 M、统计/数据 S、编程/计算 D、环境/地球 E、研究/实验 R）做 0–2 级课程覆盖匹配；先按官网列出的「认可本科背景」划定可申范围（不在范围内判 X），再在可申范围内打分。
+- 2026-12-30 商科页 GMAT/GRE 已按各校官网逐条复核：`required` 2、`required_for_specific` 16、`recommended` 32、`optional` 50、`not_required` 177。
+
 ## 目录结构
 
 ```text
 .
-├── index.html / majors.html / major.html / compare.html / masters.html / bmasters.html / about.html
+├── index.html / majors.html / major.html / compare.html / masters.html / bmasters.html / smasters.html / about.html
 ├── assets/
 │   ├── css/                 # 全站样式
 │   ├── js/                  # 页面交互与渲染脚本
@@ -51,11 +59,15 @@
 │   ├── programmes.js        # programmes.json 的 window 导出，供页面直接加载
 │   ├── masters.json         # 14 个工科专业 + 129 个硕士项目匹配数据
 │   ├── bmasters.json        # 11 个商科专业 + 277 个商科硕士项目匹配数据
+│   ├── smasters.json        # 14 个理科专业 + 32 个理科硕士项目匹配数据
 │   ├── masters.js           # masters.json 的 window.MASTERS_DATA 导出
-│   └── bmasters.js          # bmasters.json 的 window.BMASTERS_DATA 导出
+│   ├── bmasters.js          # bmasters.json 的 window.BMASTERS_DATA 导出
+│   └── smasters.js          # smasters.json 的 window.SMASTERS_DATA 导出
 ├── scripts/
 │   ├── build_masters.py     # 生成 masters.json / masters.js 的数据构建脚本
-│   └── build_bmasters.py    # 生成 bmasters.json / bmasters.js 的数据构建脚本
+│   ├── build_bmasters.py    # 生成 bmasters.json / bmasters.js 的数据构建脚本
+│   ├── bmasters_uk.py       # 商科英国 14 校 197 个项目数据模块
+│   └── build_smasters.py    # 生成 smasters.json / smasters.js 的数据构建脚本
 ├── files/                   # 培养方案（Programme Specification）与就业报告 PDF
 └── README.md
 ```

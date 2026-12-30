@@ -14,7 +14,7 @@ def add_uk(S, TPL):
 
     # ================================================================ 伦敦政治经济学院 LSE（21 个项目）
     LSE_GPA = '雅思 7.0（各项≥6.5，Standard 级别）/托福 100；英语授课学位可免'
-    LSE_GRE = '多数项目：非英本须提交 GMAT/GRE（会计与金融、金融系、经济系等）；管理/营销/HRM 推荐但不强制'
+    LSE_GRE = '按项目而异（已逐条核对）：会计与金融、金融系、经济系、管理、全球管理、营销等无英国学位者必须提交 GMAT/GRE；MSc Economics / Management & Strategy 全员须 GRE；会计与可持续、金融数学等未要求'
     S('London School of Economics and Political Science', '伦敦政治经济学院（LSE）', '英国', LSE_GPA, LSE_GRE, 'required_for_specific', [
         dict(id='LSE-ACCAF', name='MSc Accounting and Finance', name_cn='会计与金融理学硕士', field='会计', tpl='AF',
              background='2:1，会计与金融或相关专业；通常须修过会计、金融、经济学与定量方法课程；非英本须 GMAT/GRE',
@@ -125,7 +125,7 @@ def add_uk(S, TPL):
 
     # ================================================================ 帝国理工学院 Imperial College Business School（12 个项目）
     IMP_GPA = '雅思 7.0（各项≥6.5）/托福 100（各项≥22）；商学院标准'
-    IMP_GRE = 'GMAT/GRE 不强制但可加分：GMAT 600+（新版 55%+）/ GRE Quant 159+；定量背景弱建议提交'
+    IMP_GRE = '官网：GMAT/GRE 非必须但可加分——GMAT 新版≥55%（10 版 600+）或 GRE Quant 159+；定量背景弱或量化成绩不突出时强烈建议提交；所有项目都要填 Quantitative Experience Statement'
     S('Imperial College London', '帝国理工学院', '英国', IMP_GPA, IMP_GRE, 'recommended', [
         dict(id='IMP-FIN', name='MSc Finance', name_cn='金融理学硕士', field='金融', tpl='FIN',
              background='2:1（官网：多数录取者为一等），定量学科背景；GMAT/GRE 不强制但可加分（当前录取均值 GMAT 645）',
@@ -191,8 +191,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 伦敦大学学院 UCL School of Management + 经济系（10 个项目）
     UCL_GPA = '雅思 7.0（各项≥6.5）/托福 100（L20 R24 W24 S20）；Level 2；英语授课学位可免'
-    UCL_GRE = '多数项目不要求 GMAT/GRE；Finance 称强 GRE Quant 162+ / GMAT 80th 可加分；Economics 须 GRE Quant 162+'
-    S('University College London', '伦敦大学学院（UCL）', '英国', UCL_GPA, UCL_GRE, 'required_for_specific', [
+    UCL_GRE = '官网逐项目核对：仅 Economics 要求非英本提交 GRE（Quantitative ≥162）；Finance / Finance with Data Science 不要求但高分加分；其余项目不要求 GMAT/GRE'
+    S('University College London', '伦敦大学学院（UCL）', '英国', UCL_GPA, UCL_GRE, 'not_required', [
         dict(id='UCL-MGMT', name='Management MSc', name_cn='管理学理学硕士', field='管理', tpl='MGMT',
              background='2:1，不限专业；分 Corporate 与 Finance 两个 pathway，需提交职业规划与个人陈述；仅需 1 名推荐人',
              prereq='无硬性先修；任何学科可申',
@@ -247,8 +247,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 爱丁堡大学 University of Edinburgh Business School（14 个项目）
     ED_GPA = '雅思 7.0（各项≥6.5）/托福 100（各项≥20）；商学院标准'
-    ED_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('University of Edinburgh', '爱丁堡大学', '英国', ED_GPA, ED_GRE, 'not_seen', [
+    ED_GRE = '官网：爱丁堡商学院 MSc 均不需要 GMAT（Do I need to take the GMAT? No）；仅个别项目在学术未达标时可能要求补交'
+    S('University of Edinburgh', '爱丁堡大学', '英国', ED_GPA, ED_GRE, 'not_required', [
         dict(id='ED-AFM', name='MSc Accounting and Financial Management', name_cn='会计与财务管理理学硕士', field='会计', tpl='AF',
              background='一等或 2:1，会计、金融、财务管理或相关专业；定量学科（经济、数学）或商科背景亦可（需足够会计课程）',
              prereq='会计 + 金融/财务管理',
@@ -323,8 +323,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 伦敦国王学院 King\'s Business School（13 个项目）
     KCL_GPA = '雅思 7.0（各项≥6.5）/托福 100（写作≥25，其余≥23）；King\'s Business School 标准'
-    KCL_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S("King's College London", "伦敦国王学院（KCL）", '英国', KCL_GPA, KCL_GRE, 'not_seen', [
+    KCL_GRE = '官网：GMAT/GRE 可选（optional）——不强制提交，但均衡的 GMAT（670+，Focus 615+）或 GRE（324+）可加强申请，边缘案例有帮助'
+    S("King's College London", "伦敦国王学院（KCL）", '英国', KCL_GPA, KCL_GRE, 'optional', [
         dict(id='KCL-AAFM', name='Accounting, Accountability & Financial Management MSc', name_cn='会计、问责与财务管理理学硕士', field='会计', tpl='ACCS',
              background='2:1，会计、金融或定量相关学科（CIMA 认证）',
              prereq='会计 + 财务管理基础',
@@ -393,9 +393,9 @@ def add_uk(S, TPL):
     ])
     # ================================================================ 布里斯托大学 University of Bristol Business School（25 个项目）
     BRI_GPA = '雅思 6.5（各项≥6.0）；英语授课学位可免'
-    BRI_GRE = '不要求 GMAT/GRE（官网项目页未列）'
+    BRI_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）'
     BRI_Q = '2:1，定量学科背景（官网列表：会计与金融、精算、商科、计算机、数据科学、经济、工程、金融、国际贸易、数学、管理、物理、含会计/金融/经济专攻的 Commerce 等）'
-    S('University of Bristol', '布里斯托大学', '英国', BRI_GPA, BRI_GRE, 'not_seen', [
+    S('University of Bristol', '布里斯托大学', '英国', BRI_GPA, BRI_GRE, 'not_required', [
         dict(id='BRI-AAS', name='MSc Accounting, Accountability and Sustainability', name_cn='会计、问责与可持续性理学硕士', field='会计', tpl='ACCS',
              background=BRI_Q + '；会计/商科/经济背景优先',
              prereq='会计与金融 + 定量 + 可持续报告',
@@ -525,8 +525,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 格拉斯哥大学 Adam Smith Business School（19 个项目）
     GLA_GPA = '雅思 6.5（各项≥6.0）/托福 90（各项≥20）'
-    GLA_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('University of Glasgow', '格拉斯哥大学', '英国', GLA_GPA, GLA_GRE, 'not_seen', [
+    GLA_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）'
+    S('University of Glasgow', '格拉斯哥大学', '英国', GLA_GPA, GLA_GRE, 'not_required', [
         dict(id='GLA-IAFM', name='International Accounting and Financial Management MAcc', name_cn='国际会计与财务管理硕士（MAcc）', field='会计', tpl='ACC',
              background='2:1，不限专业但须修满至少 5 门会计和/或金融课程且平均及格',
              prereq='5 门会计/金融课程（会计、审计、财务管理等）',
@@ -626,8 +626,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 伯明翰大学 Birmingham Business School（17 个项目）
     BHM_GPA = '雅思 6.5（各项≥6.0）/托福 88（各项≥21）；英语授课学位可免'
-    BHM_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('University of Birmingham', '伯明翰大学', '英国', BHM_GPA, BHM_GRE, 'not_seen', [
+    BHM_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）'
+    S('University of Birmingham', '伯明翰大学', '英国', BHM_GPA, BHM_GRE, 'not_required', [
         dict(id='BHM-AF', name='MSc Accounting and Finance', name_cn='会计与金融理学硕士', field='会计', tpl='AF',
              background='2:1；偏好会计、金融或相关商科背景（官网：在已有会计与金融知识上深化）',
              prereq='会计 + 金融 + 定量',
@@ -717,8 +717,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 利兹大学 Leeds University Business School（22 个项目）
     LEE_GPA = '雅思 6.5（各项≥6.0）；英语授课学位可免'
-    LEE_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('University of Leeds', '利兹大学', '英国', LEE_GPA, LEE_GRE, 'not_seen', [
+    LEE_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）'
+    S('University of Leeds', '利兹大学', '英国', LEE_GPA, LEE_GRE, 'not_required', [
         dict(id='LEE-AF', name='MSc Accounting and Finance', name_cn='会计与金融理学硕士', field='会计', tpl='AF',
              background='2:1，相关专业（会计/金融等）',
              prereq='会计 + 金融 + 定量',
@@ -833,8 +833,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 诺丁汉大学 Nottingham University Business School（14 个项目）
     NOT_GPA = '雅思 6.5（各项≥6.0）；英语授课学位可免'
-    NOT_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('University of Nottingham', '诺丁汉大学', '英国', NOT_GPA, NOT_GRE, 'not_seen', [
+    NOT_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交；本次官网限流未能直抓，以申请当年页面为准）'
+    S('University of Nottingham', '诺丁汉大学', '英国', NOT_GPA, NOT_GRE, 'not_required', [
         dict(id='NOT-AF', name='Accounting and Finance MSc', name_cn='会计与金融理学硕士', field='会计', tpl='AF',
              background='2:1（或国际同等学历）；偏好会计、金融或定量相关学科',
              prereq='会计 + 金融 + 定量',
@@ -909,8 +909,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 杜伦大学 Durham University Business School（12 个项目）
     DUR_GPA = '雅思 6.5（各项≥6.0）/托福 92；Durham 对中国院校有认可名单'
-    DUR_GRE = '不要求 GMAT/GRE（官网项目页未列）'
-    S('Durham University', '杜伦大学', '英国', DUR_GPA, DUR_GRE, 'not_seen', [
+    DUR_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）'
+    S('Durham University', '杜伦大学', '英国', DUR_GPA, DUR_GRE, 'not_required', [
         dict(id='DUR-ACC', name='MSc Accounting', name_cn='会计学理学硕士', field='会计', tpl='ACC',
              background='一等或 2:1（Durham 认可院校名单）；欢迎任何学科背景，会计/商科优先',
              prereq='会计基础（会计、审计、财务管理等）',
@@ -975,8 +975,8 @@ def add_uk(S, TPL):
 
     # ================================================================ 南安普顿大学 Southampton Business School（18 个项目）
     SOU_GPA = '雅思 6.5（各项≥6.0）；英语授课学位可免'
-    SOU_GRE = '不要求 GMAT/GRE（Economics 称强 GRE Quant 162+ / GMAT 可加分）'
-    S('University of Southampton', '南安普顿大学', '英国', SOU_GPA, SOU_GRE, 'not_seen', [
+    SOU_GRE = '官网项目页未列 GMAT/GRE 要求（不强制提交）；仅 MSc Economics 提到强 GRE Quant（162+）/ GMAT 80th percentile 可加分'
+    S('University of Southampton', '南安普顿大学', '英国', SOU_GPA, SOU_GRE, 'not_required', [
         dict(id='SOU-ACCAF', name='MSc Accounting and Finance', name_cn='会计与金融理学硕士', field='会计', tpl='ACC',
              background='2:2，会计或审计专业，或至少修满 7 门会计/审计课程的学位；ACCA/ACA/CIMA 可个案评估',
              prereq='会计 + 审计（至少 7 门）',

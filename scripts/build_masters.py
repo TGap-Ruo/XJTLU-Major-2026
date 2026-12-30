@@ -26,6 +26,10 @@ TEMPLATES = {
   'comm_ml': ({'M':2,'P':1,'E':2,'S':2,'A':1}, {'M':20,'P':10,'E':20,'S':35,'A':15}),
   'ml_strict': ({'M':2,'P':2,'D':2,'A':1}, {'M':30,'P':25,'D':25,'A':20}),
   'ece_ml': ({'M':1,'P':1,'E':1,'A':1}, {'M':25,'P':25,'E':25,'A':25}),
+  'chem_proc': ({'C':2,'M':1,'R':1}, {'C':50,'M':20,'R':30}),
+  'proc_safety': ({'C':1,'M':1,'R':1}, {'C':20,'M':25,'R':55}),
+  'energy_sys': ({'M':1,'R':2,'E':1,'P':1}, {'M':15,'R':40,'E':30,'P':15}),
+  'energy_power': ({'M':2,'E':2,'R':1}, {'M':25,'E':55,'R':20}),
 }
 
 MAJORS = [
@@ -1067,6 +1071,73 @@ GRE = {
  'ICL-AI': ('not_required', '帝国理工计算系明确所有计算机类硕士不要求 GRE。'),
  'ICL-AIML': ('not_required', '帝国理工计算系明确所有计算机类硕士不要求 GRE。'),
 }
+# ================================================================ 过程 / 能源（2026-12-30 新增 9 个项目）
+_PE_EXCL_CS = ['UCST','UICS','UAIT-TC','UAIT-SIP','UDSB','UDMT']
+add(tmpl='chem_proc', id='ICL-ACE', uni='Imperial College London', uni_cn='帝国理工学院', country='英国',
+ name='MSc Advanced Chemical Engineering', name_cn='高级化学工程硕士', field='过程/化工',
+ background='2:1，工程、物理科学、数学、生命科学或生物医学学科背景（官网 minimum entry standard）。',
+ prereq='工程/数理/生命科学学位即可申请；课程默认学生具备化工基础（化工热力学、传递过程、反应工程），IChemE 认证。',
+ gpa_lang='2:1；雅思 6.5（各项≥6.0）', gre='不需要',
+ note='IChemE 认证的化工系旗舰项目。XJTLU 工科的“Engineering 2:1”满足学位门槛，但课程表没有任何化学/化工课，需补化工热力学、传递过程与反应工程，属于跨学科申请，按模型评估为 D（跨度大，需补课）。',
+ url='https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-chemical-engineering/', exclude=_PE_EXCL_CS)
+add(tmpl='chem_proc', id='MAN-ACE', uni='The University of Manchester', uni_cn='曼彻斯特大学', country='英国',
+ name='MSc Advanced Chemical Engineering', name_cn='高级化学工程硕士', field='过程/化工',
+ background='2:1（化学工程或密切相关工程学科）；2:2 也会被考虑。',
+ prereq='化学工程或相关工程学位；课程含化工过程设计与优化。',
+ gpa_lang='2:1；雅思 6.5（写作 6.5，其余单项≥6.0）', gre='不需要',
+ note='曼大化工系 MSc。官网接受 2:1 工程学科（含 2:2 个案），但课程建立在化工本科核心（物料/能量衡算、传递过程、反应工程）之上；XJTLU 工科无化学/化工模块，按模型评估为 D（跨度大）。',
+ url='https://www.manchester.ac.uk/study/postgraduate-certificate-diploma/postgraduate-certificate-courses/07354/msc-advanced-chemical-engineering/', exclude=_PE_EXCL_CS)
+add(tmpl='chem_proc', id='BHM-ACE', uni='University of Birmingham', uni_cn='伯明翰大学', country='英国',
+ name='MSc Advanced Chemical Engineering', name_cn='高级化学工程硕士', field='过程/化工',
+ background='2:1 荣誉学位，相关学科。',
+ prereq='化学工程或相关工程/科学学科；课程覆盖过程工程、单元操作与可持续发展。',
+ gpa_lang='2:1；雅思 6.5（各项≥6.0）', gre='不需要',
+ note='伯明翰化工系项目（官网：Help global industries create a healthier and more sustainable future）。XJTLU 工科无化工核心，按模型评估为 D（跨度大）。',
+ url='https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/advanced-chemical-engineering-msc', exclude=_PE_EXCL_CS)
+add(tmpl='proc_safety', id='SHEF-PSLP', uni='The University of Sheffield', uni_cn='谢菲尔德大学', country='英国',
+ name='MSc(Eng) Process Safety and Loss Prevention', name_cn='过程安全与损失预防硕士', field='过程/化工',
+ background='2:2 荣誉学位；接受任何工程、科学或技术（Engineering, Science or Technology）学科。',
+ prereq='工程/科学/技术背景即可；课程覆盖过程安全、危害识别、防火防爆、损失预防，IChemE 认证。',
+ gpa_lang='2:2；雅思 6.5（各项≥6.0）', gre='不需要',
+ note='过程安全方向门槛最友好（2:2、任何工程/科学学科）：XJTLU 机械电子/智能制造/电气/电子等均可申，按模型评估为 B（基本匹配，需补化工过程知识）；CS/AI/数据类专业不建议。',
+ url='https://www.sheffield.ac.uk/postgraduate/taught/courses/2026/process-safety-and-loss-prevention-msceng', exclude=_PE_EXCL_CS)
+add(tmpl='chem_proc', id='KTH-CEEE', uni='KTH Royal Institute of Technology', uni_cn='瑞典皇家理工学院', country='瑞典',
+ name='MSc Chemical Engineering for Energy and Environment', name_cn='能源与环境化学工程硕士', field='过程/化工',
+ background='化学或密切相关 180 ECTS 学士：化学+化工 ≥75 ECTS（其中化工 ≥22.5 ECTS）、数学 ≥20 ECTS、数值分析/计算机 ≥9 ECTS。',
+ prereq='化学/化工本科核心 + 数学 + 数值方法/编程（学分门槛硬性）。',
+ gpa_lang='相关学士；雅思 6.5（总分）', gre='不需要',
+ note='KTH 化工系旗舰（电池、碳捕集、燃料电池、氢能、可再生燃料）。学分门槛写明需要 75 ECTS 化学+化工，XJTLU 工科任何专业都不满足，按模型评估为 D（不建议，除非另修化学/化工课程）。',
+ url='https://www.kth.se/en/studies/master/chemical-engineering-for-energy-and-environment', exclude=_PE_EXCL_CS)
+add(tmpl='energy_sys', id='KTH-SEE', uni='KTH Royal Institute of Technology', uni_cn='瑞典皇家理工学院', country='瑞典',
+ name='MSc Sustainable Energy Engineering', name_cn='可持续能源工程硕士', field='能源',
+ background='机械工程或化学工程 180 ECTS 技术学士（相近领域个案评估）；须修工程热力学 ≥6 ECTS、传热 ≥4 ECTS、流体力学 ≥6 ECTS、编程 ≥4 ECTS。',
+ prereq='工程热力学 + 传热 + 流体力学 + 编程（逐门核查学分）。',
+ gpa_lang='相关学士；雅思 6.5（总分）', gre='不需要',
+ note='KTH 能源工程硕士（太阳能、发电、能源系统转型）。四项先修是硬门槛：XJTLU 课程表里只有 UIME 的 Thermodynamics and Fluid Mechanics 同时覆盖热力学+流体，但仍缺传热与编程，故只对 UIME 评估（B）；机械电子只有流体力学、无热力学/传热，电气强电方向无热流基础，均不纳入。',
+ url='https://www.kth.se/en/studies/master/sustainable-energy-engineering',
+ exclude=['UMRS','UEST','UEEA','UMSE','UINT','UTEL','URBE','UCST','UICS','UAIT-TC','UAIT-SIP','UDSB','UDMT'])
+add(tmpl='chem_proc', id='DTU-CBE', uni='Technical University of Denmark', uni_cn='丹麦技术大学', country='丹麦',
+ name='MSc Chemical and Biochemical Engineering', name_cn='化学与生物化学工程硕士', field='过程/化工',
+ background='相关工程/理工学士（毕业不超过 10 年）；数学 20–25 ECTS、化学 20–25 ECTS、热力学与物理化学 10–15 ECTS、物理 10–15 ECTS。',
+ prereq='数学 + 化学 + 热力学/物理化学 + 物理 组合学分。',
+ gpa_lang='相关学士；雅思 6.5', gre='不需要',
+ note='DTU 化工与生化主力项目。学分构成以化学/物理化学为主，XJTLU 工科不满足化学学分，按模型评估为 D（跨度大）。',
+ url='https://www.dtu.dk/english/education/graduate/msc-programmes/chemical-and-biochemical-engineering', exclude=_PE_EXCL_CS)
+add(tmpl='chem_proc', id='HKUST-CBME', uni='HKUST', uni_cn='香港科技大学', country='中国香港',
+ name='MSc in Chemical and Biomolecular Engineering', name_cn='化学与生物分子工程硕士', field='过程/化工',
+ background='化学工程学士或相关学科二等荣誉学位；或具化工相关经验的专业人士。',
+ prereq='化学工程或相关学科本科。',
+ gpa_lang='雅思 6.0（各项≥5.5）/托福 80', gre='不需要',
+ note='港科大化工系 MSc。官网写明“化学工程学士或相关学科”，XJTLU 工科无化工背景，按模型评估为 D（跨度大）。',
+ url='https://prog-crs.hkust.edu.hk/pgprog/2026-27/msc-cbme', exclude=_PE_EXCL_CS)
+add(tmpl='energy_power', id='UCL-PSE', uni='University College London', uni_cn='伦敦大学学院', country='英国',
+ name='MSc Power Systems Engineering', name_cn='电力系统工程硕士', field='能源',
+ background='2:1，合适的工程学科（如电气、机械、机电等）；须具备应用电学基础知识。',
+ prereq='强电/电力系统 + 数学 + 工程基础。',
+ gpa_lang='2:1；UCL Level 1（雅思 6.5，各项≥6.0）', gre='不需要',
+ note='UCL 机械工程系电力方向 MSc，课程覆盖电力系统、可再生并网、储能与电力市场。UEEA（电力系统/电力电子/发电技术）最对口，UMRS、UEST 具备电学基础亦可；按模型评估 A/B。',
+ url='https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/power-systems-engineering-msc', exclude=_PE_EXCL_CS)
+
 DEFAULT_GRE = ('not_seen', '项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。')
 for t in T:
   st, txt = GRE.get(t['id'], DEFAULT_GRE)
@@ -1101,12 +1172,12 @@ for t in T:
   t.pop('tmpl', None)
 
 out = {
-  'updated': '2026-12-19',
+  'updated': '2026-12-30',
   'scope': '西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典、丹麦、芬兰。',
-  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 8 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
+  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 9 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路、化学/化工过程），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
   'categories': {
     'M': '数学/统计', 'P': '编程/软件', 'D': '数据结构/算法/CS 核心', 'A': 'AI/ML/数据',
-    'E': '电路/电子/器件', 'S': '信号/系统/通信', 'R': '机械/机器人/控制/制造', 'I': '集成电路/半导体'
+    'E': '电路/电子/器件', 'S': '信号/系统/通信', 'R': '机械/机器人/控制/制造', 'I': '集成电路/半导体', 'C': '化学/化工过程'
   },
   'majors': MAJORS,
   'targets': T

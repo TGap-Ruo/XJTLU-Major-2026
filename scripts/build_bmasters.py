@@ -263,8 +263,8 @@ S('HKUST', '香港科技大学', '中国香港', HKUST_GPA, HKUST_GRE, 'recommen
 
 # ================================================================ 香港中文大学 CUHK Business School（11 个项目）
 CUHK_GPA = 'IELTS 6.5 / TOEFL 79（2026-01-21 后新分制 4.5）；英文授课学位可免'
-CUHK_GRE = '全日制申请人可能被要求提交 GMAT/GRE（项目而异）；官网：提交官方成绩者优先'
-S('CUHK', '香港中文大学', '中国香港', CUHK_GPA, CUHK_GRE, 'required_for_specific', [
+CUHK_GRE = '官网 MSc in Finance 等：GMAT/GRE 非强制（not mandatory），但良好成绩会加强申请；商学院通用页称全日制申请人可能被要求提交（按项目）'
+S('CUHK', '香港中文大学', '中国香港', CUHK_GPA, CUHK_GRE, 'optional', [
     dict(id='CUHK-MACC', name='Master of Accountancy (MAcc)', name_cn='会计学硕士', field='会计', tpl='ACC',
          background='认可学士学位且不低于 Second Class honours / B 等级；录取即给予职业资格学分（ACCA 等）',
          prereq='官网未强制会计本科，但项目含审计、税务、财务会计、公司治理等核心课程，会计背景可申请课程豁免',
@@ -416,8 +416,8 @@ S('Nanyang Technological University', '南洋理工大学', '新加坡', NTU_GPA
 
 # ================================================================ 华威大学 Warwick Business School（17 个项目）
 WAR_GPA = 'IELTS 7.0（Band B：两项 6.0/6.5，其余 7.0+）；英文授课学位可免'
-WAR_GRE = '不要求 GMAT/GRE（官网未列）；以本科成绩为主'
-S('University of Warwick', '华威大学', '英国', WAR_GPA, WAR_GRE, 'not_seen', [
+WAR_GRE = '官网 2026 课程页写明：We do not require a GMAT or GRE score（多个项目注明不考虑该成绩）；MSc Accounting & Finance / MSc Finance 等页面提到 700+ 均衡成绩可加强申请，但不作硬性要求'
+S('University of Warwick', '华威大学', '英国', WAR_GPA, WAR_GRE, 'not_required', [
     dict(id='WAR-AFM', name='Accounting & Financial Management MSc', name_cn='会计与金融管理硕士', field='会计', tpl='AF',
          background='2:1 学位（不限本科专业）；官网：强定量能力有优势',
          prereq='欢迎所有专业；强定量能力（数学/统计课程）是加分项',
@@ -507,8 +507,8 @@ S('University of Warwick', '华威大学', '英国', WAR_GPA, WAR_GRE, 'not_seen
 
 # ================================================================ 曼彻斯特大学 Alliance Manchester Business School（13 个项目）
 MAN_GPA = 'IELTS 6.5（写作 6.5，其余单项≥6.0；以项目页为准）；英文授课学位可免'
-MAN_GRE = '不要求 GMAT/GRE；以本科成绩（2:1 / 平均分 60%）为主'
-S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 'not_seen', [
+MAN_GRE = '官网：A GMAT/GRE is not required to apply（以本科成绩 2:1 / 均分与课程背景为主）'
+S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 'not_required', [
     dict(id='MAN-ACC', name='MSc Accounting', name_cn='会计学硕士', field='会计', tpl='ACC',
          background='2:1（平均分 60%）及以上；官网：须为会计专业学位或同等学历，会计科目成绩优异者优先',
          prereq='硬性：会计本科（或同等会计课程背景）',
@@ -579,6 +579,49 @@ S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 
 # ================================================================ 英国 12 校（LSE / Imperial / UCL / Edinburgh / KCL / Bristol / Glasgow / Birmingham / Leeds / Durham / Southampton / Nottingham）
 from bmasters_uk import add_uk
 add_uk(S, TPL)
+
+# ================================================================ GMAT/GRE 复核（2026-12-30，按各校官网项目页逐条核对）
+_GRE_FIX = {
+    # 曼彻斯特：会计/金融四个项目官网写明「申请时不要求，但定量课程不足者可能被要求在初审后补交」
+    'MAN-ACC': ('required_for_specific', '官网：申请时不需要 GMAT/GRE，但若学位定量课程不足，招生团队可能在初审后要求补交（MSc Accounting）'),
+    'MAN-AF': ('required_for_specific', '官网：申请时不需要 GMAT/GRE，但若学位定量课程不足，招生团队可能在初审后要求补交（MSc Accounting and Finance）'),
+    'MAN-FIN': ('required_for_specific', '官网：申请时不需要 GMAT/GRE，但若学位定量课程不足，招生团队可能在初审后要求补交（MSc Finance）'),
+    'MAN-QFIN': ('required_for_specific', '官网：申请时不需要 GMAT/GRE，但若学位定量课程不足，招生团队可能在初审后要求补交（MSc Quantitative Finance）'),
+    # LSE：按项目逐条核对（项目页写明「无英国本科学位者必须提交」的为 required_for_specific）
+    'LSE-ACCAF': ('required_for_specific', '官网：无英国本科学位的申请人必须提交 GMAT 或 GRE（Additional tests）'),
+    'LSE-ACCAN': ('required_for_specific', '官网：无英国本科学位的申请人必须提交 GMAT 或 GRE（Additional tests）'),
+    'LSE-ACCS': ('not_required', '官网项目页未要求 GMAT/GRE（无 Additional tests 条款）'),
+    'LSE-FIN': ('required_for_specific', '官网：无英国本科学位者必须提交 GMAT 或 GRE（GMAT strongly preferred）；英国学位者建议提交'),
+    'LSE-FINPE': ('required_for_specific', '官网：无英国本科学位者必须提交 GMAT 或 GRE（GMAT strongly preferred）'),
+    'LSE-FINRISK': ('required_for_specific', '官网：无英国本科学位者必须提交 GMAT 或 GRE（GMAT strongly preferred）'),
+    'LSE-FINEC': ('required_for_specific', '官网：无英国三年制本科学位者必须提交 GMAT 或 GRE'),
+    'LSE-FINMATH': ('not_required', '官网项目页未要求 GMAT/GRE'),
+    'LSE-REEF': ('not_required', '官网项目页未要求 GMAT/GRE'),
+    'LSE-ECON': ('required_for_specific', '官网：不持英国经济学本科学位者须提交 GRE（Additonal tests：GRE/GMAT requirement）'),
+    'LSE-ECON2': ('required', '官网：所有申请人必须提交 GRE 成绩（All applicants must submit a GRE score）'),
+    'LSE-EME': ('required_for_specific', '官网：不持英国经济学本科学位者须提交 GRE'),
+    'LSE-EECC': ('not_required', '官网项目页未要求 GMAT/GRE'),
+    'LSE-MGT': ('required_for_specific', '官网：无英国本硕学位者必须提交 GMAT 或 GRE；英国学位者可选提交（量化能力证明）'),
+    'LSE-GMGT': ('required_for_specific', '官网：无英国本硕学位者必须提交 GMAT 或 GRE'),
+    'LSE-MISDI': ('optional', '官网：GRE/GMAT is not required，但好成绩会让申请更有优势'),
+    'LSE-MSEA': ('required', '官网：所有申请人须提交 GMAT 或 GRE（仅 LSE 在读/校友特定专业可豁免）'),
+    'LSE-MKT': ('required_for_specific', '官网：建议所有申请人提交 GMAT/GRE；无英国本硕学位者必须提交'),
+    'LSE-HRO': ('optional', '官网：GRE/GMAT is not required；好成绩可能加分'),
+    'LSE-SIE': ('optional', '官网：GMAT/GRE is not required；好成绩可能加分'),
+    'LSE-ORA': ('not_required', '官网项目页未要求 GMAT/GRE'),
+    # UCL
+    'UCL-ECON': ('required_for_specific', '官网：本科主要在英国以外完成的申请人必须提交 GRE General，Quantitative ≥162'),
+    'UCL-FIN': ('optional', '官网：GMAT/GRE 不要求；GRE Quant 162+ 或 GMAT/GMAT Focus ≥80th percentile 可加分（strong scores add weight）'),
+    'UCL-FDS': ('optional', '官网：initial application 不要求 GRE/GMAT；GRE Quantitative ≥165 可加分'),
+    'UCL-CIL': ('not_required', '官网：this programme does not require GMAT/GRE（有成绩可自愿提交）'),
+    # 爱丁堡：商学院 FAQ 写明 MSc 均不需要 GMAT，但 CCFI 可能要求
+    'ED-CCFI': ('optional', '官网：GMAT/GRE 非申请必需；若学术背景未达最低要求，可能被要求补交（GMAT 555+ / 旧版 600+；GRE 315+）'),
+    # 南安普顿
+    'SOU-ECON': ('optional', '官网：GMAT/GRE not required；强 GRE Quant（162+）或 GMAT/GMAT Focus（≥80th percentile）可加分'),
+}
+for t in T:
+    if t['id'] in _GRE_FIX:
+        t['gre_status'], t['gre'] = _GRE_FIX[t['id']]
 
 TPL['WM'] = ({'F': 1, 'M': 1, 'E': 1}, {'F': 45, 'M': 35, 'E': 20})
 TPL['ACCS'] = ({'A': 2, 'F': 1, 'E': 1}, {'A': 60, 'F': 25, 'E': 15})

@@ -214,6 +214,7 @@
       <a href="compare.html">工科课程对比</a>
       <a href="masters.html">工科硕士匹配</a>
       <a href="bmasters.html" aria-current="page">商科硕士匹配</a>
+      <a href="smasters.html">理科硕士匹配</a>
       <a href="about.html">关于与源文件</a>
     </nav>
   </div>
@@ -346,7 +347,7 @@
         </div>
       </div>
       <div class="method-box" style="margin-top:16px">
-        <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的各商学院官网项目页 / 招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，不包含英语、翻译、信息与计算科学等非商科专业。语言、均分与 GRE 只摘录官网页面明确信息，未列出的以官网当年申请页为准；该页面不构成申请承诺。
+        <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的各商学院官网项目页 / 招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，不包含英语、翻译、信息与计算科学等非商科专业。语言、均分与 GMAT/GRE 只摘录官网页面明确信息（2026-12-30 已按各校官网逐条复核：页面用「不要求 / 可选 / 部分申请人必须 / 必须提交」四种口径标注），未列出的以官网当年申请页为准；该页面不构成申请承诺。
         <details class="src-details"><summary>查看全部 277 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
       </div>
     </section>
@@ -367,6 +368,7 @@
           <li><a href="compare.html">工科课程对比</a></li>
           <li><a href="masters.html">工科硕士匹配</a></li>
           <li><a href="bmasters.html">商科硕士匹配</a></li>
+          <li><a href="smasters.html">理科硕士匹配</a></li>
           <li><a href="about.html">关于与源文件</a></li>
         </ul>
       </div>
@@ -404,8 +406,8 @@
     X: {t:'X · 不适用', short:'X', desc:'该项目明确要求非计算机背景'}
   };
   var GRE_LABELS = {
-    required:'必须提交 GRE', required_for_specific:'部分申请人必须 GRE', recommended:'推荐但不强制',
-    optional:'可选提交', not_required:'明确不要求', not_seen:'官网未列 GRE'
+    required:'必须提交 GMAT/GRE', required_for_specific:'部分申请人必须 GMAT/GRE', recommended:'推荐但不强制',
+    optional:'可选提交', not_required:'不要求 GMAT/GRE', not_seen:'官网未列 GMAT/GRE'
   };
   var GAP_INFO = {
     Q: {name:'数学与统计', courses:'微积分、线性代数、概率论与数理统计、计量经济学、统计建模', how:'商科项目里的硬门槛（MSc Finance / Quantitative Finance / Actuarial / Business Analytics 尤其明显）。优先在校内修有学分的统计或计量课；MOOC 只能作学习证明。'},
@@ -563,7 +565,7 @@
       '<p class="mt-block"><b>官方背景：</b>' + esc(t.background) + '</p>' +
       '<p class="mt-block"><b>先修要求：</b>' + esc(t.prereq) + '</p>' +
       '<p class="mt-block"><b>均分/语言：</b>' + esc(t.gpa_lang) + '</p>' +
-      '<div class="mt-gre"><span class="gre-badge gre-' + esc(t.gre_status || 'not_seen') + '">' + esc(GRE_LABELS[t.gre_status] || 'GRE') + '</span><span class="gre-txt"><b>GRE：</b>' + esc(t.gre) + '</span></div>' +
+      '<div class="mt-gre"><span class="gre-badge gre-' + esc(t.gre_status || 'not_seen') + '">' + esc(GRE_LABELS[t.gre_status] || 'GRE') + '</span><span class="gre-txt"><b>GMAT/GRE：</b>' + esc(t.gre) + '</span></div>' +
       (t.note ? '<p class="mt-block"><b>选校提示：</b>' + esc(t.note) + '</p>' : '') +
       '<a class="mt-link" href="' + esc(t.url) + '" target="_blank" rel="noopener">查看官网要求 ↗</a>' +
     '</article>';
