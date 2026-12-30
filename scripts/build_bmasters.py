@@ -62,19 +62,19 @@ MAJORS = [
         'code': 'UACC', 'cn': '会计学', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BMan',
         'profile': {'Q': 1, 'E': 1, 'F': 1, 'A': 2, 'M': 1, 'K': 0, 'D': 1, 'R': 1},
         'note': '会计课程覆盖最完整：财务会计、管理会计、审计、税务、财务报告、公司报告与分析、会计舞弊等 15 门以上 ACC 课，会计与审计直接对外部报表与鉴证（A=2）；财务管理/企业金融（FIN301）只构成金融基础（F=1），没有投资学、衍生品与风险管理课；定量只有“定量方法”与“会计与金融计量经济学”两门（Q=1）；ACC102 人工智能驱动的数据分析 + 会计数据分析 + 会计高级信息系统属于数据分析应用，无编程/数据库课（D=1）；整个培养方案没有市场营销课程（K=0）。',
-        'summary': '主申 MSc Accounting / Accounting & Finance / Accounting Analytics（HKU、HKUST、CUHK、NUS、NTU、Warwick、Manchester 都有对口项目）。MSc Finance 只到有条件：Warwick 的 Finance 明确列出数学/统计/物理/计算机等定量学位，会计学位需另补定量证明；纯数据/Business Analytics 类项目需要补编程与统计。市场营销类项目跨度大，不建议主申。',
+        'summary': '主申 MSc Accounting / Accounting & Finance / Accounting Analytics（HKU、HKUST、CUHK、NUS、NTU、Warwick、Manchester、LSE、Imperial、UCL、Edinburgh、Bristol、Glasgow 都有对口项目）。MSc Finance 只到有条件：Warwick 的 Finance 明确列出数学/统计/物理/计算机等定量学位，会计学位需另补定量证明；纯数据/Business Analytics 类项目需要补编程与统计。市场营销类项目跨度大，不建议主申。',
     },
     {
         'code': 'UIBL', 'cn': '国际商务（含语言）', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BMan',
         'profile': {'Q': 1, 'E': 1, 'F': 1, 'A': 0, 'M': 2, 'K': 1, 'D': 1, 'R': 1},
         'note': '管理类课程覆盖最广：跨国管理、人力资源管理、国际劳资关系、企业社会责任、战略管理与商业政策、国际人力资源管理、亚太商业，且配套 8 级日语/西班牙语（M=2，只有 UIBL 有真正的语言序列）；仍无一门会计课（A=0）；量化只有“管理研究中的定量研究方法”（Q=1）；金融只有 FIN102 金融学基础一门（F=1）；数据分析只有 IOM105 管理决策中的人工智能一门入门课（D=1）。',
-        'summary': '主申 MSc International Business / International Management / Management（Warwick、Manchester、HKU、CUHK、NUS、NTU、UNSW 都有对口项目），多语言背景在港新项目与 CEMS 方向有辨识度。会计金融类项目只能到有条件：无会计课、金融仅一门导论。金融硕士与商业分析硕士基本不在射程内。',
+        'summary': '主申 MSc International Business / International Management / Management（Warwick、Manchester、UCL、KCL、Edinburgh、Bristol、Glasgow、HKU、CUHK、NUS、NTU 都有对口项目），多语言背景在港新项目与 CEMS 方向有辨识度。会计金融类项目只能到有条件：无会计课、金融仅一门导论。金融硕士与商业分析硕士基本不在射程内。',
     },
     {
         'code': 'UBAD', 'cn': '工商管理', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BMan',
         'profile': {'Q': 1, 'E': 1, 'F': 1, 'A': 1, 'M': 2, 'K': 2, 'D': 1, 'R': 1},
         'note': '典型的通才结构：管理/组织/战略/运营/项目管理/创业 10 门以上（M=2），市场营销 5 门（基础、市场调研、服务营销、营销战略、企业传播，K=2）；会计只有 ACC105、金融只有 FIN102 两门导论（A=1、F=1）；定量仅 IOM121 商业统计（Q=1）；数据只有 IOM105 一门 AI 决策导论（D=1）。',
-        'summary': '走 MSc Management / Marketing / Marketing & Strategy / Entrepreneurship / Digital Transformation 这类通才项目最合适（Warwick、Manchester、HKU、CUHK、NUS、UNSW 都有）。会计金融、经济、商业分析类项目属于有条件或跨度大：缺中级会计/金融/计量课程。',
+        'summary': '走 MSc Management / Marketing / Marketing & Strategy / Entrepreneurship / Digital Transformation 这类通才项目最合适（Warwick、Manchester、UCL、KCL、Edinburgh、Bristol、Leeds、Birmingham、HKU、CUHK、NUS 都有）。会计金融、经济、商业分析类项目属于有条件或跨度大：缺中级会计/金融/计量课程。',
     },
     {
         'code': 'UMKT', 'cn': '市场营销（2025/26 版）', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BMan',
@@ -98,31 +98,31 @@ MAJORS = [
         'code': 'UECO', 'cn': '经济学', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BEcon',
         'profile': {'Q': 2, 'E': 2, 'F': 1, 'A': 1, 'M': 1, 'K': 0, 'D': 1, 'R': 1},
         'note': '经济理论（微观/宏观导论 + 中级 I/II + 高级宏观 + 数理经济学 + 博弈论 + 行为/实验经济学，E=2）与定量（经济与商业数学、统计实践、计量经济学 I/II、高级计量、动态方法，Q=2）是 11 个专业里最完整的经济学序列；金融只有精要、财务管理、金融科技、企业金融、金融经济学等导论到中级课程（F=1，无投资学/衍生品/风险）；会计两门、营销为零（K=0）；论文为 BUS303。',
-        'summary': '主申 MSc Economics / Economics & Finance / Finance & Economics / 经济政策类项目（HKU MEcon、HKUST MSc Econ、CUHK、Warwick、Manchester、UNSW 都可）。金融类项目到基本匹配：Warwick 的 Finance/Economics 要求强数学统计背景，UECO 的计量与数理序列可以部分支撑，但投资学、公司金融上限只到中级；会计与管理类为通才/有条件路线。',
+        'summary': '主申 MSc Economics / Economics & Finance / Finance & Economics / 经济政策类项目（HKU MEcon、HKUST MSc Econ、CUHK、Warwick、Manchester、LSE、UCL、Edinburgh、Bristol、Glasgow 都可）。金融类项目到基本匹配：Warwick 的 Finance/Economics 要求强数学统计背景，UECO 的计量与数理序列可以部分支撑，但投资学、公司金融上限只到中级；会计与管理类为通才/有条件路线。',
     },
     {
         'code': 'UECF', 'cn': '经济与金融', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BEcon',
         'profile': {'Q': 2, 'E': 2, 'F': 2, 'A': 1, 'M': 1, 'K': 0, 'D': 1, 'R': 1},
         'note': '经济 + 金融双主线：中级微观/宏观、高级宏观、数理经济学、博弈论、货币经济学、金融经济学（E=2）；公司金融、金融工具、投资学、金融风险管理、金融计量经济学、金融科技（F=2），是 11 个专业里唯一同时具备投资学与公司金融；概率论与数理统计 + 计量经济学 + 金融计量（Q=2）；会计 3 门（A=1）；仅一门数据分析入门（ACC102，D=1）；无营销课（K=0）。',
-        'summary': '主申 MSc Finance / Economics & Finance / Financial Economics / Financial Risk / Investment 类项目（HKU MFin、HKUST MFin、CUHK MScFin、NUS MScFin、Warwick MSc Finance / Finance & Economics、Manchester MSc Finance、UNSW Master of Finance 都对口）。Quantitative Finance / Financial Engineering 属于基本匹配但数学深度不如数学/工程背景。会计与营销类项目不建议主申。',
+        'summary': '主申 MSc Finance / Economics & Finance / Financial Economics / Financial Risk / Investment 类项目（HKU MFin、HKUST MFin、CUHK MScFin、NUS MScFin、Warwick MSc Finance / Finance & Economics、Manchester MSc Finance、LSE MSc Finance、Imperial MSc Finance、UCL MSc Finance、Edinburgh、Bristol、Glasgow 都对口）。Quantitative Finance / Financial Engineering 属于基本匹配但数学深度不如数学/工程背景。会计与营销类项目不建议主申。',
     },
     {
         'code': 'UFDA', 'cn': '金融学（金融与数据分析）', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BSc',
         'profile': {'Q': 2, 'E': 1, 'F': 2, 'A': 1, 'M': 1, 'K': 0, 'D': 2, 'R': 1},
         'note': '金融与数据双核：公司金融、财务管理、投资学、衍生证券、金融风险管理、量化投资、银行业与金融体系、国际金融、金融科技（F=2）；Python 数据分析、计算方法（Python）、金融大数据管理、商业数据可视化、金融文本分析、金融数据挖掘、金融机器学习、区块链、AI 与数字金融分析（D=2，是 11 个专业里编程与机器学习数据课程最多的）；定量为定量方法 + 计量 I/II（Q=2）；会计只有财务会计导论与财务报告 I（A=1）；无营销课（K=0）。',
-        'summary': '主申 MSc Finance / Financial Technology / Quantitative Finance / Financial Analytics / Business Analytics 的金融方向（HKU MFFinTech、HKUST MSc Fintech、CUHK MScFin、NUS MScFin、Warwick MSc Finance / FinTech、Manchester MSc Quantitative Finance 均对口）。纯 Economics 项目到基本匹配（只有一门风险与不确定性经济学）；会计管理类不建议主申。',
+        'summary': '主申 MSc Finance / Financial Technology / Quantitative Finance / Financial Analytics / Business Analytics 的金融方向（HKU MFFinTech、HKUST MSc Fintech、CUHK MScFin、NUS MScFin、Warwick MSc Finance / FinTech、Manchester MSc Quantitative Finance、Imperial MSc Risk Management & Financial Engineering、UCL MSc Finance、LSE MSc Finance & Private Equity、Edinburgh、Bristol、Glasgow 均对口）。纯 Economics 项目到基本匹配（只有一门风险与不确定性经济学）；会计管理类不建议主申。',
     },
     {
         'code': 'UIMS', 'cn': '信息管理与信息系统', 'school': '西浦国际商学院（IBSS）', 'campus': '苏州', 'degree': 'BMan',
         'profile': {'Q': 1, 'E': 1, 'F': 1, 'A': 1, 'M': 2, 'K': 1, 'D': 2, 'R': 1},
         'note': '数据与系统课程是 11 个专业里最重的：数据库系统、高级数据库、Java、面向对象进阶、软件工程 I/II、算法基础、商业智能、商业大数据分析、大数据分析、机器学习、网络安全、电子商务系统/技术（D=2，同时有编程、数据库与机器学习）；管理侧有信息系统项目管理、数字化、电商模式与战略、创业（M=2）；经济/金融/会计各 1-2 门（E=1、F=1、A=1）；营销只有 e-Marketing 与国际营销两门选修（K=1）。',
-        'summary': '主申 MSc Business Analytics / Information Systems Management / FinTech / Digital Innovation / E-commerce 方向（HKUST MSc ISM、CUHK MSc ISTM、NUS MSBA、Warwick BA & AI、Manchester BA & AI 对口）。管理通才与营销项目也能匹配；纯金融硕士（投资/衍生品）与会计硕士只到有条件——缺中级金融与会计核心课。',
+        'summary': '主申 MSc Business Analytics / Information Systems Management / FinTech / Digital Innovation / E-commerce 方向（HKUST MSc ISM、CUHK MSc ISTM、NUS MSBA、Warwick BA & AI、Manchester BA & AI、UCL MSc Business Analytics、Imperial MSc Business Analytics、Edinburgh、Bristol、Leeds、Nottingham、Durham 对口）。管理通才与营销项目也能匹配；纯金融硕士（投资/衍生品）与会计硕士只到有条件——缺中级金融与会计核心课。',
     },
     {
         'code': 'USCM', 'cn': '供应链管理（智能供应链）', 'school': '智能金融与商业学院（太仓）', 'campus': '太仓', 'degree': 'BMan',
         'profile': {'Q': 2, 'E': 0, 'F': 1, 'A': 1, 'M': 2, 'K': 1, 'D': 1, 'R': 1},
         'note': '供应链全链路：供应链运营、需求预测、生产计划与控制、库存与仓储、采购与谈判、物流与分销、供应链金融、供应链建模与优化、供应链数字化、精益/质量/流程/项目管理、SAP/ERP（M=2）；定量管理课程（管理科学分析工具、需求预测、库存建模、供应链建模与优化，Q=2）；数据类有商业应用编程、数据挖掘应用、数据可视化与数据分析、工业互联网，但均为 2.5 学分短课且无机器学习/统计推断（D=1，不给 2 级）；无经济学课程（E=0）；金融与管理会计各一门 2.5 学分短课（F=1、A=1）。',
-        'summary': '主申 MSc Supply Chain / Operations / Logistics / Project Management 与 Management、Business Analytics（偏运营分析）方向（HKUST MSc GO、Warwick、Manchester MSc Operations, Project & SCM、CUHK、NUS、UNSW 等）。经济学与纯金融、会计项目跨度大：无经济学课程、金融仅一门短课；若申 BA，需要补统计与编程。',
+        'summary': '主申 MSc Supply Chain / Operations / Logistics / Project Management 与 Management、Business Analytics（偏运营分析）方向（HKUST MSc GO、Warwick、Manchester MSc Operations, Project & SCM、CUHK、NUS、Warwick WMG、Bristol、Leeds、Nottingham、Durham 等）。经济学与纯金融、会计项目跨度大：无经济学课程、金融仅一门短课；若申 BA，需要补统计与编程。',
     },
 ]
 
@@ -576,73 +576,10 @@ S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 
          url='https://www.alliancembs.manchester.ac.uk/study/masters/msc-business-psychology/'),
 ])
 
-# ================================================================ 新南威尔士大学 UNSW Business School（12 个项目）
-UNSW_GPA = 'IELTS 6.5（单项≥6.0）；英文授课学位可免'
-UNSW_GRE = '不要求 GMAT/GRE；WAM 60-64% 的申请人可用 GMAT 600（Focus Edition 565）补足'
-S('UNSW Sydney', '新南威尔士大学', '澳大利亚', UNSW_GPA, UNSW_GRE, 'not_required', [
-    dict(id='UNSW-ACT', name='Master of Actuarial Studies', name_cn='精算学硕士', field='精算/风险', tpl='ACTU',
-         background='认可学士学位；官网：偏好数学、精算、统计、计量经济、工程、物理、金融工程、数据科学等定量背景',
-         prereq='强定量背景（数学/统计/精算）',
-         note='澳洲精算方向：UECF（概率统计 + 金融计量）最接近，但精算/数学课程深度明显不足。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-actuarial-studies'),
-    dict(id='UNSW-ACTE', name='Master of Actuarial Studies (Extension)', name_cn='精算学硕士（延长）', field='精算/风险', tpl='ACTU',
-         background='认可学士学位；定量背景要求同精算学硕士，学制更长',
-         prereq='强定量背景（数学/统计/精算）',
-         note='延长版给非精算背景更多过渡空间，但仍要求强数学；UECF/UFDA 可作冲刺。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-actuarial-studies-extension'),
-    dict(id='UNSW-APEC', name='Master of Applied Economics', name_cn='应用经济学硕士', field='经济', tpl='ECONA',
-         background='认可学士学位（不限专业，面向多元背景毕业生）',
-         prereq='不限专业；建议有经济学与定量基础',
-         note='应用经济学：UECO/UECF 对口；其他商科专业只有入门经济学 + 商业统计，属有条件。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-applied-economics'),
-    dict(id='UNSW-COMM', name='Master of Commerce', name_cn='商学硕士', field='商学（综合）', tpl='CONV',
-         background='认可学士学位且 WAM ≥65%（credit average）；WAM 60-64% 需 GMAT 600',
-         prereq='不限本科专业；15 个专业方向可选',
-         note='UNSW 最灵活的综合商科硕士：15 个方向（会计、金融、营销、商业分析、HRM 等），所有商科专业都可找到对口方向。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-commerce'),
-    dict(id='UNSW-COMME', name='Master of Commerce (Extension)', name_cn='商学硕士（延长）', field='商学（综合）', tpl='CONV',
-         background='认可学士学位且 WAM ≥65%；WAM 60-64% 需 GMAT 600',
-         prereq='不限本科专业；15 个专业方向 + 实习/研究路径',
-         note='两年制延长版：可修两个方向或加实习，适合跨方向（如会计 + 数据）组合。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-commerce-extension'),
-    dict(id='UNSW-ECON', name='Master of Economics', name_cn='经济学硕士', field='经济', tpl='ECON',
-         background='认可学士学位；官网：面向希望系统训练经济学与定量方法的毕业生',
-         prereq='偏好经济学或定量背景（微观、宏观、计量）',
-         note='UECO/UECF 对口；其他商科专业缺中级经济理论与计量。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-economics'),
-    dict(id='UNSW-FIN', name='Master of Finance', name_cn='金融学硕士', field='金融', tpl='FIN',
-         background='认可学士学位；官网：2026 年新开设，面向金融与定量背景',
-         prereq='偏好金融/定量背景',
-         note='UECF、UFDA 对口；UECO 属基本匹配。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-finance'),
-    dict(id='UNSW-FINA', name='Master of Financial Analysis', name_cn='金融分析硕士', field='会计', tpl='AF',
-         background='认可学士学位；官网：建立在会计和/或金融的实质学习之上（需会计/金融背景）',
-         prereq='需会计和/或金融的本科课程基础',
-         note='会计 + 金融分析：UACC、UECF、UFDA 可申（需核对会计/金融课量）。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-financial-analysis'),
-    dict(id='UNSW-IB', name='Master of International Business', name_cn='国际商务硕士', field='管理', tpl='IB',
-         background='认可学士学位（不限专业）',
-         prereq='不限本科专业',
-         note='UIBL 最对口（跨国管理、国际 HRM、国际商法、语言）；其他管理类专业为通才路线。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-international-business'),
-    dict(id='UNSW-MPA', name='Master of Professional Accounting', name_cn='专业会计硕士', field='会计', tpl='CONV',
-         background='认可学士学位；官网：适合几乎没有会计背景的毕业生（little to no background in accounting）',
-         prereq='不限专业（面向非会计背景）',
-         note='CPA 认证的会计转换项目：非会计专业可申；UACC 可申请课程豁免缩短学制。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-professional-accounting'),
-    dict(id='UNSW-MPAE', name='Master of Professional Accounting (Extension)', name_cn='专业会计硕士（延长）', field='会计', tpl='CONV',
-         background='认可学士学位；同 MPA，另可选 CPA Program 方向',
-         prereq='不限专业（面向非会计背景）',
-         note='延长版可选修 CPA Australia 方向课程，学制 2 年。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-professional-accounting-extension'),
-    dict(id='UNSW-TAX', name='Master of Taxation', name_cn='税务硕士', field='会计', tpl='ACC',
-         background='认可学士学位；官网：面向税务专业人士与从业者',
-         prereq='偏好会计/法律/税务背景（课程为澳洲税法与税务实务）',
-         note='澳洲税法方向：UACC 的税务合规、高级税务最对口；其他专业需补税法与会计。',
-         url='https://www.unsw.edu.au/study/postgraduate/master-of-taxation'),
-])
+# ================================================================ 英国 12 校（LSE / Imperial / UCL / Edinburgh / KCL / Bristol / Glasgow / Birmingham / Leeds / Durham / Southampton / Nottingham）
+from bmasters_uk import add_uk
+add_uk(S, TPL)
 
-# ---------------------------------------------------------------- 补充模板
 TPL['WM'] = ({'F': 1, 'M': 1, 'E': 1}, {'F': 45, 'M': 35, 'E': 20})
 TPL['ACCS'] = ({'A': 2, 'F': 1, 'E': 1}, {'A': 60, 'F': 25, 'E': 15})
 TPL['CONV'] = ({'M': 1}, {'M': 100})
@@ -685,7 +622,7 @@ def main():
         })
     data = {
         'updated': '2026-12-30',
-        'scope': '西浦 11 个商科本科专业（IBSS 10 个 + 太仓智能金融与商业学院 1 个）× 8 所商学院 92 个硕士项目',
+        'scope': '西浦 11 个商科本科专业（IBSS 10 个 + 太仓智能金融与商业学院 1 个）× 19 所商学院（中国香港 3、新加坡 2、英国 14）× 277 个硕士项目',
         'method': '匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。',
         'categories': CATS,
         'majors': [dict(code=m['code'], cn=m['cn'], school=m['school'], campus=m['campus'], degree=m['degree'],
