@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>商科硕士匹配 · 西浦商科专业图鉴</title>
-<meta name="description" content="西交利物浦大学 11 个商科专业的硕士申请课程匹配分析：19 所商学院 277 个硕士项目（会计、金融、经济、管理、营销、商业分析、供应链、精算等）的官方先修要求与课程表比对，含补课建议。">
+<meta name="description" content="西交利物浦大学 11 个商科专业的硕士申请课程匹配分析：25 所商学院 297 个硕士项目（会计、金融、经济、管理、营销、商业分析、供应链、精算等）的官方先修要求与课程表比对，含补课建议。">
 <link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 <style>
   .mt-hero{padding:44px 0 30px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#F8FAFC 0%,#fff 100%)}
@@ -205,6 +205,16 @@
     table.fit-matrix thead th{font-size:10px}
     .method-box{padding:14px}
   }
+  .filter-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+  .fit-search{height:36px;border:1px solid var(--line);border-radius:999px;background:#fff;padding:0 14px;font-size:12.5px;color:var(--ink);min-width:200px}
+  .uni-group{margin:26px 0 6px}
+  .uni-group:first-child{margin-top:6px}
+  .uni-group-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:6px 2px 10px;border-bottom:2px solid var(--line)}
+  .uni-group-head h3{margin:0;font-size:1.06rem;color:var(--navy);letter-spacing:0}
+  .uni-group-head .ug-badge{font-size:11px;padding:1px 9px;border-radius:999px;background:#E0ECFA;color:var(--navy);font-weight:600}
+  .uni-group-head .ug-meta{font-size:12px;color:var(--muted)}
+  .uni-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+  @media (max-width:820px){.uni-cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -237,11 +247,11 @@
       <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span>商科硕士匹配</span></nav>
       <span class="eyebrow">Business Master's Pathway Atlas · 2026-12-30 核对</span>
       <h1>西浦商科<br>能申哪些硕士？</h1>
-      <p class="lead">覆盖西浦<strong>国际商学院（IBSS）10 个</strong>与<strong>太仓智能金融与商业学院 1 个</strong>（智能供应链）共 11 个商科本科专业。把每个专业的课程表与<strong>19 所商学院 277 个硕士项目</strong>的官方先修要求逐项比对（中国香港 3 所、新加坡 2 所、英国 14 所：Warwick、Manchester、LSE、Imperial、UCL、Edinburgh、KCL、Bristol、Glasgow、Birmingham、Leeds、Durham、Southampton、Nottingham；会计、金融、经济、管理、营销、商业分析、供应链、精算、金融科技、房地产、ESG、人力资源）：哪些可以直接申、哪些只需要补 1–2 门课、哪些跨度太大不建议。</p>
+      <p class="lead">覆盖西浦<strong>国际商学院（IBSS）10 个</strong>与<strong>太仓智能金融与商业学院 1 个</strong>（智能供应链）共 11 个商科本科专业。把每个专业的课程表与<strong>25 所商学院 297 个硕士项目</strong>的官方先修要求逐项比对（中国香港 3 所、新加坡 2 所、英国 14 所：Warwick、Manchester、LSE、Imperial、UCL、Edinburgh、KCL、Bristol、Glasgow、Birmingham、Leeds、Durham、Southampton、Nottingham；美国 6 所：Johns Hopkins Carey、Rochester Simon、Boston University Questrom、USC Marshall、Maryland Smith、UIUC Gies；会计、金融、经济、管理、营销、商业分析、供应链、精算、金融科技、房地产、ESG、人力资源）：哪些可以直接申、哪些只需要补 1–2 门课、哪些跨度太大不建议。</p>
       <div class="mt-stat-band" aria-label="数据概览">
         <div class="mt-stat"><div class="k">本科专业</div><div class="v">11<small>个</small></div></div>
-        <div class="mt-stat"><div class="k">硕士项目</div><div class="v">277<small>个</small></div></div>
-        <div class="mt-stat"><div class="k">覆盖商学院</div><div class="v">19<small>所</small></div></div>
+        <div class="mt-stat"><div class="k">硕士项目</div><div class="v">297<small>个</small></div></div>
+        <div class="mt-stat"><div class="k">覆盖商学院</div><div class="v">25<small>所</small></div></div>
         <div class="mt-stat"><div class="k">核对日期</div><div class="v" style="font-size:1.15rem">2026-12-30</div></div>
       </div>
       <div class="mt-callout">
@@ -271,19 +281,23 @@
           <h2>可申项目清单与缺口</h2>
           <p>按课程匹配度从高到低排序。A 直接匹配；B 基本匹配、补 1 门左右；C 有条件匹配、需补 1–2 门；D 跨度较大；X 背景不适用。</p>
         </div>
-        <div>
+        <div class="filter-row">
           <select class="fit-select" id="regionFilter" aria-label="按地区筛选">
             <option value="all">全部地区</option>
             <option value="中国香港">中国香港</option>
             <option value="新加坡">新加坡</option>
             <option value="英国">英国</option>
+            <option value="美国">美国</option>
           </select>
+          <select class="fit-select" id="uniFilter" aria-label="按学校筛选"><option value="all">全部学校</option></select>
+          <select class="fit-select" id="fieldFilter" aria-label="按方向筛选"><option value="all">全部方向</option></select>
+          <input class="fit-search" id="searchInput" type="search" placeholder="搜索学校 / 项目名…" aria-label="搜索学校或项目">
         </div>
       </div>
       <div class="fit-bar" id="fitBar" role="group" aria-label="按匹配等级筛选"></div>
       <p class="fit-note" id="fitNote"></p>
       <p class="fit-note" style="margin-top:-6px"><strong>标签说明：</strong>卡片上的“数学/统计相对偏弱（模型 1/2）”等是课程表模型评估，表示你的课程覆盖相对该项目典型要求偏弱，<strong>不是官网判定你缺课或不具备资格</strong>；官网原文要求见每张卡的「官方背景 / 先修要求」。</p>
-      <div class="card-grid" id="targetCards"></div>
+      <div id="targetCards"></div>
     </section>
 
     <section class="mt-section" id="gapSection">
@@ -301,7 +315,7 @@
       <div class="mt-section-head">
         <div>
           <div class="mt-kicker">全部专业总览</div>
-          <h2>11 个商科专业 × 277 个硕士项目匹配矩阵</h2>
+          <h2>11 个商科专业 × 297 个硕士项目匹配矩阵</h2>
           <p>点击任意格子可切换到对应本科专业并查看该项目详情；横向滚动查看 11 个专业。表中字母为匹配等级。</p>
         </div>
       </div>
@@ -359,7 +373,7 @@
       </div>
       <div class="method-box" style="margin-top:16px">
         <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的各商学院官网项目页 / 招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，不包含英语、翻译、信息与计算科学等非商科专业。语言、均分与 GMAT/GRE 只摘录官网页面明确信息（2026-12-30 已按各校官网逐条复核：页面用「不要求 / 可选 / 部分申请人必须 / 必须提交」四种口径标注），未列出的以官网当年申请页为准；该页面不构成申请承诺。 每张卡片底部标注「数据核对于 2026-12-30」（申请季请以官网当年页面为准）；「不限背景 · 可申」徽章表示转换型/不限背景项目不显示课程匹配百分比；「学分门槛未量化」表示该项目官网设 ECTS/学分组别硬门槛，模型分数未计入学分数量，需逐项核算。
-        <details class="src-details"><summary>查看全部 277 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
+        <details class="src-details"><summary>查看全部 297 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
       </div>
     </section>
   </div>
@@ -370,7 +384,7 @@
     <div class="footer-grid">
       <div>
         <h4>西浦本科专业图鉴</h4>
-        <p>商科硕士匹配页覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，基于 19 所商学院 277 个硕士项目的官网先修要求与西浦培养方案课程表比对，用于选专业与申请规划参考。</p>
+        <p>商科硕士匹配页覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，基于 25 所商学院 297 个硕士项目的官网先修要求与西浦培养方案课程表比对，用于选专业与申请规划参考。</p>
       </div>
       <div>
         <h4>站内导航</h4>
@@ -399,7 +413,7 @@
   </div>
 </footer>
 
-<script src="data/bmasters.js?v=20261230a"></script>
+<script src="data/bmasters.js?v=20261230b"></script>
 <script>
 (function () {
   'use strict';
@@ -430,8 +444,8 @@
     D: {name:'数据分析与编程', courses:'Python / R、SQL 与数据库、商业统计、机器学习、数据可视化', how:'Business Analytics / FinTech / Marketing Analytics 通常要求编程与统计基础；只修过入门数据分析课的专业需补有学分的编程课。'},
     R: {name:'研究方法与论文', courses:'研究方法（定性/定量）、计量、毕业论文/FYP', how:'多数授课型硕士不要求研究经历，但对 capstone、研究型项目与奖学金申请有加分；FYP 选题最好与目标方向一致。'}
   };
-  var REGIONS = ['中国香港','新加坡','英国'];
-  var state = { code: 'UACC', level: 'AB', region: 'all' };
+  var REGIONS = ['中国香港','新加坡','英国','美国'];
+  var state = { code: 'UACC', level: 'AB', region: 'all', uni: 'all', field: 'all', q: '' };
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function majorBy(code){ return DATA.majors.filter(function(m){ return m.code === code; })[0]; }
@@ -553,10 +567,49 @@
     });
   }
 
+  function matchFilter(r) {
+    if (state.region !== 'all' && r.t.country !== state.region) return false;
+    if (state.uni !== 'all' && r.t.uni_cn !== state.uni) return false;
+    if (state.field !== 'all' && r.t.field !== state.field) return false;
+    if (state.q) {
+      var q = state.q.toLowerCase();
+      var hay = (r.t.uni_cn + ' ' + r.t.uni + ' ' + r.t.name + ' ' + r.t.name_cn + ' ' + r.t.field).toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  }
+  function populateFilters() {
+    var uniSel = document.getElementById('uniFilter');
+    if (uniSel) {
+      var unis = [];
+      DATA.targets.forEach(function(t){ if (unis.indexOf(t.uni_cn) < 0 && (state.region === 'all' || t.country === state.region)) unis.push(t.uni_cn); });
+      if (state.uni !== 'all' && unis.indexOf(state.uni) < 0) state.uni = 'all';
+      uniSel.innerHTML = '<option value="all">全部学校</option>' + unis.map(function(u){ return '<option value="' + esc(u) + '"' + (u === state.uni ? ' selected' : '') + '>' + esc(u) + '</option>'; }).join('');
+    }
+    var fSel = document.getElementById('fieldFilter');
+    if (fSel) {
+      var fs = [];
+      DATA.targets.forEach(function(t){ if (fs.indexOf(t.field) < 0) fs.push(t.field); });
+      if (state.field !== 'all' && fs.indexOf(state.field) < 0) state.field = 'all';
+      fSel.innerHTML = '<option value="all">全部方向</option>' + fs.map(function(f){ return '<option value="' + esc(f) + '"' + (f === state.field ? ' selected' : '') + '>' + esc(f) + '</option>'; }).join('');
+    }
+    var inp = document.getElementById('searchInput');
+    if (inp && document.activeElement !== inp && inp.value !== state.q) inp.value = state.q;
+  }
+  function uniGroups() {
+    var gs = [], map = {};
+    DATA.targets.forEach(function(t){
+      if (!map[t.uni_cn]) { map[t.uni_cn] = { uni_cn: t.uni_cn, country: t.country, items: [] }; gs.push(map[t.uni_cn]); }
+      map[t.uni_cn].items.push(t);
+    });
+    return gs;
+  }
+
   function updateFitCounts(rows) {
     var counts = {A:0,B:0,C:0,D:0,X:0};
+    populateFilters();
     rows.forEach(function(r){
-      if (state.region !== 'all' && r.t.country !== state.region) return;
+      if (!matchFilter(r)) return;
       counts[r.ev.level]++;
     });
     var pills = [
@@ -571,7 +624,12 @@
     }).join('');
     var m = majorBy(state.code);
     var note = '当前：' + m.code + ' ' + m.cn + '。匹配度按官方先修要求计算，不代表录取概率。';
-    if (state.region !== 'all') note += ' 已筛选：' + state.region + '。';
+    var fnote = [];
+    if (state.region !== 'all') fnote.push('地区 ' + state.region);
+    if (state.uni !== 'all') fnote.push('学校 ' + state.uni);
+    if (state.field !== 'all') fnote.push('方向 ' + state.field);
+    if (state.q) fnote.push('关键词“' + state.q + '”');
+    if (fnote.length) note += ' 已筛选：' + fnote.join(' / ') + '。';
     document.getElementById('fitNote').textContent = note;
   }
 
@@ -611,7 +669,7 @@
     var rows = allEvaluated(m);
     updateFitCounts(rows);
     var filtered = rows.filter(function(r){
-      if (state.region !== 'all' && r.t.country !== state.region) return false;
+      if (!matchFilter(r)) return false;
       if (state.level === 'AB') return r.ev.level === 'A' || r.ev.level === 'B';
       if (state.level === 'C') return r.ev.level === 'C';
       if (state.level === 'DX') return r.ev.level === 'D' || r.ev.level === 'X';
@@ -623,8 +681,18 @@
       if (d) return d;
       return (b.ev.score == null ? -1 : b.ev.score) - (a.ev.score == null ? -1 : a.ev.score);
     });
-    document.getElementById('targetCards').innerHTML = filtered.length ? filtered.map(cardHtml).join('') :
-      '<div class="mt-empty">这个筛选条件下没有项目，试试切换地区或匹配等级。</div>';
+    var groups = [], gmap = {};
+    filtered.forEach(function(r){
+      if (!gmap[r.t.uni_cn]) { gmap[r.t.uni_cn] = { uni_cn: r.t.uni_cn, country: r.t.country, items: [] }; groups.push(gmap[r.t.uni_cn]); }
+      gmap[r.t.uni_cn].items.push(r);
+    });
+    document.getElementById('targetCards').innerHTML = groups.length ? groups.map(function(g){
+      var cnt = {A:0,B:0,C:0,D:0,X:0};
+      g.items.forEach(function(r){ cnt[r.ev.level]++; });
+      var meta = esc(g.country) + ' · ' + g.items.length + ' 个项目 · A ' + cnt.A + ' / B ' + cnt.B + ' / C ' + cnt.C + ' / D ' + cnt.D + (cnt.X ? ' / X ' + cnt.X : '');
+      return '<section class="uni-group"><div class="uni-group-head"><h3>' + esc(g.uni_cn) + '</h3><span class="ug-badge">' + g.items.length + ' 个项目</span><span class="ug-meta">' + meta + '</span></div>' +
+        '<div class="uni-cards">' + g.items.map(cardHtml).join('') + '</div></section>';
+    }).join('') : '<div class="mt-empty">这个筛选条件下没有项目，试试切换地区、学校、方向或匹配等级。</div>';
   }
 
   function renderGapAdvice() {
@@ -661,9 +729,9 @@
       return '<th title="' + esc(m.cn) + '" data-code="' + m.code + '" style="cursor:pointer">' + m.code + '</th>';
     }).join('') + '</tr></thead>';
     var body = '';
-    REGIONS.forEach(function(reg){
-      body += '<tr><td colspan="' + (DATA.majors.length + 1) + '" style="text-align:left;background:#F8FAFC;font-weight:700;color:var(--navy);padding:7px 9px">' + reg + '</td></tr>';
-      DATA.targets.filter(function(t){ return t.country === reg; }).forEach(function(t){
+    uniGroups().forEach(function(g){
+      body += '<tr><td colspan="' + (DATA.majors.length + 1) + '" style="text-align:left;background:#F8FAFC;font-weight:700;color:var(--navy);padding:7px 9px">' + esc(g.uni_cn) + ' <span style="font-weight:500;color:var(--muted)">· ' + esc(g.country) + ' · ' + g.items.length + ' 个项目</span></td></tr>';
+      g.items.forEach(function(t){
         body += '<tr><th>' + esc(t.name_cn) + '<span class="tu">' + esc(t.uni_cn) + ' · ' + esc(t.id) + '</span></th>' + DATA.majors.map(function(m){
           var ev = evaluate(m, t);
           var tip = LABELS[ev.level].t + (t.is_conv ? ' · 不限背景可申' : (ev.score != null ? ' · ' + ev.score + '%' : '')) + (ev.gaps.length ? ' · 缺 ' + ev.gaps.map(function(g){ return CAT_CN[g.k]; }).join('、') : '');
@@ -716,6 +784,19 @@
   });
   document.getElementById('regionFilter').addEventListener('change', function(e){
     state.region = e.target.value;
+    state.uni = 'all';
+    renderCards();
+  });
+  document.getElementById('uniFilter').addEventListener('change', function(e){
+    state.uni = e.target.value;
+    renderCards();
+  });
+  document.getElementById('fieldFilter').addEventListener('change', function(e){
+    state.field = e.target.value;
+    renderCards();
+  });
+  document.getElementById('searchInput').addEventListener('input', function(e){
+    state.q = e.target.value.trim();
     renderCards();
   });
   document.getElementById('matrixWrap').addEventListener('click', function(e){
@@ -725,6 +806,7 @@
       state.level = 'AB';
       var sel = document.getElementById('regionFilter');
       if (sel) sel.value = state.region = 'all';
+      state.uni = 'all'; state.field = 'all'; state.q = '';
       renderAll();
       document.getElementById('majorSection').scrollIntoView({behavior:'smooth', block:'start'});
       return;

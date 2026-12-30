@@ -580,6 +580,10 @@ S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 
 from bmasters_uk import add_uk
 add_uk(S, TPL)
 
+# ================================================================ 美国 6 所商学院（JHU Carey / Rochester Simon / BU Questrom / USC Marshall / Maryland Smith / UIUC Gies）
+from bmasters_us import add_us
+add_us(S, TPL)
+
 # ================================================================ GMAT/GRE 复核（2026-12-30，按各校官网项目页逐条核对）
 _GRE_FIX = {
     # 曼彻斯特：会计/金融四个项目官网写明「申请时不要求，但定量课程不足者可能被要求在初审后补交」
@@ -619,6 +623,14 @@ _GRE_FIX = {
     # 南安普顿
     'SOU-ECON': ('optional', '官网：GMAT/GRE not required；强 GRE Quant（162+）或 GMAT/GMAT Focus（≥80th percentile）可加分'),
 }
+_GRE_FIX.update({
+    'UMD-MSA': ('not_required', '官网：会计硕士（MSA）不要求 GMAT/GRE'),
+    'UMD-MIM': ('not_required', '官网：管理学研究硕士（MiM）不要求 GMAT/GRE'),
+    'UMD-MSF': ('required_for_specific', '官网：金融硕士要求 GMAT/GRE，但量化学位 GPA 3.2/4 或 24 个月相关工作经验可申请豁免'),
+    'USC-MSF': ('optional', '官网：GMAT/GRE is optional（可选提交）；TOEFL/IELTS 为国际生必交'),
+    'JHU-MFIN': ('optional', '官网：GMAT/GRE score (optional)；TOEFL 100 / IELTS 7.0 为 preferred minimums'),
+    'JHU-MBAAI': ('optional', '官网：GMAT/GRE score (optional)；TOEFL 100 / IELTS 7.0 为 preferred minimums'),
+})
 for t in T:
     if t['id'] in _GRE_FIX:
         t['gre_status'], t['gre'] = _GRE_FIX[t['id']]
@@ -652,6 +664,18 @@ def evaluate(profile, req, weights):
     return 'D', score
 
 
+def _scope_str(targets):
+    by = {}
+    for t in targets:
+        by.setdefault(t['country'], set()).add(t['uni'])
+    parts = []
+    for c in ['中国香港', '新加坡', '英国', '美国']:
+        if c in by:
+            parts.append('%s %d' % (c, len(by[c])))
+    nu = sum(len(v) for v in by.values())
+    return '西浦 11 个商科本科专业（IBSS 10 个 + 太仓智能金融与商业学院 1 个）× %d 所商学院（%s）× %d 个硕士项目' % (nu, '、'.join(parts), len(targets))
+
+
 def main():
     targets = []
     for i, t in enumerate(T):
@@ -667,7 +691,7 @@ def main():
         })
     data = {
         'updated': '2026-12-30',
-        'scope': '西浦 11 个商科本科专业（IBSS 10 个 + 太仓智能金融与商业学院 1 个）× 19 所商学院（中国香港 3、新加坡 2、英国 14）× 277 个硕士项目',
+        'scope': _scope_str(targets),
         'method': '匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。',
         'categories': CATS,
         'majors': [dict(code=m['code'], cn=m['cn'], school=m['school'], campus=m['campus'], degree=m['degree'],
