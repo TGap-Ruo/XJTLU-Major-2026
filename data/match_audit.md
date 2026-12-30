@@ -1,319 +1,327 @@
 # 匹配质量审计报告（自动生成）
 
 > 由 `scripts/audit_matches.py` 生成；公式与前端 `evaluate()` 一致（score = Σ w·min(学生档/要求档,1)/Σw×100）。
-> 说明：矛盾清单基于 note 关键词扫描 + 复算等级自动生成，note 常同时覆盖多个专业（例如「A 最对口；B 跨度大」），因此清单是**人工复核候选**，不等于已确认错误。
+> 说明：矛盾清单基于 note 关键词扫描 + 复算等级自动生成，note 常同时覆盖多个专业（例如「A 最对口；B 跨度大」），因此清单是**人工复核候选**，不等于已确认错误；「指向」列为该专业时优先复核。
+> 已知盲区：`programmes.json` 的 stages 仅含 Stage 2–4，Stage 1（大一）的数学/物理等基础课不在 evidence 关键词扫描范围内，相关漂移已在 DRIFT_ACK 中注明。
 
 
 ## 工科硕士匹配（`masters.json`）
 
 - 专业 14 × 项目 146；可申组合 1935（X 不适用 109）
-- 等级分布：A 422（占可申 22%）/ B 381 / C 457 / D 675
-- 100 分组合 415 个（占可申 21%）；≥80% 可申专业为 A 的饱和项目 7 个
+- 等级分布：A 434（占可申 22%）/ B 404 / C 491 / D 606
+- 100 分组合 427 个（占可申 22%）；≥80% 可申专业为 A 的饱和项目 12 个
 - 学分门槛(credit_gate) 项目 9 个；CONV 转换型 8 个
   - credit_gate：ED-DS、TUM-ROBO、KTH-SCR、KTH-EPE、DTU-EE、KTH-CEEE、KTH-SEE、DTU-CBE、KTH-EMB
   - CONV：ICL-CS、UCL-CS、BRIST-CS、NEU-CS、NUS-MCOMP-GT、UPENN-MASCS、GLA-SD、BHM-CS
 
-### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（130 组，需人工裁决）
+### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 131 组；另有 3 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| MAN-ACS | UAIT-TC | A | 100 | 跨度大 |
-| SHEF-ACS | UAIT-TC | A | 100 | 跨度大 |
-| HKUST-IT | UAIT-TC | A | 100 | 跨度大 |
-| ETH-CS | UAIT-TC | B | 85 | 跨度大 |
-| EPFL-CS | UAIT-TC | B | 85 | 跨度大 |
-| OXF-ACS | UAIT-TC | B | 85 | 不建议 |
-| CAM-MLMI | UAIT-TC | B | 88 | 不适合 |
-| TUM-INFO | UAIT-TC | B | 85 | 跨度大 |
-| OXF-STAT | UAIT-TC | B | 82 | 不建议 |
-| CAM-ACS | UAIT-TC | A | 100 | 不建议 |
-| UPENN-CIS | UAIT-TC | B | 85 | 不建议 |
-| MAN-ACS | UAIT-SIP | B | 78 | 跨度大 |
-| SHEF-ACS | UAIT-SIP | B | 78 | 跨度大 |
-| CAM-MLMI | UAIT-SIP | B | 88 | 不适合 |
-| OXF-STAT | UAIT-SIP | B | 82 | 不建议 |
-| CAM-ACS | UAIT-SIP | B | 78 | 不建议 |
-| POLYU-EE | UAIT-SIP | B | 90 | 跨度大 |
-| DTU-EE | UAIT-SIP | B | 90 | 不建议 |
-| UCL-IOT | UAIT-SIP | A | 100 | 不建议 |
-| MAN-ACS | UDMT | A | 100 | 跨度大 |
-| SHEF-ACS | UDMT | A | 100 | 跨度大 |
-| HKUST-IT | UDMT | A | 100 | 跨度大 |
-| ETH-CS | UDMT | B | 85 | 跨度大 |
-| EPFL-CS | UDMT | B | 85 | 跨度大 |
-| CAM-ACS | UDMT | A | 100 | 不建议 |
-| UPENN-CIS | UDMT | B | 85 | 不建议 |
-| UCL-IOT | UDMT | A | 100 | 不建议 |
-| MAN-ACS | UDSB | B | 90 | 跨度大 |
-| SHEF-ACS | UDSB | B | 90 | 跨度大 |
-| HKUST-IT | UDSB | B | 88 | 跨度大 |
-| OXF-STAT | UDSB | B | 82 | 不建议 |
-| CAM-ACS | UDSB | B | 90 | 不建议 |
-| ICL-CS | UMRS | A | 100 | 不适用 |
-| UCL-CS | UMRS | A | 100 | 不适用 |
-| BRIST-CS | UMRS | A | 100 | 不适用 |
-| NUS-ME | UMRS | A | 100 | 跨度大 |
-| USC-CS | UMRS | A | 100 | 不建议 |
-| TUD-ROBO | UMRS | A | 100 | 不建议 |
-| OXF-STAT | UMRS | B | 80 | 不建议 |
-| GLA-SD | UMRS | A | 100 | 不适用 |
-| BHM-CS | UMRS | A | 100 | 不适用 |
-| POLYU-EE | UMRS | A | 100 | 跨度大 |
-| DTU-EE | UMRS | A | 100 | 不建议 |
-| SHEF-PSLP | UMRS | B | 80 | 不建议 |
-| UCL-IOT | UMRS | A | 100 | 不建议 |
-| ICL-CS | UEST | A | 100 | 不适用 |
-| UCL-CS | UEST | A | 100 | 不适用 |
-| BRIST-CS | UEST | A | 100 | 不适用 |
-| USC-CS | UEST | A | 100 | 不建议 |
-| NTU-IC | UEST | A | 100 | 不匹配 |
-| GLA-SD | UEST | A | 100 | 不适用 |
-| BHM-CS | UEST | A | 100 | 不适用 |
-| POLYU-EE | UEST | A | 100 | 跨度大 |
-| DTU-EE | UEST | A | 100 | 不建议 |
-| SHEF-PSLP | UEST | B | 80 | 不建议 |
-| UCL-IOT | UEST | A | 100 | 不建议 |
-| ICL-CS | UEEA | A | 100 | 不适用 |
-| UCL-CS | UEEA | A | 100 | 不适用 |
-| BRIST-CS | UEEA | A | 100 | 不适用 |
-| USC-CS | UEEA | A | 100 | 不建议 |
-| NTU-IC | UEEA | B | 70 | 不匹配 |
-| GLA-SD | UEEA | A | 100 | 不适用 |
-| BHM-CS | UEEA | A | 100 | 不适用 |
-| POLYU-EE | UEEA | A | 100 | 跨度大 |
-| DTU-EE | UEEA | A | 100 | 不建议 |
-| SHEF-PSLP | UEEA | B | 80 | 不建议 |
-| UCL-IOT | UEEA | A | 100 | 不建议 |
-| MAN-ACS | UCST | A | 100 | 跨度大 |
-| SHEF-ACS | UCST | A | 100 | 跨度大 |
-| HKUST-IT | UCST | A | 100 | 跨度大 |
-| ETH-CS | UCST | B | 85 | 跨度大 |
-| EPFL-CS | UCST | B | 85 | 跨度大 |
-| OXF-ACS | UCST | B | 85 | 不建议 |
-| TUM-INFO | UCST | B | 85 | 跨度大 |
-| CAM-ACS | UCST | A | 100 | 不建议 |
-| UPENN-CIS | UCST | B | 85 | 不建议 |
-| UCL-IOT | UCST | A | 100 | 不建议 |
-| ICL-CS | UTEL | A | 100 | 不适用 |
-| UCL-CS | UTEL | A | 100 | 不适用 |
-| BRIST-CS | UTEL | A | 100 | 不适用 |
-| USC-CS | UTEL | A | 100 | 不建议 |
-| NTU-IC | UTEL | B | 70 | 不匹配 |
-| GLA-SD | UTEL | A | 100 | 不适用 |
-| BHM-CS | UTEL | A | 100 | 不适用 |
-| POLYU-EE | UTEL | A | 100 | 跨度大 |
-| DTU-EE | UTEL | A | 100 | 不建议 |
-| SHEF-PSLP | UTEL | B | 80 | 不建议 |
-| UCL-IOT | UTEL | A | 100 | 不建议 |
-| MAN-ACS | UICS | A | 100 | 跨度大 |
-| SHEF-ACS | UICS | A | 100 | 跨度大 |
-| HKUST-IT | UICS | A | 100 | 跨度大 |
-| ETH-CS | UICS | B | 85 | 跨度大 |
-| EPFL-CS | UICS | B | 85 | 跨度大 |
-| OXF-ACS | UICS | B | 85 | 不建议 |
-| TUM-INFO | UICS | B | 85 | 跨度大 |
-| CAM-ACS | UICS | A | 100 | 不建议 |
-| UPENN-CIS | UICS | B | 85 | 不建议 |
-| ICL-CS | URBE | A | 100 | 不适用 |
-| UCL-CS | URBE | A | 100 | 不适用 |
-| MAN-ACS | URBE | B | 78 | 跨度大 |
-| BRIST-CS | URBE | A | 100 | 不适用 |
-| SHEF-ACS | URBE | B | 78 | 跨度大 |
-| NUS-ME | URBE | A | 100 | 跨度大 |
-| USC-CS | URBE | A | 100 | 不建议 |
-| TUD-ROBO | URBE | B | 88 | 不建议 |
-| CAM-MLMI | URBE | B | 88 | 不适合 |
-| OXF-STAT | URBE | B | 82 | 不建议 |
-| CAM-ACS | URBE | B | 78 | 不建议 |
-| GLA-SD | URBE | A | 100 | 不适用 |
-| BHM-CS | URBE | A | 100 | 不适用 |
-| SHEF-PSLP | URBE | B | 80 | 不建议 |
-| UCL-IOT | URBE | B | 85 | 不建议 |
-| NUS-ME | UIME | A | 100 | 跨度大 |
-| SHEF-PSLP | UIME | B | 80 | 不建议 |
-| MAN-ACS | UINT | B | 90 | 跨度大 |
-| SHEF-ACS | UINT | B | 90 | 跨度大 |
-| HKUST-IT | UINT | B | 88 | 跨度大 |
-| CAM-ACS | UINT | B | 90 | 不建议 |
-| SHEF-PSLP | UINT | B | 80 | 不建议 |
-| UCL-IOT | UINT | A | 100 | 不建议 |
-| ICL-CS | UMSE | A | 100 | 不适用 |
-| UCL-CS | UMSE | A | 100 | 不适用 |
-| BRIST-CS | UMSE | A | 100 | 不适用 |
-| USC-CS | UMSE | B | 83 | 不建议 |
-| NTU-IC | UMSE | B | 92 | 不匹配 |
-| GLA-SD | UMSE | A | 100 | 不适用 |
-| BHM-CS | UMSE | A | 100 | 不适用 |
-| POLYU-EE | UMSE | B | 75 | 跨度大 |
-| DTU-EE | UMSE | B | 75 | 不建议 |
-| SHEF-PSLP | UMSE | B | 80 | 不建议 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（132 组，需人工裁决）
+> 「同句」= note 同一句中既提及该专业又含负面措辞，**真矛盾候选，优先复核**；「同段/泛述」多为 note 针对其他专业的表述被关键词误伤。
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| ICL-IC | UAIT-TC | D | 18 | 最对口 |
-| HKU-MICRO | UAIT-TC | D | 18 | 最对口 |
-| SOT-DS | UAIT-TC | D | None | 最匹配 |
-| NTU-SPML | UAIT-TC | D | 35 | 最对口 |
-| NTU-IC | UAIT-TC | D | 18 | 最对口 |
-| NTU-SMM | UAIT-TC | D | 25 | 最对口、直接匹配 |
-| ICL-POWER | UAIT-TC | D | 20 | 最对口 |
-| CUHK-MICRO | UAIT-TC | D | 18 | 最对口 |
-| LEE-EMB | UAIT-TC | C | 68 | 最对口 |
-| ICL-IC | UAIT-SIP | D | 32 | 最对口 |
-| HKU-MICRO | UAIT-SIP | D | 32 | 最对口 |
-| SOT-DS | UAIT-SIP | D | None | 最匹配 |
-| NTU-SPML | UAIT-SIP | C | 72 | 最对口 |
-| NTU-IC | UAIT-SIP | D | 32 | 最对口 |
-| NTU-SMM | UAIT-SIP | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UAIT-SIP | C | 60 | 最匹配 |
-| CUHK-MICRO | UAIT-SIP | D | 32 | 最对口 |
-| AALTO-CS | UAIT-SIP | C | 60 | 最对口 |
-| ICL-IC | UDMT | D | 32 | 最对口 |
-| ED-AI | UDMT | C | 68 | 直接匹配 |
-| HKU-MICRO | UDMT | D | 32 | 最对口 |
-| SOT-DS | UDMT | D | None | 最匹配 |
-| NTU-DSDS | UDMT | C | 65 | 最匹配 |
-| NTU-SPML | UDMT | C | 62 | 最对口 |
-| NTU-IC | UDMT | D | 32 | 最对口 |
-| NTU-SMM | UDMT | D | 25 | 最对口、直接匹配 |
-| TUM-INFO | UDMT | D | None | 最匹配 |
-| ICL-POWER | UDMT | C | 57 | 最对口 |
-| CUHK-MICRO | UDMT | D | 32 | 最对口 |
-| ICL-IC | UDSB | D | 18 | 最对口 |
-| ED-AI | UDSB | C | 78 | 直接匹配 |
-| HKU-MICRO | UDSB | D | 18 | 最对口 |
-| SOT-DS | UDSB | D | None | 最匹配 |
-| NTU-SPML | UDSB | D | 35 | 最对口 |
-| NTU-IC | UDSB | D | 18 | 最对口 |
-| NTU-SMM | UDSB | D | 25 | 最对口、直接匹配 |
-| TUM-INFO | UDSB | D | None | 最匹配 |
-| ICL-POWER | UDSB | D | 20 | 最对口 |
-| CUHK-MICRO | UDSB | D | 18 | 最对口 |
-| AALTO-CS | UDSB | C | 75 | 最对口 |
-| LEE-EMB | UDSB | D | 50 | 最对口 |
-| ICL-IC | UMRS | D | 40 | 最对口 |
-| ED-AI | UMRS | C | 70 | 直接匹配 |
-| HKU-MICRO | UMRS | D | 40 | 最对口 |
-| SOT-DS | UMRS | D | None | 最匹配 |
-| NTU-IC | UMRS | D | 40 | 最对口 |
-| TUM-INFO | UMRS | D | None | 最匹配 |
-| CUHK-MICRO | UMRS | D | 40 | 最对口 |
-| AALTO-CS | UMRS | C | 65 | 最对口 |
-| ED-AI | UEST | D | 50 | 直接匹配 |
-| SOT-DS | UEST | D | None | 最匹配 |
-| NTU-DSDS | UEST | C | 60 | 最匹配 |
-| NTU-SMM | UEST | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UEST | D | None | 最匹配 |
-| AALTO-CS | UEST | C | 65 | 最对口 |
-| ED-AI | UEEA | D | 50 | 直接匹配 |
-| SOT-DS | UEEA | D | None | 最匹配 |
-| NTU-DSDS | UEEA | C | 60 | 最匹配 |
-| NTU-SPML | UEEA | C | 68 | 最对口 |
-| NTU-SMM | UEEA | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UEEA | D | None | 最匹配 |
-| AALTO-CS | UEEA | C | 65 | 最对口 |
-| ICL-IC | UCST | D | 32 | 最对口 |
-| ED-AI | UCST | C | 68 | 直接匹配 |
-| HKU-MICRO | UCST | D | 32 | 最对口 |
-| SOT-DS | UCST | C | 62 | 最匹配 |
-| NTU-DSDS | UCST | C | 65 | 最匹配 |
-| NTU-SPML | UCST | C | 62 | 最对口 |
-| NTU-IC | UCST | D | 32 | 最对口 |
-| NTU-SMM | UCST | D | 25 | 最对口、直接匹配 |
-| ICL-POWER | UCST | C | 57 | 最对口 |
-| CUHK-MICRO | UCST | D | 32 | 最对口 |
-| ED-AI | UTEL | D | 50 | 直接匹配 |
-| SOT-DS | UTEL | D | None | 最匹配 |
-| NTU-DSDS | UTEL | C | 60 | 最匹配 |
-| NTU-SMM | UTEL | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UTEL | D | None | 最匹配 |
-| AALTO-CS | UTEL | C | 65 | 最对口 |
-| ICL-IC | UICS | D | 18 | 最对口 |
-| ED-AI | UICS | C | 68 | 直接匹配 |
-| HKU-MICRO | UICS | D | 18 | 最对口 |
-| SOT-DS | UICS | C | 62 | 最匹配 |
-| NTU-DSDS | UICS | C | 65 | 最匹配 |
-| NTU-SPML | UICS | D | 35 | 最对口 |
-| NTU-IC | UICS | D | 18 | 最对口 |
-| NTU-SMM | UICS | D | 25 | 最对口、直接匹配 |
-| ICL-POWER | UICS | D | 20 | 最对口 |
-| CUHK-MICRO | UICS | D | 18 | 最对口 |
-| LEE-EMB | UICS | D | 50 | 最对口 |
-| ICL-IC | URBE | D | 32 | 最对口 |
-| HKU-MICRO | URBE | D | 32 | 最对口 |
-| SOT-DS | URBE | D | None | 最匹配 |
-| NTU-SPML | URBE | D | 45 | 最对口 |
-| NTU-IC | URBE | D | 32 | 最对口 |
-| TUM-INFO | URBE | D | None | 最匹配 |
-| ICL-POWER | URBE | D | 52 | 最对口 |
-| CUHK-MICRO | URBE | D | 32 | 最对口 |
-| AALTO-CS | URBE | C | 60 | 最对口 |
-| UCL-PSE | URBE | C | 60 | 最对口 |
-| ICL-IC | UIME | D | 22 | 最对口 |
-| ED-AI | UIME | D | 32 | 直接匹配 |
-| HKU-MICRO | UIME | D | 22 | 最对口 |
-| SOT-DS | UIME | D | None | 最匹配 |
-| NTU-DSDS | UIME | D | 35 | 最匹配 |
-| NTU-SPML | UIME | D | 35 | 最对口 |
-| NTU-IC | UIME | D | 22 | 最对口 |
-| TUM-INFO | UIME | D | None | 最匹配 |
-| ICL-POWER | UIME | D | 42 | 最对口 |
-| CUHK-MICRO | UIME | D | 22 | 最对口 |
-| NUS-MCOMP-GT | UIME | C | 56 | 首选 |
-| AALTO-CS | UIME | D | 15 | 最对口 |
-| UCL-PSE | UIME | C | 60 | 最对口 |
-| ICL-IC | UINT | D | 32 | 最对口 |
-| ED-AI | UINT | C | 57 | 直接匹配 |
-| HKU-MICRO | UINT | D | 32 | 最对口 |
-| SOT-DS | UINT | D | None | 最匹配 |
-| NTU-DSDS | UINT | C | 65 | 最匹配 |
-| NTU-SPML | UINT | C | 62 | 最对口 |
-| NTU-IC | UINT | D | 32 | 最对口 |
-| NTU-SMM | UINT | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UINT | D | None | 最匹配 |
-| ICL-POWER | UINT | C | 62 | 最对口 |
-| CUHK-MICRO | UINT | D | 32 | 最对口 |
-| AALTO-CS | UINT | C | 75 | 最对口 |
-| UCL-PSE | UINT | C | 60 | 最对口 |
-| ED-AI | UMSE | D | 22 | 直接匹配 |
-| SOT-DS | UMSE | D | None | 最匹配 |
-| NTU-DSDS | UMSE | D | 30 | 最匹配 |
-| NTU-SPML | UMSE | D | 40 | 最对口 |
-| NTU-SMM | UMSE | C | 62 | 最对口、直接匹配 |
-| TUM-INFO | UMSE | D | None | 最匹配 |
-| AALTO-CS | UMSE | D | 25 | 最对口 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| MAN-ACS | UAIT-TC | A | 100 | 跨度大 | 泛述 |
+| SHEF-ACS | UAIT-TC | A | 100 | 跨度大 | 泛述 |
+| HKUST-IT | UAIT-TC | A | 100 | 跨度大 | 泛述 |
+| ETH-CS | UAIT-TC | B | 85 | 跨度大 | 泛述 |
+| EPFL-CS | UAIT-TC | B | 85 | 跨度大 | 泛述 |
+| OXF-ACS | UAIT-TC | B | 85 | 不建议 | 泛述 |
+| CAM-MLMI | UAIT-TC | B | 88 | 不适合 | 泛述 |
+| TUM-INFO | UAIT-TC | B | 85 | 跨度大 | 泛述 |
+| OXF-STAT | UAIT-TC | B | 82 | 不建议 | 同段 |
+| CAM-ACS | UAIT-TC | A | 100 | 不建议 | 同段 |
+| UCL-IOT | UAIT-TC | B | 75 | 不建议 | 泛述 |
+| MAN-ACS | UAIT-SIP | B | 78 | 跨度大 | 泛述 |
+| SHEF-ACS | UAIT-SIP | B | 78 | 跨度大 | 泛述 |
+| CAM-MLMI | UAIT-SIP | B | 88 | 不适合 | 泛述 |
+| OXF-STAT | UAIT-SIP | B | 82 | 不建议 | 泛述 |
+| CAM-ACS | UAIT-SIP | B | 78 | 不建议 | 泛述 |
+| POLYU-EE | UAIT-SIP | B | 90 | 跨度大 | 同段 |
+| DTU-EE | UAIT-SIP | B | 90 | 不建议 | 泛述 |
+| UCL-IOT | UAIT-SIP | A | 100 | 不建议 | 泛述 |
+| MAN-ACS | UDMT | A | 100 | 跨度大 | 泛述 |
+| SHEF-ACS | UDMT | A | 100 | 跨度大 | 泛述 |
+| HKUST-IT | UDMT | A | 100 | 跨度大 | 泛述 |
+| ETH-CS | UDMT | B | 85 | 跨度大 | 泛述 |
+| EPFL-CS | UDMT | B | 85 | 跨度大 | 泛述 |
+| CAM-ACS | UDMT | A | 100 | 不建议 | 同段 |
+| UPENN-CIS | UDMT | B | 85 | 不建议 | 泛述 |
+| UCL-IOT | UDMT | A | 100 | 不建议 | 泛述 |
+| MAN-ACS | UDSB | B | 90 | 跨度大 | 泛述 |
+| SHEF-ACS | UDSB | B | 90 | 跨度大 | 泛述 |
+| HKUST-IT | UDSB | B | 88 | 跨度大 | 泛述 |
+| OXF-STAT | UDSB | B | 82 | 不建议 | 同段 |
+| CAM-ACS | UDSB | B | 90 | 不建议 | 泛述 |
+| ICL-CS | UMRS | A | 100 | 不适用 | 泛述 |
+| UCL-CS | UMRS | A | 100 | 不适用 | 泛述 |
+| BRIST-CS | UMRS | A | 100 | 不适用 | 泛述 |
+| NUS-ME | UMRS | A | 100 | 跨度大 | 泛述 |
+| USC-CS | UMRS | A | 100 | 不建议 | 泛述 |
+| TUD-ROBO | UMRS | A | 100 | 不建议 | 泛述 |
+| OXF-STAT | UMRS | B | 80 | 不建议 | 泛述 |
+| GLA-SD | UMRS | A | 100 | 不适用 | 泛述 |
+| BHM-CS | UMRS | A | 100 | 不适用 | 泛述 |
+| POLYU-EE | UMRS | A | 100 | 跨度大 | 同段 |
+| DTU-EE | UMRS | A | 100 | 不建议 | 同段 |
+| SHEF-PSLP | UMRS | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | UMRS | A | 100 | 不建议 | 泛述 |
+| ICL-CS | UEST | A | 100 | 不适用 | 泛述 |
+| UCL-CS | UEST | A | 100 | 不适用 | 泛述 |
+| BRIST-CS | UEST | A | 100 | 不适用 | 泛述 |
+| USC-CS | UEST | A | 100 | 不建议 | 泛述 |
+| NTU-IC | UEST | A | 100 | 不匹配 | 同段 |
+| OXF-STAT | UEST | B | 80 | 不建议 | 泛述 |
+| GLA-SD | UEST | A | 100 | 不适用 | 泛述 |
+| BHM-CS | UEST | A | 100 | 不适用 | 泛述 |
+| POLYU-EE | UEST | A | 100 | 跨度大 | 同段 |
+| DTU-EE | UEST | A | 100 | 不建议 | 同段 |
+| SHEF-PSLP | UEST | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | UEST | A | 100 | 不建议 | 泛述 |
+| ICL-CS | UEEA | A | 100 | 不适用 | 泛述 |
+| UCL-CS | UEEA | A | 100 | 不适用 | 泛述 |
+| BRIST-CS | UEEA | A | 100 | 不适用 | 泛述 |
+| USC-CS | UEEA | A | 100 | 不建议 | 泛述 |
+| NTU-IC | UEEA | B | 70 | 不匹配 | 泛述 |
+| OXF-STAT | UEEA | B | 80 | 不建议 | 泛述 |
+| GLA-SD | UEEA | A | 100 | 不适用 | 泛述 |
+| BHM-CS | UEEA | A | 100 | 不适用 | 泛述 |
+| POLYU-EE | UEEA | A | 100 | 跨度大 | 同段 |
+| DTU-EE | UEEA | A | 100 | 不建议 | 同段 |
+| SHEF-PSLP | UEEA | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | UEEA | A | 100 | 不建议 | 泛述 |
+| MAN-ACS | UCST | A | 100 | 跨度大 | 泛述 |
+| SHEF-ACS | UCST | A | 100 | 跨度大 | 泛述 |
+| HKUST-IT | UCST | A | 100 | 跨度大 | 泛述 |
+| ETH-CS | UCST | B | 85 | 跨度大 | 泛述 |
+| EPFL-CS | UCST | B | 85 | 跨度大 | 同段 |
+| OXF-ACS | UCST | B | 85 | 不建议 | 泛述 |
+| TUM-INFO | UCST | B | 85 | 跨度大 | 泛述 |
+| CAM-ACS | UCST | A | 100 | 不建议 | 同段 |
+| UCL-IOT | UCST | A | 100 | 不建议 | 泛述 |
+| ICL-CS | UTEL | A | 100 | 不适用 | 泛述 |
+| UCL-CS | UTEL | A | 100 | 不适用 | 泛述 |
+| BRIST-CS | UTEL | A | 100 | 不适用 | 泛述 |
+| USC-CS | UTEL | A | 100 | 不建议 | 泛述 |
+| NTU-IC | UTEL | B | 70 | 不匹配 | 泛述 |
+| OXF-STAT | UTEL | B | 80 | 不建议 | 泛述 |
+| GLA-SD | UTEL | A | 100 | 不适用 | 泛述 |
+| BHM-CS | UTEL | A | 100 | 不适用 | 泛述 |
+| POLYU-EE | UTEL | A | 100 | 跨度大 | 同段 |
+| DTU-EE | UTEL | A | 100 | 不建议 | 同段 |
+| SHEF-PSLP | UTEL | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | UTEL | A | 100 | 不建议 | 泛述 |
+| MAN-ACS | UICS | A | 100 | 跨度大 | 泛述 |
+| SHEF-ACS | UICS | A | 100 | 跨度大 | 泛述 |
+| HKUST-IT | UICS | A | 100 | 跨度大 | 泛述 |
+| ETH-CS | UICS | B | 85 | 跨度大 | 泛述 |
+| EPFL-CS | UICS | B | 85 | 跨度大 | 同段 |
+| OXF-ACS | UICS | B | 85 | 不建议 | 泛述 |
+| TUM-INFO | UICS | B | 85 | 跨度大 | 泛述 |
+| CAM-ACS | UICS | A | 100 | 不建议 | 同段 |
+| ICL-CS | URBE | A | 100 | 不适用 | 泛述 |
+| UCL-CS | URBE | A | 100 | 不适用 | 泛述 |
+| MAN-ACS | URBE | B | 78 | 跨度大 | 泛述 |
+| BRIST-CS | URBE | A | 100 | 不适用 | 泛述 |
+| SHEF-ACS | URBE | B | 78 | 跨度大 | 泛述 |
+| NUS-ME | URBE | A | 100 | 跨度大 | 泛述 |
+| USC-CS | URBE | A | 100 | 不建议 | 泛述 |
+| TUD-ROBO | URBE | B | 88 | 不建议 | 泛述 |
+| CAM-MLMI | URBE | B | 88 | 不适合 | 泛述 |
+| OXF-STAT | URBE | B | 82 | 不建议 | 泛述 |
+| CAM-ACS | URBE | B | 78 | 不建议 | 泛述 |
+| GLA-SD | URBE | A | 100 | 不适用 | 泛述 |
+| BHM-CS | URBE | A | 100 | 不适用 | 泛述 |
+| SHEF-PSLP | URBE | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | URBE | B | 85 | 不建议 | 泛述 |
+| NUS-ME | UIME | A | 100 | 跨度大 | 泛述 |
+| SHEF-PSLP | UIME | B | 80 | 不建议 | 泛述 |
+| MAN-ACS | UINT | B | 90 | 跨度大 | 泛述 |
+| SHEF-ACS | UINT | B | 90 | 跨度大 | 泛述 |
+| HKUST-IT | UINT | B | 88 | 跨度大 | 泛述 |
+| CAM-ACS | UINT | B | 90 | 不建议 | 泛述 |
+| SHEF-PSLP | UINT | B | 80 | 不建议 | 泛述 |
+| UCL-IOT | UINT | A | 100 | 不建议 | 泛述 |
+| ICL-CS | UMSE | A | 100 | 不适用 | 泛述 |
+| UCL-CS | UMSE | A | 100 | 不适用 | 泛述 |
+| BRIST-CS | UMSE | A | 100 | 不适用 | 泛述 |
+| USC-CS | UMSE | B | 83 | 不建议 | 泛述 |
+| NTU-IC | UMSE | B | 92 | 不匹配 | 泛述 |
+| GLA-SD | UMSE | A | 100 | 不适用 | 泛述 |
+| BHM-CS | UMSE | A | 100 | 不适用 | 泛述 |
+| POLYU-EE | UMSE | B | 75 | 跨度大 | 同段 |
+| DTU-EE | UMSE | B | 75 | 不建议 | 泛述 |
+| SHEF-PSLP | UMSE | B | 80 | 不建议 | 泛述 |
 
-### 3) 画像等级 vs 必修关联学分漂移（11 条，自动归类关键词表见 scripts/p1_enrich.py，需人工复核）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 128 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 专业 | 能力类 | 漂移描述 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| ICL-IC | UAIT-TC | D | 18 | 最对口 | 泛述 |
+| HKU-MICRO | UAIT-TC | D | 18 | 最对口 | 泛述 |
+| SOT-DS | UAIT-TC | D | None | 最匹配 | 泛述 |
+| NTU-SPML | UAIT-TC | D | 52 | 最对口 | 泛述 |
+| NTU-IC | UAIT-TC | D | 18 | 最对口 | 泛述 |
+| NTU-SMM | UAIT-TC | D | 25 | 最对口、直接匹配 | 泛述 |
+| ICL-POWER | UAIT-TC | D | 30 | 最对口 | 泛述 |
+| CUHK-MICRO | UAIT-TC | D | 18 | 最对口 | 泛述 |
+| LEE-EMB | UAIT-TC | C | 68 | 最对口 | 泛述 |
+| ICL-IC | UAIT-SIP | D | 32 | 最对口 | 泛述 |
+| HKU-MICRO | UAIT-SIP | D | 32 | 最对口 | 泛述 |
+| SOT-DS | UAIT-SIP | D | None | 最匹配 | 泛述 |
+| NTU-IC | UAIT-SIP | D | 32 | 最对口 | 泛述 |
+| NTU-SMM | UAIT-SIP | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UAIT-SIP | C | 60 | 最匹配 | 泛述 |
+| CUHK-MICRO | UAIT-SIP | D | 32 | 最对口 | 泛述 |
+| AALTO-CS | UAIT-SIP | C | 60 | 最对口 | 同段 |
+| ICL-IC | UDMT | D | 32 | 最对口 | 泛述 |
+| ED-AI | UDMT | C | 68 | 直接匹配 | 泛述 |
+| HKU-MICRO | UDMT | D | 32 | 最对口 | 泛述 |
+| SOT-DS | UDMT | D | None | 最匹配 | 泛述 |
+| NTU-DSDS | UDMT | C | 65 | 最匹配 | 泛述 |
+| NTU-SPML | UDMT | C | 62 | 最对口 | 泛述 |
+| NTU-IC | UDMT | D | 32 | 最对口 | 泛述 |
+| NTU-SMM | UDMT | D | 25 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UDMT | D | None | 最匹配 | 泛述 |
+| ICL-POWER | UDMT | C | 57 | 最对口 | 泛述 |
+| CUHK-MICRO | UDMT | D | 32 | 最对口 | 泛述 |
+| ICL-IC | UDSB | D | 18 | 最对口 | 泛述 |
+| ED-AI | UDSB | C | 78 | 直接匹配 | 泛述 |
+| HKU-MICRO | UDSB | D | 18 | 最对口 | 泛述 |
+| SOT-DS | UDSB | D | None | 最匹配 | 泛述 |
+| NTU-SPML | UDSB | D | 35 | 最对口 | 泛述 |
+| NTU-IC | UDSB | D | 18 | 最对口 | 泛述 |
+| NTU-SMM | UDSB | D | 25 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UDSB | D | None | 最匹配 | 泛述 |
+| ICL-POWER | UDSB | D | 20 | 最对口 | 泛述 |
+| CUHK-MICRO | UDSB | D | 18 | 最对口 | 泛述 |
+| AALTO-CS | UDSB | C | 75 | 最对口 | 同段 |
+| LEE-EMB | UDSB | D | 50 | 最对口 | 泛述 |
+| ICL-IC | UMRS | D | 40 | 最对口 | 泛述 |
+| ED-AI | UMRS | C | 70 | 直接匹配 | 泛述 |
+| HKU-MICRO | UMRS | D | 40 | 最对口 | 泛述 |
+| SOT-DS | UMRS | D | None | 最匹配 | 泛述 |
+| NTU-IC | UMRS | D | 40 | 最对口 | 泛述 |
+| TUM-INFO | UMRS | D | None | 最匹配 | 泛述 |
+| CUHK-MICRO | UMRS | D | 40 | 最对口 | 泛述 |
+| AALTO-CS | UMRS | C | 65 | 最对口 | 泛述 |
+| ED-AI | UEST | C | 70 | 直接匹配 | 泛述 |
+| SOT-DS | UEST | D | None | 最匹配 | 泛述 |
+| NTU-SMM | UEST | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UEST | D | None | 最匹配 | 泛述 |
+| AALTO-CS | UEST | C | 65 | 最对口 | 泛述 |
+| ED-AI | UEEA | C | 70 | 直接匹配 | 泛述 |
+| SOT-DS | UEEA | D | None | 最匹配 | 泛述 |
+| NTU-SMM | UEEA | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UEEA | D | None | 最匹配 | 泛述 |
+| AALTO-CS | UEEA | C | 65 | 最对口 | 泛述 |
+| ICL-IC | UCST | D | 32 | 最对口 | 泛述 |
+| ED-AI | UCST | C | 68 | 直接匹配 | 泛述 |
+| HKU-MICRO | UCST | D | 32 | 最对口 | 泛述 |
+| SOT-DS | UCST | C | 62 | 最匹配 | 泛述 |
+| NTU-DSDS | UCST | C | 65 | 最匹配 | 泛述 |
+| NTU-SPML | UCST | C | 62 | 最对口 | 泛述 |
+| NTU-IC | UCST | D | 32 | 最对口 | 泛述 |
+| NTU-SMM | UCST | D | 25 | 最对口、直接匹配 | 泛述 |
+| ICL-POWER | UCST | C | 57 | 最对口 | 泛述 |
+| CUHK-MICRO | UCST | D | 32 | 最对口 | 泛述 |
+| ED-AI | UTEL | C | 70 | 直接匹配 | 泛述 |
+| SOT-DS | UTEL | D | None | 最匹配 | 泛述 |
+| NTU-SMM | UTEL | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UTEL | D | None | 最匹配 | 泛述 |
+| AALTO-CS | UTEL | C | 65 | 最对口 | 泛述 |
+| ICL-IC | UICS | D | 18 | 最对口 | 泛述 |
+| ED-AI | UICS | C | 68 | 直接匹配 | 泛述 |
+| HKU-MICRO | UICS | D | 18 | 最对口 | 泛述 |
+| SOT-DS | UICS | C | 62 | 最匹配 | 泛述 |
+| NTU-DSDS | UICS | C | 65 | 最匹配 | 泛述 |
+| NTU-SPML | UICS | D | 35 | 最对口 | 泛述 |
+| NTU-IC | UICS | D | 18 | 最对口 | 泛述 |
+| NTU-SMM | UICS | D | 25 | 最对口、直接匹配 | 泛述 |
+| ICL-POWER | UICS | D | 20 | 最对口 | 泛述 |
+| CUHK-MICRO | UICS | D | 18 | 最对口 | 泛述 |
+| LEE-EMB | UICS | D | 50 | 最对口 | 泛述 |
+| ICL-IC | URBE | D | 32 | 最对口 | 泛述 |
+| HKU-MICRO | URBE | D | 32 | 最对口 | 泛述 |
+| SOT-DS | URBE | D | None | 最匹配 | 泛述 |
+| NTU-SPML | URBE | D | 45 | 最对口 | 泛述 |
+| NTU-IC | URBE | D | 32 | 最对口 | 泛述 |
+| TUM-INFO | URBE | D | None | 最匹配 | 泛述 |
+| ICL-POWER | URBE | D | 52 | 最对口 | 泛述 |
+| CUHK-MICRO | URBE | D | 32 | 最对口 | 泛述 |
+| AALTO-CS | URBE | C | 60 | 最对口 | 泛述 |
+| UCL-PSE | URBE | C | 60 | 最对口 | 泛述 |
+| ICL-IC | UIME | D | 22 | 最对口 | 泛述 |
+| ED-AI | UIME | D | 32 | 直接匹配 | 泛述 |
+| HKU-MICRO | UIME | D | 22 | 最对口 | 泛述 |
+| SOT-DS | UIME | D | None | 最匹配 | 泛述 |
+| NTU-DSDS | UIME | D | 35 | 最匹配 | 泛述 |
+| NTU-SPML | UIME | D | 35 | 最对口 | 泛述 |
+| NTU-IC | UIME | D | 22 | 最对口 | 泛述 |
+| TUM-INFO | UIME | D | None | 最匹配 | 泛述 |
+| ICL-POWER | UIME | D | 42 | 最对口 | 泛述 |
+| CUHK-MICRO | UIME | D | 22 | 最对口 | 泛述 |
+| NUS-MCOMP-GT | UIME | C | 56 | 首选 | 泛述 |
+| AALTO-CS | UIME | D | 15 | 最对口 | 泛述 |
+| UCL-PSE | UIME | C | 60 | 最对口 | 泛述 |
+| ICL-IC | UINT | D | 32 | 最对口 | 泛述 |
+| ED-AI | UINT | C | 57 | 直接匹配 | 泛述 |
+| HKU-MICRO | UINT | D | 32 | 最对口 | 泛述 |
+| SOT-DS | UINT | D | None | 最匹配 | 泛述 |
+| NTU-DSDS | UINT | C | 65 | 最匹配 | 泛述 |
+| NTU-SPML | UINT | C | 62 | 最对口 | 泛述 |
+| NTU-IC | UINT | D | 32 | 最对口 | 泛述 |
+| NTU-SMM | UINT | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UINT | D | None | 最匹配 | 泛述 |
+| ICL-POWER | UINT | C | 62 | 最对口 | 泛述 |
+| CUHK-MICRO | UINT | D | 32 | 最对口 | 泛述 |
+| AALTO-CS | UINT | C | 75 | 最对口 | 同段 |
+| UCL-PSE | UINT | C | 60 | 最对口 | 泛述 |
+| ED-AI | UMSE | D | 22 | 直接匹配 | 泛述 |
+| SOT-DS | UMSE | D | None | 最匹配 | 泛述 |
+| NTU-DSDS | UMSE | D | 30 | 最匹配 | 泛述 |
+| NTU-SPML | UMSE | D | 40 | 最对口 | 泛述 |
+| NTU-SMM | UMSE | C | 62 | 最对口、直接匹配 | 泛述 |
+| TUM-INFO | UMSE | D | None | 最匹配 | 泛述 |
+| AALTO-CS | UMSE | D | 25 | 最对口 | 泛述 |
+| LEE-EMB | UMSE | C | 62 | 最对口 | 泛述 |
+
+### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 6 条见 DRIFT_ACK）
+
+
+（无待复核漂移。）
+
+<details><summary>已人工复核保留（6 条，见脚本 DRIFT_ACK）</summary>
+
+| 专业 | 能力类 | 复核结论 |
 |---|---|---|
-| UAIT-TC | S | 画像 0 但有必修关联学分 5.0 |
-| UAIT-TC | B | 画像 1 但必修关联学分 0 |
-| UMRS | D | 画像 1 但必修关联学分 0 |
-| UEST | A | 画像 0 但有必修关联学分 5.0 |
-| UEEA | D | 画像 1 但必修关联学分 0 |
-| UEEA | A | 画像 0 但有必修关联学分 5.0 |
-| UCST | R | 画像 0 但有必修关联学分 5.0 |
-| UTEL | D | 画像 1 但必修关联学分 0 |
-| UTEL | A | 画像 0 但有必修关联学分 5.0 |
-| UINT | B | 画像 2 但必修关联学分 0 |
-| UMSE | S | 画像 0 但有必修关联学分 5.0 |
+| UAIT-TC | B | 画像 B=1 来自 IOT214 嵌入系统（2.5 学分选修），画像含选修路径，保留 |
+| UMRS | D | D=1 来自 CSI306 嵌入式计算机系统等选修，画像含选修路径，保留 |
+| UEEA | D | D=1 来自 CSI306 选修，保留 |
+| UCST | R | MEC208 测试仪表与控制系统为 Level 1 服务课，不构成机械/机器人能力，R=0 保留 |
+| UTEL | D | D=1 来自 COS307/CSI306 选修，保留 |
+| UINT | B | 同 UAIT-TC：嵌入式仅 IOT214 单门 2.5 学分选修（B=1），保留 |
 
-### 4) 饱和项目（≥80% 可申专业判 A，7 个）
+</details>
+
+### 4) 饱和项目（≥80% 可申专业判 A，12 个）
 
 | 项目 | 中文名 | 大学 | A 数 / 可申数 |
 |---|---|---|---|
 | ICL-CS | 计算机科学硕士（转专业） | 帝国理工学院 | 6 / 7 |
 | UCL-CS | 计算机科学硕士（转专业） | 伦敦大学学院 | 6 / 7 |
 | BRIST-CS | 计算机科学硕士（转专业） | 布里斯托大学 | 6 / 7 |
+| WARW-AI | 应用人工智能硕士 | 华威大学 | 12 / 14 |
+| HKU-MDASC | 数据科学硕士 | 香港大学 | 12 / 14 |
+| SHEF-AIE | 工程人工智能硕士 | 谢菲尔德大学 | 12 / 14 |
+| HKUST-DDM | 数据驱动建模硕士 | 香港科技大学 | 12 / 14 |
+| CUHK-AI | 人工智能硕士 | 香港中文大学 | 12 / 14 |
 | NUS-MCOMP-GT | 计算机硕士（转专业通识方向） | 新加坡国立大学 | 13 / 14 |
 | UPENN-MASCS | 应用计算机科学硕士（原 MCIT 转轨） | 宾夕法尼亚大学 | 13 / 14 |
 | GLA-SD | 软件开发硕士（转专业） | 格拉斯哥大学 | 6 / 7 |
 | BHM-CS | 计算机科学硕士（转专业） | 伯明翰大学 | 6 / 7 |
 
-分数分布（按 10 分一档，可申组合）：50–59: 195，60–69: 305，70–79: 140，80–89: 272，90–99: 121，100–109: 422
+分数分布（按 10 分一档，可申组合）：50–59: 133，60–69: 267，70–79: 206，80–89: 300，90–99: 122，100–109: 434
 
 ## 商科硕士匹配（`bmasters.json`）
 
@@ -323,336 +331,335 @@
 - 学分门槛(credit_gate) 项目 0 个；CONV 转换型 14 个
   - CONV：WAR-BWAI、WAR-BWC、WAR-BWM、WAR-BWOM、WAR-BWF、WAR-DAI、WAR-IB、WAR-MGMT、MAN-IBM、MAN-IME、IMP-MIM、BRI-MGT、GLA-MGT、SOU-MGT
 
-### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（111 组，需人工裁决）
+### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 102 组；另有 9 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| LSE-ACCAF | UACC | B | 82 | 跨度大 |
-| IMP-FA | UACC | B | 82 | 跨度大 |
-| ED-AFM | UACC | B | 82 | 跨度大 |
-| KCL-AAFM | UACC | A | 100 | 跨度大 |
-| BRI-AAS | UACC | A | 100 | 跨度大 |
-| BRI-ECDS | UACC | B | 78 | 不建议 |
-| GLA-IAFM | UACC | A | 100 | 跨度大 |
-| BHM-AF | UACC | B | 82 | 跨度大 |
-| BHM-EADS | UACC | B | 78 | 跨度大 |
-| LEE-AF | UACC | B | 82 | 跨度大 |
-| NOT-AF | UACC | B | 82 | 跨度大 |
-| DUR-ACC | UACC | A | 100 | 跨度大 |
-| DUR-FAF | UACC | B | 82 | 跨度大 |
-| SOU-ACCAF | UACC | A | 100 | 不建议 |
-| BRI-ECDS | UIBL | B | 78 | 不建议 |
-| BHM-EADS | UIBL | B | 78 | 跨度大 |
-| KCL-AAFM | UBAD | B | 70 | 跨度大 |
-| BRI-AAS | UBAD | B | 70 | 跨度大 |
-| BRI-ECDS | UBAD | B | 78 | 不建议 |
-| BHM-EADS | UBAD | B | 78 | 跨度大 |
-| KCL-AAFM | UMKT | B | 70 | 跨度大 |
-| BRI-AAS | UMKT | B | 70 | 跨度大 |
-| BRI-ECDS | UMKT | B | 78 | 不建议 |
-| BHM-EADS | UMKT | B | 78 | 跨度大 |
-| KCL-AAFM | UDIM | B | 70 | 跨度大 |
-| BRI-AAS | UDIM | B | 70 | 跨度大 |
-| BRI-ECDS | UDIM | B | 78 | 不建议 |
-| BHM-EADS | UDIM | B | 78 | 跨度大 |
-| KCL-AAFM | UHRP | B | 70 | 跨度大 |
-| BRI-AAS | UHRP | B | 70 | 跨度大 |
-| BRI-ECDS | UHRP | B | 78 | 不建议 |
-| BHM-EADS | UHRP | B | 78 | 跨度大 |
-| HKUST-MSCECON | UECO | A | 100 | 不建议 |
-| LSE-FINEC | UECO | B | 78 | 不建议 |
-| LSE-FINMATH | UECO | B | 82 | 不建议 |
-| LSE-ECON | UECO | A | 100 | 不建议 |
-| LSE-EME | UECO | A | 100 | 不建议 |
-| IMP-RMFE | UECO | B | 82 | 不建议 |
-| IMP-AIEP | UECO | B | 78 | 不建议 |
-| UCL-ECON | UECO | A | 100 | 不建议 |
-| KCL-AAFM | UECO | B | 70 | 跨度大 |
-| KCL-FAP | UECO | B | 82 | 不建议 |
-| BRI-AAS | UECO | B | 70 | 跨度大 |
-| BRI-ECDS | UECO | B | 78 | 不建议 |
-| GLA-FINEC | UECO | B | 78 | 不建议 |
-| GLA-FE | UECO | B | 82 | 不建议 |
-| GLA-ECON | UECO | A | 100 | 不建议 |
-| BHM-EADS | UECO | B | 78 | 跨度大 |
-| LEE-QFIN | UECO | B | 82 | 不建议 |
-| SOU-ACTU | UECO | A | 100 | 不建议 |
-| HKUST-MSCECON | UECF | A | 100 | 不建议 |
-| LSE-ACCAF | UECF | B | 82 | 跨度大 |
-| LSE-FINEC | UECF | A | 100 | 不建议 |
-| LSE-FINMATH | UECF | A | 100 | 不建议 |
-| LSE-ECON | UECF | A | 100 | 不建议 |
-| LSE-EME | UECF | A | 100 | 不建议 |
-| IMP-FA | UECF | B | 82 | 跨度大 |
-| IMP-RMFE | UECF | A | 100 | 不建议 |
-| IMP-AIEP | UECF | B | 78 | 不建议 |
-| UCL-ECON | UECF | A | 100 | 不建议 |
-| ED-AFM | UECF | B | 82 | 跨度大 |
-| KCL-AAFM | UECF | B | 70 | 跨度大 |
-| KCL-FAP | UECF | A | 100 | 不建议 |
-| BRI-AAS | UECF | B | 70 | 跨度大 |
-| BRI-ECDS | UECF | B | 78 | 不建议 |
-| GLA-FINEC | UECF | A | 100 | 不建议 |
-| GLA-FE | UECF | A | 100 | 不建议 |
-| GLA-ECON | UECF | A | 100 | 不建议 |
-| BHM-AF | UECF | B | 82 | 跨度大 |
-| BHM-EADS | UECF | B | 78 | 跨度大 |
-| LEE-AF | UECF | B | 82 | 跨度大 |
-| LEE-QFIN | UECF | A | 100 | 不建议 |
-| NOT-AF | UECF | B | 82 | 跨度大 |
-| DUR-FAF | UECF | B | 82 | 跨度大 |
-| SOU-ACTU | UECF | A | 100 | 不建议 |
-| HKUST-MSCECON | UFDA | B | 75 | 不建议 |
-| LSE-ACCAF | UFDA | B | 82 | 跨度大 |
-| LSE-FINEC | UFDA | A | 100 | 不建议 |
-| LSE-FINMATH | UFDA | A | 100 | 不建议 |
-| LSE-ECON | UFDA | B | 75 | 不建议 |
-| LSE-EME | UFDA | B | 75 | 不建议 |
-| IMP-FA | UFDA | B | 82 | 跨度大 |
-| IMP-RMFE | UFDA | A | 100 | 不建议 |
-| IMP-AIEP | UFDA | A | 100 | 不建议 |
-| UCL-ECON | UFDA | B | 75 | 不建议 |
-| ED-AFM | UFDA | B | 82 | 跨度大 |
-| KCL-AAFM | UFDA | B | 70 | 跨度大 |
-| KCL-FAP | UFDA | A | 100 | 不建议 |
-| BRI-AAS | UFDA | B | 70 | 跨度大 |
-| BRI-ECDS | UFDA | A | 100 | 不建议 |
-| GLA-FINEC | UFDA | A | 100 | 不建议 |
-| GLA-FE | UFDA | A | 100 | 不建议 |
-| GLA-ECON | UFDA | B | 75 | 不建议 |
-| BHM-AF | UFDA | B | 82 | 跨度大 |
-| BHM-EADS | UFDA | A | 100 | 跨度大 |
-| LEE-AF | UFDA | B | 82 | 跨度大 |
-| LEE-QFIN | UFDA | A | 100 | 不建议 |
-| NOT-AF | UFDA | B | 82 | 跨度大 |
-| DUR-FAF | UFDA | B | 82 | 跨度大 |
-| SOU-ACTU | UFDA | A | 100 | 不建议 |
-| IMP-AIEP | UIMS | B | 82 | 不建议 |
-| KCL-AAFM | UIMS | B | 70 | 跨度大 |
-| BRI-AAS | UIMS | B | 70 | 跨度大 |
-| BRI-ECDS | UIMS | A | 100 | 不建议 |
-| BHM-EADS | UIMS | A | 100 | 跨度大 |
-| LSE-FINMATH | USCM | B | 82 | 不建议 |
-| IMP-RMFE | USCM | B | 82 | 不建议 |
-| KCL-FAP | USCM | B | 82 | 不建议 |
-| GLA-FE | USCM | B | 82 | 不建议 |
-| LEE-QFIN | USCM | B | 82 | 不建议 |
-| SOU-ACTU | USCM | B | 85 | 不建议 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（486 组，需人工裁决）
+> 「同句」= note 同一句中既提及该专业又含负面措辞，**真矛盾候选，优先复核**；「同段/泛述」多为 note 针对其他专业的表述被关键词误伤。
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| NUS-MSHCMA | UACC | C | 65 | 最对口 |
-| WAR-FINE | UACC | C | 60 | 最对口 |
-| WAR-MKTST | UACC | D | 40 | 最对口 |
-| MAN-DMKT | UACC | D | 40 | 最对口 |
-| MAN-MKT | UACC | D | 40 | 最对口 |
-| MAN-HRMER | UACC | C | 65 | 最对口 |
-| MAN-BPSY | UACC | C | 65 | 最对口 |
-| LSE-FIN | UACC | D | 50 | 最对口 |
-| LSE-FINPE | UACC | D | 50 | 最对口 |
-| LSE-FINRISK | UACC | D | 50 | 最对口 |
-| LSE-HRO | UACC | C | 65 | 最对口 |
-| IMP-FIN | UACC | D | 50 | 最对口 |
-| IMP-IWM | UACC | D | 50 | 最对口 |
-| IMP-ESB | UACC | C | 60 | 最对口 |
-| IMP-MKT | UACC | D | 40 | 最对口 |
-| UCL-FIN | UACC | D | 50 | 最对口 |
-| UCL-FDS | UACC | C | 62 | 最对口 |
-| UCL-PA | UACC | C | 65 | 最对口 |
-| ED-FI | UACC | D | 50 | 最对口 |
-| ED-HRM | UACC | C | 65 | 最对口 |
-| ED-IHRM | UACC | C | 65 | 最对口 |
-| KCL-DM | UACC | D | 42 | 最对口 |
-| KCL-HRM | UACC | C | 65 | 最对口 |
-| BRI-FI | UACC | D | 50 | 最对口 |
-| BRI-GBF | UACC | D | 50 | 最对口 |
-| BRI-MGT-IHRM | UACC | C | 65 | 最对口 |
-| BRI-MKT | UACC | D | 40 | 最对口 |
-| BRI-HRM | UACC | C | 65 | 最对口 |
-| GLA-IBF | UACC | D | 50 | 最对口 |
-| GLA-IFIN | UACC | D | 50 | 最对口 |
-| GLA-ICFB | UACC | D | 50 | 最对口 |
-| GLA-ISM | UACC | D | 40 | 最对口 |
-| GLA-MGT-HRM | UACC | C | 65 | 最对口 |
-| GLA-EIBF | UACC | C | 60 | 最对口 |
-| BHM-FINEC | UACC | C | 60 | 最对口 |
-| BHM-FM | UACC | D | 50 | 最对口 |
-| BHM-HRM | UACC | C | 65 | 最对口 |
-| BHM-MKT | UACC | D | 40 | 最对口 |
-| LEE-BF | UACC | D | 50 | 最对口 |
-| LEE-FI | UACC | D | 50 | 最对口 |
-| LEE-DHRM | UACC | C | 65 | 最对口 |
-| LEE-MMA | UACC | D | 40 | 最对口 |
-| LEE-CAMS | UACC | D | 42 | 最对口 |
-| LEE-IMM | UACC | D | 40 | 最对口 |
-| LEE-HRM | UACC | C | 65 | 最对口 |
-| NOT-BF | UACC | D | 50 | 最对口 |
-| NOT-FI | UACC | D | 50 | 最对口 |
-| NOT-DM | UACC | D | 42 | 最对口 |
-| NOT-MKT | UACC | D | 40 | 最对口 |
-| NOT-HRMO | UACC | C | 65 | 最对口 |
-| DUR-FIN | UACC | D | 50 | 最对口 |
-| DUR-FFI | UACC | D | 50 | 最对口 |
-| DUR-FCIF | UACC | D | 50 | 最对口 |
-| DUR-MKT | UACC | D | 40 | 最对口 |
-| SOU-BF | UACC | D | 50 | 最对口 |
-| SOU-DM | UACC | D | 40 | 最对口 |
-| SOU-FIN | UACC | D | 50 | 最对口 |
-| SOU-FINV | UACC | D | 50 | 最对口 |
-| SOU-MKA | UACC | D | 42 | 最对口 |
-| SOU-MKM | UACC | D | 40 | 最对口 |
-| SOU-HRM | UACC | C | 65 | 最对口 |
-| HKU-MSAF | UIBL | D | 48 | 最对口 |
-| NUS-MSCACC | UIBL | D | 50 | 最对口 |
-| NTU-MSCACC | UIBL | D | 30 | 最对口 |
-| WAR-AFM | UIBL | D | 48 | 最对口 |
-| WAR-ACCS | UIBL | D | 40 | 最对口 |
-| WAR-FINE | UIBL | C | 60 | 最对口 |
-| LSE-ACCAF | UIBL | D | 48 | 最对口 |
-| LSE-ACCAN | UIBL | D | 50 | 最对口 |
-| LSE-FIN | UIBL | D | 50 | 最对口 |
-| LSE-FINPE | UIBL | D | 50 | 最对口 |
-| LSE-FINRISK | UIBL | D | 50 | 最对口 |
-| IMP-FIN | UIBL | D | 50 | 最对口 |
-| IMP-FA | UIBL | D | 48 | 最对口 |
-| IMP-IWM | UIBL | D | 50 | 最对口 |
-| IMP-ESB | UIBL | C | 60 | 最对口 |
-| UCL-FIN | UIBL | D | 50 | 最对口 |
-| UCL-FDS | UIBL | C | 62 | 最对口 |
-| ED-AFM | UIBL | D | 48 | 最对口 |
-| ED-FI | UIBL | D | 50 | 最对口 |
-| KCL-AAFM | UIBL | D | 40 | 最对口 |
-| BRI-AAS | UIBL | D | 40 | 最对口 |
-| BRI-AF | UIBL | D | 48 | 最对口 |
-| BRI-FI | UIBL | D | 50 | 最对口 |
-| BRI-GBF | UIBL | D | 50 | 最对口 |
-| GLA-IAFM | UIBL | D | 30 | 最对口 |
-| GLA-IFA | UIBL | D | 50 | 最对口 |
-| GLA-IBF | UIBL | D | 50 | 最对口 |
-| GLA-IFIN | UIBL | D | 50 | 最对口 |
-| GLA-ICFB | UIBL | D | 50 | 最对口 |
-| GLA-EIBF | UIBL | C | 60 | 最对口 |
-| BHM-AF | UIBL | D | 48 | 最对口 |
-| BHM-FINEC | UIBL | C | 60 | 最对口 |
-| BHM-FM | UIBL | D | 50 | 最对口 |
-| LEE-AF | UIBL | D | 48 | 最对口 |
-| LEE-BF | UIBL | D | 50 | 最对口 |
-| LEE-FI | UIBL | D | 50 | 最对口 |
-| NOT-AF | UIBL | D | 48 | 最对口 |
-| NOT-BF | UIBL | D | 50 | 最对口 |
-| NOT-FI | UIBL | D | 50 | 最对口 |
-| DUR-ACC | UIBL | D | 30 | 最对口 |
-| DUR-FIN | UIBL | D | 50 | 最对口 |
-| DUR-FAF | UIBL | D | 48 | 最对口 |
-| DUR-FFI | UIBL | D | 50 | 最对口 |
-| DUR-FCIF | UIBL | D | 50 | 最对口 |
-| SOU-ACCAF | UIBL | D | 30 | 最对口 |
-| SOU-ACCM | UIBL | D | 48 | 最对口 |
-| SOU-BF | UIBL | D | 50 | 最对口 |
-| SOU-FIN | UIBL | D | 50 | 最对口 |
-| SOU-FINV | UIBL | D | 50 | 最对口 |
-| HKU-MSAF | UBAD | C | 65 | 最对口 |
-| NTU-MSCACC | UBAD | C | 65 | 最对口 |
-| WAR-AFM | UBAD | C | 65 | 最对口 |
-| WAR-FINE | UBAD | C | 60 | 最对口 |
-| LSE-ACCAF | UBAD | C | 65 | 最对口 |
-| LSE-FIN | UBAD | D | 50 | 最对口 |
-| LSE-FINPE | UBAD | D | 50 | 最对口 |
-| LSE-FINRISK | UBAD | D | 50 | 最对口 |
-| IMP-FIN | UBAD | D | 50 | 最对口 |
-| IMP-FA | UBAD | C | 65 | 最对口 |
-| IMP-IWM | UBAD | D | 50 | 最对口 |
-| IMP-ESB | UBAD | C | 60 | 最对口 |
-| UCL-FIN | UBAD | D | 50 | 最对口 |
-| UCL-FDS | UBAD | C | 62 | 最对口 |
-| ED-AFM | UBAD | C | 65 | 最对口 |
-| ED-FI | UBAD | D | 50 | 最对口 |
-| BRI-AF | UBAD | C | 65 | 最对口 |
-| BRI-FI | UBAD | D | 50 | 最对口 |
-| BRI-GBF | UBAD | D | 50 | 最对口 |
-| GLA-IAFM | UBAD | C | 65 | 最对口 |
-| GLA-IBF | UBAD | D | 50 | 最对口 |
-| GLA-IFIN | UBAD | D | 50 | 最对口 |
-| GLA-ICFB | UBAD | D | 50 | 最对口 |
-| GLA-EIBF | UBAD | C | 60 | 最对口 |
-| BHM-AF | UBAD | C | 65 | 最对口 |
-| BHM-FINEC | UBAD | C | 60 | 最对口 |
-| BHM-FM | UBAD | D | 50 | 最对口 |
-| LEE-AF | UBAD | C | 65 | 最对口 |
-| LEE-BF | UBAD | D | 50 | 最对口 |
-| LEE-FI | UBAD | D | 50 | 最对口 |
-| NOT-AF | UBAD | C | 65 | 最对口 |
-| NOT-BF | UBAD | D | 50 | 最对口 |
-| NOT-FI | UBAD | D | 50 | 最对口 |
-| DUR-ACC | UBAD | C | 65 | 最对口 |
-| DUR-FIN | UBAD | D | 50 | 最对口 |
-| DUR-FAF | UBAD | C | 65 | 最对口 |
-| DUR-FFI | UBAD | D | 50 | 最对口 |
-| DUR-FCIF | UBAD | D | 50 | 最对口 |
-| SOU-ACCAF | UBAD | C | 65 | 最对口 |
-| SOU-ACCM | UBAD | C | 65 | 最对口 |
-| SOU-BF | UBAD | D | 50 | 最对口 |
-| SOU-FIN | UBAD | D | 50 | 最对口 |
-| SOU-FINV | UBAD | D | 50 | 最对口 |
-| HKU-MSAF | UMKT | C | 65 | 最对口 |
-| NTU-MSCACC | UMKT | C | 65 | 最对口 |
-| WAR-AFM | UMKT | C | 65 | 最对口 |
-| WAR-FINE | UMKT | C | 60 | 最对口 |
-| LSE-ACCAF | UMKT | C | 65 | 最对口 |
-| LSE-FIN | UMKT | D | 50 | 最对口 |
-| LSE-FINPE | UMKT | D | 50 | 最对口 |
-| LSE-FINRISK | UMKT | D | 50 | 最对口 |
-| IMP-FIN | UMKT | D | 50 | 最对口 |
-| IMP-FA | UMKT | C | 65 | 最对口 |
-| IMP-IWM | UMKT | D | 50 | 最对口 |
-| IMP-ESB | UMKT | C | 60 | 最对口 |
-| UCL-FIN | UMKT | D | 50 | 最对口 |
-| UCL-FDS | UMKT | C | 62 | 最对口 |
-| ED-AFM | UMKT | C | 65 | 最对口 |
-| ED-FI | UMKT | D | 50 | 最对口 |
-| BRI-AF | UMKT | C | 65 | 最对口 |
-| BRI-FI | UMKT | D | 50 | 最对口 |
-| BRI-GBF | UMKT | D | 50 | 最对口 |
-| GLA-IAFM | UMKT | C | 65 | 最对口 |
-| GLA-IBF | UMKT | D | 50 | 最对口 |
-| GLA-IFIN | UMKT | D | 50 | 最对口 |
-| GLA-ICFB | UMKT | D | 50 | 最对口 |
-| GLA-EIBF | UMKT | C | 60 | 最对口 |
-| BHM-AF | UMKT | C | 65 | 最对口 |
-| BHM-FINEC | UMKT | C | 60 | 最对口 |
-| BHM-FM | UMKT | D | 50 | 最对口 |
-| LEE-AF | UMKT | C | 65 | 最对口 |
-| LEE-BF | UMKT | D | 50 | 最对口 |
-| LEE-FI | UMKT | D | 50 | 最对口 |
-| NOT-AF | UMKT | C | 65 | 最对口 |
-| NOT-BF | UMKT | D | 50 | 最对口 |
-| NOT-FI | UMKT | D | 50 | 最对口 |
-| DUR-ACC | UMKT | C | 65 | 最对口 |
-| DUR-FIN | UMKT | D | 50 | 最对口 |
-| DUR-FAF | UMKT | C | 65 | 最对口 |
-| DUR-FFI | UMKT | D | 50 | 最对口 |
-| DUR-FCIF | UMKT | D | 50 | 最对口 |
-| SOU-ACCAF | UMKT | C | 65 | 最对口 |
-| SOU-ACCM | UMKT | C | 65 | 最对口 |
-| SOU-BF | UMKT | D | 50 | 最对口 |
-| SOU-FIN | UMKT | D | 50 | 最对口 |
-| SOU-FINV | UMKT | D | 50 | 最对口 |
-| HKU-MSAF | UDIM | C | 65 | 最对口 |
-| NUS-MSHCMA | UDIM | C | 65 | 最对口 |
-| NTU-MSCACC | UDIM | C | 65 | 最对口 |
-| WAR-AFM | UDIM | C | 65 | 最对口 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| LSE-ACCAF | UACC | B | 82 | 跨度大 | 同段 |
+| IMP-FA | UACC | B | 82 | 跨度大 | 同段 |
+| ED-AFM | UACC | B | 82 | 跨度大 | 同段 |
+| KCL-AAFM | UACC | A | 100 | 跨度大 | 同段 |
+| BRI-AAS | UACC | A | 100 | 跨度大 | 同段 |
+| BRI-ECDS | UACC | B | 78 | 不建议 | 泛述 |
+| GLA-IAFM | UACC | A | 100 | 跨度大 | 同段 |
+| BHM-AF | UACC | B | 82 | 跨度大 | 同段 |
+| BHM-EADS | UACC | B | 78 | 跨度大 | 泛述 |
+| LEE-AF | UACC | B | 82 | 跨度大 | 同段 |
+| NOT-AF | UACC | B | 82 | 跨度大 | 同段 |
+| DUR-ACC | UACC | A | 100 | 跨度大 | 同段 |
+| DUR-FAF | UACC | B | 82 | 跨度大 | 同段 |
+| SOU-ACCAF | UACC | A | 100 | 不建议 | 同段 |
+| BRI-ECDS | UIBL | B | 78 | 不建议 | 泛述 |
+| BHM-EADS | UIBL | B | 78 | 跨度大 | 泛述 |
+| KCL-AAFM | UBAD | B | 70 | 跨度大 | 泛述 |
+| BRI-AAS | UBAD | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UBAD | B | 78 | 不建议 | 泛述 |
+| BHM-EADS | UBAD | B | 78 | 跨度大 | 泛述 |
+| KCL-AAFM | UMKT | B | 70 | 跨度大 | 泛述 |
+| BRI-AAS | UMKT | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UMKT | B | 78 | 不建议 | 泛述 |
+| BHM-EADS | UMKT | B | 78 | 跨度大 | 泛述 |
+| KCL-AAFM | UDIM | B | 70 | 跨度大 | 泛述 |
+| BRI-AAS | UDIM | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UDIM | B | 78 | 不建议 | 泛述 |
+| BHM-EADS | UDIM | B | 78 | 跨度大 | 泛述 |
+| KCL-AAFM | UHRP | B | 70 | 跨度大 | 泛述 |
+| BRI-AAS | UHRP | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UHRP | B | 78 | 不建议 | 泛述 |
+| BHM-EADS | UHRP | B | 78 | 跨度大 | 泛述 |
+| LSE-FINEC | UECO | B | 78 | 不建议 | 同段 |
+| LSE-FINMATH | UECO | B | 82 | 不建议 | 泛述 |
+| LSE-ECON | UECO | A | 100 | 不建议 | 同段 |
+| IMP-RMFE | UECO | B | 82 | 不建议 | 泛述 |
+| IMP-AIEP | UECO | B | 78 | 不建议 | 泛述 |
+| UCL-ECON | UECO | A | 100 | 不建议 | 同段 |
+| KCL-AAFM | UECO | B | 70 | 跨度大 | 泛述 |
+| KCL-FAP | UECO | B | 82 | 不建议 | 泛述 |
+| BRI-AAS | UECO | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UECO | B | 78 | 不建议 | 泛述 |
+| GLA-FINEC | UECO | B | 78 | 不建议 | 同段 |
+| GLA-FE | UECO | B | 82 | 不建议 | 泛述 |
+| GLA-ECON | UECO | A | 100 | 不建议 | 同段 |
+| BHM-EADS | UECO | B | 78 | 跨度大 | 同段 |
+| LEE-QFIN | UECO | B | 82 | 不建议 | 泛述 |
+| SOU-ACTU | UECO | A | 100 | 不建议 | 泛述 |
+| HKUST-MSCECON | UECF | A | 100 | 不建议 | 同段 |
+| LSE-ACCAF | UECF | B | 82 | 跨度大 | 同段 |
+| LSE-FINEC | UECF | A | 100 | 不建议 | 同段 |
+| LSE-ECON | UECF | A | 100 | 不建议 | 同段 |
+| IMP-FA | UECF | B | 82 | 跨度大 | 同段 |
+| IMP-AIEP | UECF | B | 78 | 不建议 | 泛述 |
+| UCL-ECON | UECF | A | 100 | 不建议 | 同段 |
+| ED-AFM | UECF | B | 82 | 跨度大 | 同段 |
+| KCL-AAFM | UECF | B | 70 | 跨度大 | 同段 |
+| KCL-FAP | UECF | A | 100 | 不建议 | 同段 |
+| BRI-AAS | UECF | B | 70 | 跨度大 | 同段 |
+| BRI-ECDS | UECF | B | 78 | 不建议 | 同段 |
+| GLA-FINEC | UECF | A | 100 | 不建议 | 同段 |
+| GLA-ECON | UECF | A | 100 | 不建议 | 同段 |
+| BHM-AF | UECF | B | 82 | 跨度大 | 同段 |
+| BHM-EADS | UECF | B | 78 | 跨度大 | 同段 |
+| LEE-AF | UECF | B | 82 | 跨度大 | 同段 |
+| LEE-QFIN | UECF | A | 100 | 不建议 | 同段 |
+| NOT-AF | UECF | B | 82 | 跨度大 | 同段 |
+| DUR-FAF | UECF | B | 82 | 跨度大 | 同段 |
+| SOU-ACTU | UECF | A | 100 | 不建议 | 泛述 |
+| HKUST-MSCECON | UFDA | B | 75 | 不建议 | 泛述 |
+| LSE-ACCAF | UFDA | B | 82 | 跨度大 | 同段 |
+| LSE-FINEC | UFDA | A | 100 | 不建议 | 同段 |
+| LSE-ECON | UFDA | B | 75 | 不建议 | 泛述 |
+| LSE-EME | UFDA | B | 75 | 不建议 | 泛述 |
+| IMP-FA | UFDA | B | 82 | 跨度大 | 同段 |
+| IMP-AIEP | UFDA | A | 100 | 不建议 | 同段 |
+| UCL-ECON | UFDA | B | 75 | 不建议 | 泛述 |
+| ED-AFM | UFDA | B | 82 | 跨度大 | 同段 |
+| KCL-AAFM | UFDA | B | 70 | 跨度大 | 同段 |
+| KCL-FAP | UFDA | A | 100 | 不建议 | 同段 |
+| BRI-AAS | UFDA | B | 70 | 跨度大 | 同段 |
+| BRI-ECDS | UFDA | A | 100 | 不建议 | 同段 |
+| GLA-FINEC | UFDA | A | 100 | 不建议 | 同段 |
+| GLA-ECON | UFDA | B | 75 | 不建议 | 同段 |
+| BHM-AF | UFDA | B | 82 | 跨度大 | 同段 |
+| BHM-EADS | UFDA | A | 100 | 跨度大 | 同段 |
+| LEE-AF | UFDA | B | 82 | 跨度大 | 同段 |
+| LEE-QFIN | UFDA | A | 100 | 不建议 | 同段 |
+| NOT-AF | UFDA | B | 82 | 跨度大 | 同段 |
+| DUR-FAF | UFDA | B | 82 | 跨度大 | 同段 |
+| SOU-ACTU | UFDA | A | 100 | 不建议 | 同段 |
+| IMP-AIEP | UIMS | B | 82 | 不建议 | 同段 |
+| KCL-AAFM | UIMS | B | 70 | 跨度大 | 泛述 |
+| BRI-AAS | UIMS | B | 70 | 跨度大 | 泛述 |
+| BRI-ECDS | UIMS | A | 100 | 不建议 | 泛述 |
+| BHM-EADS | UIMS | A | 100 | 跨度大 | 泛述 |
+| LSE-FINMATH | USCM | B | 82 | 不建议 | 泛述 |
+| IMP-RMFE | USCM | B | 82 | 不建议 | 泛述 |
+| KCL-FAP | USCM | B | 82 | 不建议 | 泛述 |
+| GLA-FE | USCM | B | 82 | 不建议 | 泛述 |
+| LEE-QFIN | USCM | B | 82 | 不建议 | 泛述 |
+| SOU-ACTU | USCM | B | 85 | 不建议 | 泛述 |
 
-### 3) 画像等级 vs 必修关联学分漂移（5 条，自动归类关键词表见 scripts/p1_enrich.py，需人工复核）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 485 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 专业 | 能力类 | 漂移描述 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| NUS-MSHCMA | UACC | C | 65 | 最对口 | 泛述 |
+| WAR-FINE | UACC | C | 60 | 最对口 | 泛述 |
+| WAR-MKTST | UACC | D | 40 | 最对口 | 泛述 |
+| MAN-DMKT | UACC | D | 40 | 最对口 | 泛述 |
+| MAN-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| MAN-HRMER | UACC | C | 65 | 最对口 | 泛述 |
+| MAN-BPSY | UACC | C | 65 | 最对口 | 泛述 |
+| LSE-FIN | UACC | D | 50 | 最对口 | 泛述 |
+| LSE-FINPE | UACC | D | 50 | 最对口 | 泛述 |
+| LSE-FINRISK | UACC | D | 50 | 最对口 | 同段 |
+| LSE-HRO | UACC | C | 65 | 最对口 | 泛述 |
+| IMP-FIN | UACC | D | 50 | 最对口 | 泛述 |
+| IMP-IWM | UACC | D | 50 | 最对口 | 同段 |
+| IMP-ESB | UACC | C | 60 | 最对口 | 泛述 |
+| IMP-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| UCL-FIN | UACC | D | 50 | 最对口 | 同段 |
+| UCL-FDS | UACC | C | 62 | 最对口 | 泛述 |
+| UCL-PA | UACC | C | 65 | 最对口 | 泛述 |
+| ED-FI | UACC | D | 50 | 最对口 | 同段 |
+| ED-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| ED-IHRM | UACC | C | 65 | 最对口 | 泛述 |
+| KCL-DM | UACC | D | 42 | 最对口 | 泛述 |
+| KCL-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| BRI-FI | UACC | D | 50 | 最对口 | 同段 |
+| BRI-GBF | UACC | D | 50 | 最对口 | 泛述 |
+| BRI-MGT-IHRM | UACC | C | 65 | 最对口 | 泛述 |
+| BRI-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| BRI-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| GLA-IBF | UACC | D | 50 | 最对口 | 同段 |
+| GLA-IFIN | UACC | D | 50 | 最对口 | 同段 |
+| GLA-ICFB | UACC | D | 50 | 最对口 | 同段 |
+| GLA-ISM | UACC | D | 40 | 最对口 | 泛述 |
+| GLA-MGT-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| GLA-EIBF | UACC | C | 60 | 最对口 | 同段 |
+| BHM-FINEC | UACC | C | 60 | 最对口 | 泛述 |
+| BHM-FM | UACC | D | 50 | 最对口 | 同段 |
+| BHM-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| BHM-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| LEE-BF | UACC | D | 50 | 最对口 | 同段 |
+| LEE-FI | UACC | D | 50 | 最对口 | 同段 |
+| LEE-DHRM | UACC | C | 65 | 最对口 | 泛述 |
+| LEE-MMA | UACC | D | 40 | 最对口 | 泛述 |
+| LEE-CAMS | UACC | D | 42 | 最对口 | 泛述 |
+| LEE-IMM | UACC | D | 40 | 最对口 | 泛述 |
+| LEE-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| NOT-BF | UACC | D | 50 | 最对口 | 同段 |
+| NOT-FI | UACC | D | 50 | 最对口 | 同段 |
+| NOT-DM | UACC | D | 42 | 最对口 | 泛述 |
+| NOT-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| NOT-HRMO | UACC | C | 65 | 最对口 | 泛述 |
+| DUR-FIN | UACC | D | 50 | 最对口 | 同段 |
+| DUR-FFI | UACC | D | 50 | 最对口 | 同段 |
+| DUR-FCIF | UACC | D | 50 | 最对口 | 同段 |
+| DUR-MKT | UACC | D | 40 | 最对口 | 泛述 |
+| SOU-BF | UACC | D | 50 | 最对口 | 同段 |
+| SOU-DM | UACC | D | 40 | 最对口 | 泛述 |
+| SOU-FIN | UACC | D | 50 | 最对口 | 同段 |
+| SOU-FINV | UACC | D | 50 | 最对口 | 同段 |
+| SOU-MKA | UACC | D | 42 | 最对口 | 泛述 |
+| SOU-MKM | UACC | D | 40 | 最对口 | 泛述 |
+| SOU-HRM | UACC | C | 65 | 最对口 | 泛述 |
+| HKU-MSAF | UIBL | D | 48 | 最对口 | 同段 |
+| NUS-MSCACC | UIBL | D | 50 | 最对口 | 泛述 |
+| NTU-MSCACC | UIBL | D | 30 | 最对口 | 泛述 |
+| WAR-AFM | UIBL | D | 48 | 最对口 | 泛述 |
+| WAR-FINE | UIBL | C | 60 | 最对口 | 泛述 |
+| LSE-ACCAF | UIBL | D | 48 | 最对口 | 泛述 |
+| LSE-ACCAN | UIBL | D | 50 | 最对口 | 泛述 |
+| LSE-FIN | UIBL | D | 50 | 最对口 | 泛述 |
+| LSE-FINPE | UIBL | D | 50 | 最对口 | 泛述 |
+| LSE-FINRISK | UIBL | D | 50 | 最对口 | 泛述 |
+| IMP-FIN | UIBL | D | 50 | 最对口 | 泛述 |
+| IMP-FA | UIBL | D | 48 | 最对口 | 泛述 |
+| IMP-IWM | UIBL | D | 50 | 最对口 | 泛述 |
+| IMP-ESB | UIBL | C | 60 | 最对口 | 泛述 |
+| UCL-FIN | UIBL | D | 50 | 最对口 | 泛述 |
+| UCL-FDS | UIBL | C | 62 | 最对口 | 泛述 |
+| ED-AFM | UIBL | D | 48 | 最对口 | 泛述 |
+| ED-FI | UIBL | D | 50 | 最对口 | 泛述 |
+| KCL-AAFM | UIBL | D | 40 | 最对口 | 泛述 |
+| BRI-AAS | UIBL | D | 40 | 最对口 | 泛述 |
+| BRI-AF | UIBL | D | 48 | 最对口 | 泛述 |
+| BRI-FI | UIBL | D | 50 | 最对口 | 泛述 |
+| BRI-GBF | UIBL | D | 50 | 最对口 | 泛述 |
+| GLA-IAFM | UIBL | D | 30 | 最对口 | 泛述 |
+| GLA-IFA | UIBL | D | 50 | 最对口 | 泛述 |
+| GLA-IBF | UIBL | D | 50 | 最对口 | 泛述 |
+| GLA-IFIN | UIBL | D | 50 | 最对口 | 泛述 |
+| GLA-ICFB | UIBL | D | 50 | 最对口 | 泛述 |
+| GLA-EIBF | UIBL | C | 60 | 最对口 | 泛述 |
+| BHM-AF | UIBL | D | 48 | 最对口 | 泛述 |
+| BHM-FINEC | UIBL | C | 60 | 最对口 | 泛述 |
+| BHM-FM | UIBL | D | 50 | 最对口 | 泛述 |
+| LEE-AF | UIBL | D | 48 | 最对口 | 泛述 |
+| LEE-BF | UIBL | D | 50 | 最对口 | 泛述 |
+| LEE-FI | UIBL | D | 50 | 最对口 | 泛述 |
+| NOT-AF | UIBL | D | 48 | 最对口 | 泛述 |
+| NOT-BF | UIBL | D | 50 | 最对口 | 泛述 |
+| NOT-FI | UIBL | D | 50 | 最对口 | 泛述 |
+| DUR-ACC | UIBL | D | 30 | 最对口 | 泛述 |
+| DUR-FIN | UIBL | D | 50 | 最对口 | 泛述 |
+| DUR-FAF | UIBL | D | 48 | 最对口 | 泛述 |
+| DUR-FFI | UIBL | D | 50 | 最对口 | 泛述 |
+| DUR-FCIF | UIBL | D | 50 | 最对口 | 泛述 |
+| SOU-ACCAF | UIBL | D | 30 | 最对口 | 泛述 |
+| SOU-ACCM | UIBL | D | 48 | 最对口 | 泛述 |
+| SOU-BF | UIBL | D | 50 | 最对口 | 泛述 |
+| SOU-FIN | UIBL | D | 50 | 最对口 | 泛述 |
+| SOU-FINV | UIBL | D | 50 | 最对口 | 泛述 |
+| HKU-MSAF | UBAD | C | 65 | 最对口 | 泛述 |
+| NTU-MSCACC | UBAD | C | 65 | 最对口 | 泛述 |
+| WAR-AFM | UBAD | C | 65 | 最对口 | 泛述 |
+| WAR-FINE | UBAD | C | 60 | 最对口 | 泛述 |
+| LSE-ACCAF | UBAD | C | 65 | 最对口 | 泛述 |
+| LSE-FIN | UBAD | D | 50 | 最对口 | 泛述 |
+| LSE-FINPE | UBAD | D | 50 | 最对口 | 泛述 |
+| LSE-FINRISK | UBAD | D | 50 | 最对口 | 泛述 |
+| IMP-FIN | UBAD | D | 50 | 最对口 | 泛述 |
+| IMP-FA | UBAD | C | 65 | 最对口 | 泛述 |
+| IMP-IWM | UBAD | D | 50 | 最对口 | 泛述 |
+| IMP-ESB | UBAD | C | 60 | 最对口 | 泛述 |
+| UCL-FIN | UBAD | D | 50 | 最对口 | 泛述 |
+| UCL-FDS | UBAD | C | 62 | 最对口 | 泛述 |
+| ED-AFM | UBAD | C | 65 | 最对口 | 泛述 |
+| ED-FI | UBAD | D | 50 | 最对口 | 泛述 |
+| BRI-AF | UBAD | C | 65 | 最对口 | 泛述 |
+| BRI-FI | UBAD | D | 50 | 最对口 | 泛述 |
+| BRI-GBF | UBAD | D | 50 | 最对口 | 泛述 |
+| GLA-IAFM | UBAD | C | 65 | 最对口 | 泛述 |
+| GLA-IBF | UBAD | D | 50 | 最对口 | 泛述 |
+| GLA-IFIN | UBAD | D | 50 | 最对口 | 同段 |
+| GLA-ICFB | UBAD | D | 50 | 最对口 | 泛述 |
+| GLA-EIBF | UBAD | C | 60 | 最对口 | 泛述 |
+| BHM-AF | UBAD | C | 65 | 最对口 | 泛述 |
+| BHM-FINEC | UBAD | C | 60 | 最对口 | 泛述 |
+| BHM-FM | UBAD | D | 50 | 最对口 | 泛述 |
+| LEE-AF | UBAD | C | 65 | 最对口 | 泛述 |
+| LEE-BF | UBAD | D | 50 | 最对口 | 泛述 |
+| LEE-FI | UBAD | D | 50 | 最对口 | 泛述 |
+| NOT-AF | UBAD | C | 65 | 最对口 | 泛述 |
+| NOT-BF | UBAD | D | 50 | 最对口 | 泛述 |
+| NOT-FI | UBAD | D | 50 | 最对口 | 泛述 |
+| DUR-ACC | UBAD | C | 65 | 最对口 | 泛述 |
+| DUR-FIN | UBAD | D | 50 | 最对口 | 泛述 |
+| DUR-FAF | UBAD | C | 65 | 最对口 | 泛述 |
+| DUR-FFI | UBAD | D | 50 | 最对口 | 泛述 |
+| DUR-FCIF | UBAD | D | 50 | 最对口 | 泛述 |
+| SOU-ACCAF | UBAD | C | 65 | 最对口 | 泛述 |
+| SOU-ACCM | UBAD | C | 65 | 最对口 | 同段 |
+| SOU-BF | UBAD | D | 50 | 最对口 | 泛述 |
+| SOU-FIN | UBAD | D | 50 | 最对口 | 泛述 |
+| SOU-FINV | UBAD | D | 50 | 最对口 | 泛述 |
+| HKU-MSAF | UMKT | C | 65 | 最对口 | 泛述 |
+| NTU-MSCACC | UMKT | C | 65 | 最对口 | 泛述 |
+| WAR-AFM | UMKT | C | 65 | 最对口 | 泛述 |
+| WAR-FINE | UMKT | C | 60 | 最对口 | 泛述 |
+| LSE-ACCAF | UMKT | C | 65 | 最对口 | 泛述 |
+| LSE-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| LSE-FINPE | UMKT | D | 50 | 最对口 | 泛述 |
+| LSE-FINRISK | UMKT | D | 50 | 最对口 | 泛述 |
+| IMP-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| IMP-FA | UMKT | C | 65 | 最对口 | 泛述 |
+| IMP-IWM | UMKT | D | 50 | 最对口 | 泛述 |
+| IMP-ESB | UMKT | C | 60 | 最对口 | 泛述 |
+| UCL-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| UCL-FDS | UMKT | C | 62 | 最对口 | 泛述 |
+| ED-AFM | UMKT | C | 65 | 最对口 | 泛述 |
+| ED-FI | UMKT | D | 50 | 最对口 | 泛述 |
+| BRI-AF | UMKT | C | 65 | 最对口 | 泛述 |
+| BRI-FI | UMKT | D | 50 | 最对口 | 泛述 |
+| BRI-GBF | UMKT | D | 50 | 最对口 | 泛述 |
+| GLA-IAFM | UMKT | C | 65 | 最对口 | 泛述 |
+| GLA-IBF | UMKT | D | 50 | 最对口 | 泛述 |
+| GLA-IFIN | UMKT | D | 50 | 最对口 | 泛述 |
+| GLA-ICFB | UMKT | D | 50 | 最对口 | 泛述 |
+| GLA-EIBF | UMKT | C | 60 | 最对口 | 泛述 |
+| BHM-AF | UMKT | C | 65 | 最对口 | 泛述 |
+| BHM-FINEC | UMKT | C | 60 | 最对口 | 泛述 |
+| BHM-FM | UMKT | D | 50 | 最对口 | 泛述 |
+| LEE-AF | UMKT | C | 65 | 最对口 | 泛述 |
+| LEE-BF | UMKT | D | 50 | 最对口 | 泛述 |
+| LEE-FI | UMKT | D | 50 | 最对口 | 泛述 |
+| NOT-AF | UMKT | C | 65 | 最对口 | 泛述 |
+| NOT-BF | UMKT | D | 50 | 最对口 | 泛述 |
+| NOT-FI | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-ACC | UMKT | C | 65 | 最对口 | 泛述 |
+| DUR-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-FAF | UMKT | C | 65 | 最对口 | 泛述 |
+| DUR-FFI | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-FCIF | UMKT | D | 50 | 最对口 | 泛述 |
+| SOU-ACCAF | UMKT | C | 65 | 最对口 | 泛述 |
+| SOU-ACCM | UMKT | C | 65 | 最对口 | 泛述 |
+| SOU-BF | UMKT | D | 50 | 最对口 | 泛述 |
+| SOU-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| SOU-FINV | UMKT | D | 50 | 最对口 | 泛述 |
+| HKU-MSAF | UDIM | C | 65 | 最对口 | 泛述 |
+| NUS-MSHCMA | UDIM | C | 65 | 最对口 | 泛述 |
+| NTU-MSCACC | UDIM | C | 65 | 最对口 | 泛述 |
+| WAR-AFM | UDIM | C | 65 | 最对口 | 泛述 |
+| WAR-FINE | UDIM | C | 60 | 最对口 | 泛述 |
+
+### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 3 条见 DRIFT_ACK）
+
+
+（无待复核漂移。）
+
+<details><summary>已人工复核保留（3 条，见脚本 DRIFT_ACK）</summary>
+
+| 专业 | 能力类 | 复核结论 |
 |---|---|---|
-| UACC | K | 画像 0 但有必修关联学分 5.0 |
-| UMKT | E | 画像 1 但必修关联学分 0 |
-| UIMS | R | 画像 1 但必修关联学分 0 |
-| USCM | Q | 画像 2 但必修关联学分 0 |
-| USCM | K | 画像 1 但必修关联学分 0 |
+| UACC | K | ECO104 为商科共享基础课，不构成营销能力，K=0 保留 |
+| UMKT | E | E=1 来自 ECO312 选修，保留 |
+| USCM | K | K=1 来自 IFB219 数字营销选修，保留 |
+
+</details>
 
 ### 4) 饱和项目（≥80% 可申专业判 A，50 个）
 
@@ -713,65 +720,61 @@
 
 ## 理科硕士匹配（`smasters.json`）
 
-- 专业 14 × 项目 70；可申组合 220（X 不适用 760）
-- 等级分布：A 171（占可申 78%）/ B 39 / C 7 / D 3
-- 100 分组合 171 个（占可申 78%）；≥80% 可申专业为 A 的饱和项目 13 个
+- 专业 14 × 项目 70；可申组合 219（X 不适用 761）
+- 等级分布：A 170（占可申 78%）/ B 39 / C 7 / D 3
+- 100 分组合 170 个（占可申 78%）；≥80% 可申专业为 A 的饱和项目 13 个
 - 学分门槛(credit_gate) 项目 0 个；CONV 转换型 0 个
 
-### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（8 组，需人工裁决）
+### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 2 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| SHF-HMG | UBMS | A | 100 | 不匹配 |
-| SHF-HMG | UPHS | A | 100 | 不匹配 |
-| SHF-HMG | UBIP | A | 100 | 不匹配 |
-| SHF-PRM | UPSY | A | 100 | 不建议 |
-| SHF-HMG | UBIF | A | 100 | 不匹配 |
-| SHF-HMG | UBIO | A | 100 | 不匹配 |
-| SHF-MATH | UAMA | A | 100 | 不适合 |
-| WAR-MATH | UAMA | A | 100 | 不适合 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（5 组，需人工裁决）
+> 「同句」= note 同一句中既提及该专业又含负面措辞，**真矛盾候选，优先复核**；「同段/泛述」多为 note 针对其他专业的表述被关键词误伤。
 
-| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 |
-|---|---|---|---|---|
-| MAN-ENVMM | UMTS | C | 62 | 完全对口 |
-| IMP-BIOINF | UBIP | C | 60 | 最对口 |
-| SHF-ESD | UCHM | C | 65 | 完全对口 |
-| MAN-MBDD | UAMA | D | 50 | 最对口 |
-| MAN-MBDD | UFMA | D | 50 | 最对口 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| SHF-MATH | UAMA | A | 100 | 不适合 | 同段 |
+| WAR-MATH | UAMA | A | 100 | 不适合 | 同段 |
 
-### 3) 画像等级 vs 必修关联学分漂移（20 条，自动归类关键词表见 scripts/p1_enrich.py，需人工复核）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 5 组；另有 0 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
-| 专业 | 能力类 | 漂移描述 |
+| 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
+|---|---|---|---|---|---|
+| MAN-ENVMM | UMTS | C | 62 | 完全对口 | 同段 |
+| IMP-BIOINF | UBIP | C | 60 | 最对口 | 泛述 |
+| SHF-ESD | UCHM | C | 65 | 完全对口 | 泛述 |
+| MAN-MBDD | UAMA | D | 50 | 最对口 | 同段 |
+| MAN-MBDD | UFMA | D | 50 | 最对口 | 同段 |
+
+### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 12 条见 DRIFT_ACK）
+
+
+（无待复核漂移。）
+
+<details><summary>已人工复核保留（12 条，见脚本 DRIFT_ACK）</summary>
+
+| 专业 | 能力类 | 复核结论 |
 |---|---|---|
-| UPHS | M | 画像 0 但有必修关联学分 5.0 |
-| UMTS | B | 画像 0 但有必修关联学分 5.0 |
-| UMTS | E | 画像 1 但必修关联学分 0 |
-| UENV | M | 画像 0 但有必修关联学分 10.0 |
-| UENV | D | 画像 1 但必修关联学分 0 |
-| UBIP | P | 画像 0 但有必修关联学分 5.0 |
-| UBIP | M | 画像 0 但有必修关联学分 5.0 |
-| UBIP | D | 画像 1 但必修关联学分 0 |
-| UCHM | B | 画像 1 但必修关联学分 0 |
-| UCHM | M | 画像 1 但必修关联学分 0 |
-| UCHM | D | 画像 1 但必修关联学分 0 |
-| UCHM | E | 画像 1 但必修关联学分 0 |
-| UAST | P | 画像 0 但有必修关联学分 5.0 |
-| UPSY | M | 画像 1 但必修关联学分 0 |
-| UPSY | D | 画像 1 但必修关联学分 0 |
-| UBIF | P | 画像 0 但有必修关联学分 5.0 |
-| UBIO | S | 画像 1 但必修关联学分 0 |
-| UASC | P | 画像 0 但有必修关联学分 5.0 |
-| UFMA | P | 画像 0 但有必修关联学分 5.0 |
-| UFMA | R | 画像 2 但必修关联学分 0 |
+| UMTS | E | E=1 来自环境化学类选修，保留 |
+| UENV | D | D=1 来自编程/计算类选修，保留 |
+| UBIP | D | D=1 来自自动化类课程，保留 |
+| UCHM | B | B=1 来自生物化学选修，保留 |
+| UCHM | P | P=1 来自物理化学支撑（物理为工具级），保留 |
+| UCHM | M | M=1 主要来自 Stage 1 数学课（Stage 1 不在 programmes.json stages 内，evidence 有系统性盲区） |
+| UCHM | D | D=1 来自计算化学选修，保留 |
+| UCHM | E | E=1 来自环境化学选修，保留 |
+| UPSY | M | M=1 来自心理统计等方法课（数学为工具级），保留 |
+| UPSY | D | D=1 来自行为数据分析，保留 |
+| UBIF | P | BIO110 Physics for Life Sciences 为服务课，物理为工具级，P=0 保留 |
+| UBIO | M | M=1 主要来自 Stage 1 数学课（evidence 盲区同上），保留 |
+
+</details>
 
 ### 4) 饱和项目（≥80% 可申专业判 A，13 个）
 
 | 项目 | 中文名 | 大学 | A 数 / 可申数 |
 |---|---|---|---|
 | SHF-MBB | 分子生物学与生物技术 | 谢菲尔德大学 | 5 / 5 |
-| SHF-HMG | 人类与分子遗传学 | 谢菲尔德大学 | 5 / 5 |
+| SHF-HMG | 人类与分子遗传学 | 谢菲尔德大学 | 4 / 4 |
 | SHF-CBT | 癌症生物学与治疗 | 谢菲尔德大学 | 5 / 5 |
 | MAN-CELL | 细胞生物学 | 曼彻斯特大学 | 5 / 5 |
 | MAN-CRMB | 癌症研究与分子生物医学 | 曼彻斯特大学 | 5 / 5 |
@@ -784,4 +787,4 @@
 | JHU-BIOTECH | 生物技术 | 约翰斯·霍普金斯大学 | 5 / 5 |
 | GTN-BIOCH | 生物化学与分子生物学 | 乔治城大学 | 5 / 5 |
 
-分数分布（按 10 分一档，可申组合）：50–59: 2，60–69: 7，70–79: 9，80–89: 30，100–109: 171
+分数分布（按 10 分一档，可申组合）：50–59: 2，60–69: 7，70–79: 9，80–89: 30，100–109: 170

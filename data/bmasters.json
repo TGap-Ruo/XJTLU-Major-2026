@@ -491,7 +491,7 @@
      ]
     },
     "R": {
-     "r": 30.0,
+     "r": 20.0,
      "o": 0,
      "c": [
       [
@@ -504,12 +504,6 @@
        "IOM207",
        "管理研究中的定性研究方法",
        5.0,
-       "C"
-      ],
-      [
-       "BUS303",
-       "毕业设计（论文）",
-       10.0,
        "C"
       ],
       [
@@ -2674,32 +2668,14 @@
      ]
     },
     "R": {
-     "r": 0,
-     "o": 40.0,
+     "r": 10.0,
+     "o": 0,
      "c": [
       [
        "BUS303",
        "Final Year Project",
        10.0,
-       "O"
-      ],
-      [
-       "PSP305",
-       "Final Year Project",
-       10.0,
-       "O"
-      ],
-      [
-       "BUS303",
-       "Final Year Project",
-       10.0,
-       "O"
-      ],
-      [
-       "PSP305",
-       "Final Year Project",
-       10.0,
-       "O"
+       "C"
       ]
      ]
     }
@@ -2725,9 +2701,28 @@
    "summary": "主申 MSc Supply Chain / Operations / Logistics / Project Management 与 Management、Business Analytics（偏运营分析）方向（HKUST MSc GO、Warwick、Manchester MSc Operations, Project & SCM、CUHK、NUS、Warwick WMG、Bristol、Leeds、Nottingham、Durham 等）。经济学与纯金融、会计项目跨度大：无经济学课程、金融仅一门短课；若申 BA，需要补统计与编程。",
    "evidence": {
     "Q": {
-     "r": 0,
+     "r": 15.0,
      "o": 0,
-     "c": []
+     "c": [
+      [
+       "IFB101TC",
+       "管理科学分析工具",
+       5.0,
+       "C"
+      ],
+      [
+       "IFB106TC",
+       "需求预测与管理",
+       5.0,
+       "C"
+      ],
+      [
+       "IFB315TC",
+       "供应链建模与优化",
+       5.0,
+       "C"
+      ]
+     ]
     },
     "E": {
      "r": 0,

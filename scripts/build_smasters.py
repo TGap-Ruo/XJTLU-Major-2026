@@ -115,7 +115,7 @@ add('SHF-MBB', SHF, SHF_CN, 'Molecular Biology and Biotechnology MSc', '分子�
 add('SHF-HMG', SHF, SHF_CN, 'Human and Molecular Genetics MSc', '人类与分子遗传学', '遗传学', 'genetics',
     '2:1 相关本科（生化、生物医学、生物技术、遗传学、医学遗传、医学、微生物、分子生物），需修遗传学 + 生化/细胞/分子生物学之一',
     'Genetics + (Biochemistry / Cell Biology / Molecular Biology 之一)', '2:1 相关学科；IELTS 6.5（各项 6.0）',
-    'UBMS、UBIO、UBIF 均有遗传学 + 生化/细胞/分子组合；UPHS、UCHM 无遗传学课程，不匹配',
+    '官网认可学科不含药学/应用化学等；UBMS、UBIO、UBIF、UBIP 均有遗传学 + 生化/细胞/分子组合；UPHS、UCHM 无遗传学课程，判 X',
     'https://sheffield.ac.uk/postgraduate/taught/courses/2027/human-and-molecular-genetics-msc')
 add('SHF-CBT', SHF, SHF_CN, 'Cancer Biology and Therapeutics MSc', '癌症生物学与治疗', '生物医学', 'cancer',
     '2:1 相关本科（生化、生物、生物医学、生物科学、牙医、遗传、医学、分子生物、药学等）',
@@ -579,7 +579,7 @@ GROUPS = {
 }
 ALLOW = {
     'UBMS': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
-    'UPHS': GROUPS['BIO'] + GROUPS['PHARM'] + GROUPS['PHARM2'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'],
+    'UPHS': [t for t in GROUPS['BIO'] if t != 'SHF-HMG'] + GROUPS['PHARM'] + GROUPS['PHARM2'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'],  # SHF-HMG 要求修过遗传学，UPHS 无遗传学课程，官网认可学科亦不含药学
     'UMTS': ['SHF-MSE', 'SOT-ORDS', 'SHF-ESD', 'MAN-ENVMM', 'HKU-CTHM'] + GROUPS['MAT2'],
     'UENV': GROUPS['ENV'] + GROUPS['ENV2'] + ['HKU-FSTX'],
     'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],

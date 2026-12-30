@@ -82,8 +82,15 @@
 - `targets[].credit_gate`：工科项目中官网设 ECTS / 学分组别硬门槛者（9 个：ED-DS、TUM-ROBO、KTH 5 个、DTU 2 个）为 true；前端不显示百分比、显示「学分门槛未量化」并提示按官网逐项核算。
 - `targets[].is_conv`：转换型 / 不限背景项目（工科 8 个 conversion_cs/align、商科 14 个 CONV）为 true；前端显示「不限背景 · 可申」，不显示 100%。
 - `targets[].grade`：由 `gpa_lang` 抽取的结构化门槛 `{cls, ielts, toefl, gpa}`（仅摘录原文出现的数字），卡片显示为「成绩门槛」徽章；原文仍保留在 `gpa_lang`。
-- `majors[].evidence`：按页内能力类别（工科 10 类 / 商科 8 类 / 理科 8 类）给出 `{r: 必修关联学分, o: 选修池上限学分, c: [[模块代码, 中文名, 学分, 'C'|'O'], ...]}`；由 `scripts/p1_enrich.py` 对 `data/programmes.json` 模块名做关键词归类（同一门课可计入多类），在专业画像面板「查看能力学分的课程支撑」展开查看。它是画像的课程级证据与选修池上限提示，画像 0–2 级仍以人工复核为准。
-- `data/match_audit.md`：`scripts/audit_matches.py` 生成，含三页等级分布、A/100 分饱和、note 与等级矛盾候选、画像等级 vs 必修关联学分漂移候选（自动扫描，需人工裁决）。
+- `majors[].evidence`：按页内能力类别（工科 10 类 / 商科 8 类 / 理科 8 类）给出 `{r: 必修关联学分, o: 选修池上限学分, c: [[模块代码, 中文名, 学分, 'C'|'O'], ...]}`；由 `scripts/p1_enrich.py` 对 `data/programmes.json` 模块名做关键词归类（同一门课可计入多类），在专业画像面板「查看能力学分的课程支撑」展开查看。它是画像的课程级证据与选修池上限提示，画像 0–2 级仍以人工复核为准。关键词表含负关键词排除（NEGKEYS）；已知盲区：`programmes.json` 的 stages 仅含 Stage 2–4，Stage 1（大一）数学/物理等基础课不在扫描范围。
+- `data/match_audit.md`：`scripts/audit_matches.py` 生成，含三页等级分布、A/100 分饱和、note 与等级矛盾候选（句级指向判定：同句=真矛盾候选，同段/泛述多为误伤）、画像等级 vs 必修关联学分漂移候选。已人工复核的漂移与句级矛盾分别在脚本 `DRIFT_ACK` / `CONFLICT_ACK` 中登记理由，审计时自动豁免。
+
+## 画像口径与 2026-12-30 复核记录
+
+- 画像语义：0–2 级按「必修口径 + 常见选修路径」综合判断；**单门课（含单门必修 2.5 学分）一般判 1，两门/≥5 学分才判 2**。
+- 依据官方培养方案 PDF 修正的事实错误：ISA104（AI 应用设计，5 学分）在全部 8 个开设专业中均为 **必修**（原 note 误写为选修）→ UEST/UTEL/UEEA 的 A 画像 0→1；ADS203（信号与图像处理，5 学分）为 UAIT-TC **必修** → S 画像 0→1；嵌入式单门课的 UAIT-SIP/UINT/UMSE 的 B 画像 2→1（与 UAIT-TC 同证据对齐）。
+- 关键词误命中修正：电磁/电磁学从 S（信号）移到 E（电子）；`analysis` 收窄为具体数学分析课（避免 Pharmaceutical Analysis 计入数学）；物理化学/药代动力学/bridging 通识课加负关键词不计入 P（物理）；高分子/生物材料不计入生物类；FYP（含 BUS303/MTH301 二选一）按必修计且只计一次；商科 Q 类补充 analytical/forecasting/modelling/optimisation/运筹/预测/建模。
+- 理科 SHF-HMG（人类与分子遗传学）：官网认可学科不含药学，且要求修过遗传学——已将 SHF-HMG 从 UPHS 的 ALLOW 准入名单移除（准入由 `ALLOW` 统一生成 exclude，add() 里的 exclude 参数会被覆盖），UPHS/UCHM 判 X。
 
 ## 本地预览
 
@@ -116,12 +123,16 @@ python3 scripts/build_bmasters.py
 
 ## 部署
 
-线上使用 Nginx / 静态 Web 服务托管仓库根目录内容。常规更新流程：
+站点目录为 `/var/www/xjtlu-major-atlas`，内容与仓库根目录一致（属主 `501:staff`）。由 systemd 单元 `xjtlu-major-atlas.service` 运行 `/usr/local/bin/xjtlu-atlas-server.py`——一个自定义 Python 静态文件服务器，监听 8000 端口，并为所有响应加 `Cache-Control: no-store, no-cache, must-revalidate`。因此**同步文件后无需重启服务**，页面也不会残留旧缓存；HTML 里的 `?v=YYYYMMDDx` 版本号只是多一层保险（本次已统一为 `20261230a`）。
+
+常规更新流程：
 
 1. 本地修改并自测页面；
-2. 将仓库根目录内容同步到服务器站点目录（webroot），必要时刷新页面缓存版本号；
-3. 重启静态站点服务（如使用 systemd 管理）；
+2. 将变更文件同步到服务器站点目录，必要时刷新页面里的 `?v=YYYYMMDDx` 缓存版本号；
+3. 用 `curl` 抽查线上文件 md5 与本地一致、关键页面返回 200；
 4. 提交并推送到 GitHub `main` 分支。
+
+2026-12-30 已同步三审修复后的 15 个文件（3 个页面 + 8 个 data 文件 + 4 个脚本/README）；更新前的站点备份在服务器 `/var/www/xjtlu-major-atlas.bak.20261230`。
 
 ## 数据来源与免责声明
 
