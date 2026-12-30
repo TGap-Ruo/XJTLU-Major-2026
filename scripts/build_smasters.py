@@ -18,6 +18,8 @@ TPL = {
     'drug_disc':     ({'B': 1, 'C': 2, 'R': 1}, {'B': 30, 'C': 50, 'R': 20}),
     'pharm_model':   ({'B': 1, 'C': 1, 'S': 1, 'D': 1}, {'B': 25, 'C': 25, 'S': 25, 'D': 25}),
     'chemistry':     ({'C': 2, 'M': 1, 'R': 1}, {'C': 70, 'M': 15, 'R': 15}),
+    'chem_ai':       ({'C': 2, 'M': 1, 'D': 1, 'R': 1}, {'C': 50, 'M': 15, 'D': 20, 'R': 15}),
+    'pharm_sci':     ({'B': 2, 'C': 2, 'R': 1}, {'B': 40, 'C': 40, 'R': 20}),
     'materials':     ({'C': 1, 'M': 1, 'P': 1, 'R': 1}, {'C': 30, 'M': 20, 'P': 30, 'R': 20}),
     'env_data':      ({'E': 1, 'S': 1, 'D': 1}, {'E': 40, 'S': 35, 'D': 25}),
     'env_mon':       ({'E': 2, 'R': 1}, {'E': 75, 'R': 25}),
@@ -95,9 +97,9 @@ MAJORS = [
 ]
 
 T = []
-def add(tid, uni, uni_cn, name, name_cn, field, tpl, background, prereq, gpa_lang, note, url, gre='理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核', exclude=None):
+def add(tid, uni, uni_cn, name, name_cn, field, tpl, background, prereq, gpa_lang, note, url, gre='理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核', exclude=None, country='英国'):
     r, w = TPL[tpl]
-    T.append(dict(id=tid, uni=uni, uni_cn=uni_cn, country='英国', name=name, name_cn=name_cn, field=field, tpl=tpl,
+    T.append(dict(id=tid, uni=uni, uni_cn=uni_cn, country=country, name=name, name_cn=name_cn, field=field, tpl=tpl,
                   background=background, prereq=prereq, gpa_lang=gpa_lang, gre=gre, gre_status='not_required', note=note,
                   url=url, req=r, weights=w, exclude=exclude or []))
 
@@ -277,6 +279,280 @@ add('WAR-MATH', WAR, WAR_CN, 'Mathematics (MSc)', '数学', '数学', 'math',
     'UAMA 对口但要求一等；UAST/UASC/UFMA 数学含量高但非数学主修，属边缘；UAPH 不适合',
     'https://warwick.ac.uk/study/postgraduate/courses-2026/msc-mathematics/')
 
+# ================= G5 · 牛津 / 剑桥 / 帝国理工 / LSE / UCL（英国） =================
+OXF, OXF_CN = 'University of Oxford', '牛津大学'
+CAM, CAM_CN = 'University of Cambridge', '剑桥大学'
+IMP, IMP_CN = 'Imperial College London', '帝国理工学院'
+LSE, LSE_CN = 'London School of Economics and Political Science', '伦敦政治经济学院'
+UCL, UCL_CN = 'University College London', '伦敦大学学院'
+NUS, NUS_CN = 'National University of Singapore', '新加坡国立大学'
+NTU, NTU_CN = 'Nanyang Technological University', '南洋理工大学'
+HKU, HKU_CN = 'The University of Hong Kong', '香港大学'
+HKUST, HKUST_CN = 'The Hong Kong University of Science and Technology', '香港科技大学'
+CUHK, CUHK_CN = 'The Chinese University of Hong Kong', '香港中文大学'
+STAN, STAN_CN = 'Stanford University', '斯坦福大学'
+BERK, BERK_CN = 'University of California, Berkeley', '加州大学伯克利分校'
+DUKE, DUKE_CN = 'Duke University', '杜克大学'
+JHU, JHU_CN = 'Johns Hopkins University', '约翰斯·霍普金斯大学'
+UW, UW_CN = 'University of Washington', '华盛顿大学（西雅图）'
+EMORY, EMORY_CN = 'Emory University', '埃默里大学'
+GTN, GTN_CN = 'Georgetown University', '乔治城大学'
+UIUC, UIUC_CN = 'University of Illinois Urbana-Champaign', '伊利诺伊大学厄巴纳-香槟分校'
+UCSD, UCSD_CN = 'University of California, San Diego', '加州大学圣地亚哥分校'
+UCLA, UCLA_CN = 'University of California, Los Angeles', '加州大学洛杉矶分校'
+
+add('OXF-STAT', OXF, OXF_CN, 'MSc Statistical Science', '统计科学', '统计', 'stats',
+    '一等荣誉（First-class）或同等学历，学位须包含高阶数学与统计内容',
+    '高阶数学 + 统计（微积分、线代、概率、统计推断等）',
+    '一等荣誉或同等；IELTS 7.5（各项 7.0）',
+    '牛津大学统计系硕士；要求一等学位 + 高阶数学统计背景，是理科页门槛最高的统计项目之一；官网注明不要求 GRE',
+    'https://www.ox.ac.uk/admissions/graduate/courses/msc-statistical-science',
+    gre='不要求 GRE/GMAT（官网明确）；按一等学位与语言成绩审核')
+add('OXF-MATH', OXF, OXF_CN, 'MSc Mathematical Sciences', '数学科学', '数学', 'math',
+    '一等荣誉数学、统计、数据科学、机器学习或相关学科',
+    '数学主修（分析/代数/概率等）',
+    '一等荣誉或同等；IELTS 7.5',
+    '牛津大学数学系硕士；数学主修最对口（UAMA）；一等学位 + IELTS 7.5 是硬门槛',
+    'https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences',
+    gre='不要求 GRE/GMAT；按一等学位与语言成绩审核')
+add('CAM-CHEM', CAM, CAM_CN, 'MPhil in Chemistry', '化学（研究型）', '化学', 'chemistry',
+    '化学或相关化学学位，Good II.i 荣誉；化学系另要求 4 年制本科硕士或本科+硕士（部分研究经历强的 4 年制可个案）',
+    '化学主修',
+    'Good II.i（约 65%+）；IELTS 7.0（听/写/说 7.0，读 6.5）；TOEFL 100（各项 25）',
+    '剑桥化学系 MPhil 以科研为主（12 个月 + 15,000 字论文）；化学系页面注明通常需 4 年制本科学位或本科+硕士，且需提前联系导师；门槛高于大学统一要求',
+    'https://www.postgraduate.study.cam.ac.uk/courses/directory/pcchmpmch/requirements')
+add('IMP-DCHEM', IMP, IMP_CN, 'MSc Digital Chemistry with AI and Automation', '数字化学（AI 与自动化）', '化学 / 计算', 'chem_ai',
+    '2:1 化学、生物化学、化学工程；数据科学/计算背景个案考虑',
+    '化学主修 + 编程/数据基础（可入学后补）',
+    '2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）',
+    '帝国理工化学 + AI/自动化的交叉项目；UCHM（计算化学、化工原理、编程基础）最对口，UPHS 化学背景亦可尝试；英语为 Imperial Higher 档',
+    'https://www.imperial.ac.uk/study/courses/postgraduate-taught/digital-chemistry/')
+add('IMP-MULTI', IMP, IMP_CN, 'MSc Applied Multiomics in Biomedicine', '生物医学应用多组学', '生物医学 / 组学', 'bio_biotech',
+    '2:1 化学、生物化学、生理学、相关生物医学学科',
+    '生物化学 + 分子/细胞生物学 + 组学（转录组/蛋白组/代谢组）',
+    '2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）',
+    '多组学（基因组/转录组/蛋白组/代谢组）应用方向；UBMS、UBIF（组学分析）、UBIO 对口；英语为 Higher 档',
+    'https://www.imperial.ac.uk/study/courses/postgraduate-taught/applied-multiomics-biomedicine/')
+add('IMP-BIOINF', IMP, IMP_CN, 'MRes Bioinformatics and Theoretical Systems Biology', '生物信息学与理论系统生物学（研究型）', '生物信息', 'bioinfo',
+    '2:1 生物/生物医学/生物工程、临床或物理科学、计算或数学学科；偏好计算或数学生物学与编程经历',
+    '生物/计算/数学任一背景 + 编程经历（偏好）',
+    '2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）',
+    '帝国理工 MRes 研究型（1 年，多个研究项目）；UBIF 最对口，UAST（统计+机器学习+生物统计）可申；数学/计算背景同样欢迎',
+    'https://www.imperial.ac.uk/study/courses/postgraduate-taught/bioinformatics/')
+add('LSE-DS', LSE, LSE_CN, 'MSc Data Science', '数据科学', '数据科学', 'data_sci',
+    '2:1 相关学科且包含大量数学内容',
+    '数学（微积分/线代）+ 统计 + 编程',
+    '2:1；Standard English（IELTS 7.0，各项 6.5）',
+    'LSE 统计系数据科学硕士；官网写明需大量数学；UAST、UFMA、UAMA、UBIF（计算侧）对口',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-data-science')
+add('LSE-FS', LSE, LSE_CN, 'MSc Financial Statistics', '金融统计', '统计 / 金融', 'stats',
+    '2:1 相关学科且包含大量统计与数学内容',
+    '统计 + 数学（概率、数理统计、回归等）',
+    '2:1；Standard English（IELTS 7.0，各项 6.5）',
+    'LSE 统计系金融统计；UASC（精算）、UFMA（金融数学）、UAST 对口',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-financial-statistics')
+add('LSE-STAT', LSE, LSE_CN, 'MSc Statistics', '统计学', '统计', 'stats',
+    '2:1 统计与数学内容充足的学科',
+    '统计 + 数学',
+    '2:1；Standard English（IELTS 7.0，各项 6.5）',
+    'LSE 统计系；与谢菲尔德/南安普顿统计相比语言门槛更高（Standard = IELTS 7.0）',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-statistics')
+add('UCL-OCDD', UCL, UCL_CN, 'Organic Chemistry: Drug Discovery MSc', '有机化学：药物发现', '药物化学', 'drug_disc',
+    '2 等科学或工程学位（second-class Bachelor in a science or engineering discipline）',
+    '有机化学 + 药物化学/合成/分析',
+    '2 等科学/工程学位；英语 Level 1（IELTS 6.5，各项 6.0）',
+    'UCL 药学院与化学系交叉；UCHM（有机 I–III + 药物化学）、UPHS（有机 + 药物化学）最对口；科学/工程背景均可申',
+    'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/organic-chemistry-drug-discovery-msc')
+add('UCL-DDD', UCL, UCL_CN, 'Drug Discovery and Development MSc', '药物发现与开发', '药学 / 药物发现', 'drug_disc',
+    '2 等药学、药物科学、药理、生理、物理科学、生化、生物技术、化学、化工、遗传、材料科学或医学学位',
+    '药学/化学/生物医学相关模块',
+    '2 等；英语 Level 2（IELTS 7.0，各项 6.5）',
+    'UCL 药学院；接受专业名单广（化学、化工、生物技术、材料等）；UPHS、UBIP、UBMS、UCHM 均可申',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/drug-discovery-and-development-msc')
+add('UCL-PHARM', UCL, UCL_CN, 'Pharmaceutics MSc', '药剂学', '药学 / 药剂', 'pharm_sci',
+    '2 等药学、药物科学、物理科学、化学、化工、材料科学、生物技术、药剂或生命/物理科学相关',
+    '药剂学/物理化学/药物分析基础',
+    '2 等；英语 Level 2（IELTS 7.0，各项 6.5）',
+    'UCL 药学院药剂学；UPHS（药剂学、药剂物理化学、药动学）最对口；UBIP（制药工艺）、UCHM（物理化学、分析）可申',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/pharmaceutics-msc')
+add('UCL-DDPM', UCL, UCL_CN, 'Drug Discovery and Pharma Management MSc', '药物发现与制药管理', '药学 / 药物管理', 'drug_disc',
+    '2 等药学、药物科学、药理、生理、物理科学、生化、生物技术、化学、化工、遗传、材料科学或医学学位',
+    '药物发现 + 产业/管理兴趣',
+    '2 等；英语 Level 2（IELTS 7.0，各项 6.5）',
+    'UCL 药学院与产业专家联合授课，科学+商业双线；适合希望往药企项目管理/注册方向发展的药学、化学、生物制药背景',
+    'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/drug-discovery-and-pharma-management-msc')
+
+# ================= 新加坡 · NUS / NTU =================
+add('NUS-STAT', NUS, NUS_CN, 'MSc in Statistics', '统计学', '统计', 'stats',
+    '荣誉学士或 4 年制学士：数学、工程、统计、生物统计、量化金融、计算机、物理、经济等；3 年制或其他专业个案考虑',
+    '数学 + 统计基础',
+    '荣誉/4 年制学士；IELTS 6.0 / TOEFL 85',
+    'NUS 统计与数据科学系；接受工程/物理/经济等定量背景；语言门槛相对低（IELTS 6.0）',
+    'https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/',
+    country='新加坡')
+add('NUS-CHEM', NUS, NUS_CN, 'MSc in Chemistry', '化学', '化学', 'chemistry',
+    '化学或相关学科，至少二等荣誉（2nd Class Honours）或同等',
+    '化学主修',
+    '至少二等荣誉；IELTS 6.0 / TOEFL 85',
+    'NUS 化学系；入学要求来自 NUS Bulletin 课程结构页 Admission Requirements；UCHM 对口，UPHS 化学半主修可尝试',
+    'https://www.nus.edu.sg/nusbulletin/ay202223/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/',
+    country='新加坡')
+add('NUS-PHYS', NUS, NUS_CN, 'MSc in Physics', '物理学', '物理', 'physics',
+    'Track 1（40 units）：4 年制物理/应用物理学士；Track 2（80 units）：3 年制物理/应用物理，或 4 年制半导体、电子、光子、材料等相关',
+    '物理核心（量子、电磁、热力学、光学等）',
+    '4 年物理学位（Track 1）；IELTS 6.0 / TOEFL 85',
+    'NUS 物理系两个 track：4 年物理学位读 Track 1（40 units），其他相关 4 年制读 Track 2（80 units）；UAPH 对口，UAMA 需个案',
+    'https://www.nus.edu.sg/nusbulletin/ay202425/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/',
+    country='新加坡')
+add('NTU-ENVENG', NTU, NTU_CN, 'MSc in Sustainability and Environmental Engineering', '可持续性与环境工程', '环境工程', 'env_mon',
+    '工程或相关学科良好学士学位（good Bachelor degree in Engineering or equivalent in a related discipline）',
+    '环境/工程相关背景',
+    '良好学士；IELTS 6.0 / TOEFL 85；不要求 GRE/GMAT',
+    'NTU 土木与环境工程学院；官网明确 GRE/GMAT not required；UENV（环境科学）需个案确认，环境工程背景更稳',
+    'https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-sustainability-and-environmental-engineering',
+    country='新加坡')
+
+# ================= 中国香港 · HKU / HKUST / CUHK =================
+HKU_PDF = 'https://admissions.hku.hk/tpg/sites/default/files/R42_REGULATIONSYLLABUS_0.pdf'
+add('HKU-FSTX', HKU, HKU_CN, 'MSc in the field of Food Safety and Toxicology', '食品安全与毒理学', '生物医学 / 食品毒理', 'bio_biotech',
+    '科学学士；优先生理、生化、生物技术、食品科学、化学、生物科学、临床检验、环境科学、药理等',
+    '生理/生化/化学/分子生物基础',
+    '科学学士；HKU 一般英语要求（TOEFL 80 / IELTS 6.0，各项 5.5）',
+    '港大生物科学学院；偏食品毒理/公共卫生监管；UBMS、UBIO、UPHS、UCHM、UENV 覆盖面广',
+    'https://www.scifac.hku.hk/prospective/tpg/FSTX', country='中国香港')
+add('HKU-PHYS', HKU, HKU_CN, 'MSc in the field of Physics', '物理学', '物理', 'physics',
+    '相关理科（物理、天文、地球科学、数学）或工程学士；需大学电磁学、量子力学、热力学、线代、多变量微积分、统计、编程基础',
+    '物理核心 + 数学 + 编程',
+    '荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）',
+    '港大理学院物理硕士；官方规程列出先修知识要求（电磁/量子/热力学/线代/微积分/统计/编程）；UAPH 完全对口',
+    HKU_PDF, country='中国香港')
+add('HKU-CTHM', HKU, HKU_CN, 'MSc in the field of Chemical Technologies for Health and Materials', '健康与材料化学技术', '化学 / 材料', 'chemistry',
+    '优先相关理科（化学、生化、生物技术、健康科学、材料科学、医学或食品分析）或工程（化工、环境工程、材料、机械）学士',
+    '化学/材料基础',
+    '荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）',
+    '港大理学院化学方向（健康与材料化学技术）；UCHM、UMTS、UPHS、UBIP 可申',
+    HKU_PDF, country='中国香港')
+add('HKU-SPACE', HKU, HKU_CN, 'MSc in the field of Space Science and Data Intelligence', '太空科学与数据智能', '物理 / 数据', 'physics',
+    '相关理科或工程学士；需基础大学物理、数学、统计与编程知识',
+    '物理 + 数学 + 统计 + 编程基础',
+    '荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）',
+    '港大太空科学与数据智能硕士；UAPH（物理+数学+编程）对口，UAST（统计+编程）可作数据侧申请',
+    HKU_PDF, country='中国香港')
+add('HKUST-ACHEM', HKUST, HKUST_CN, 'MSc in Analytical Chemistry', '分析化学', '化学', 'chemistry',
+    '化学或相关学科，二等荣誉或同等，需具备一定化学基础知识',
+    '化学（分析化学、仪器分析）',
+    '二等荣誉；IELTS 6.5（各项 5.5）/ TOEFL 80',
+    '港科大理学院分析化学硕士，实验课程比重高；UCHM 最对口，UPHS 化学背景可尝试',
+    'https://science.hkust.edu.hk/academic_programs/postgrad_prog/tpg_admissions', country='中国香港')
+add('HKUST-EVEM', HKUST, HKUST_CN, 'MSc in Environmental Engineering and Management', '环境工程与管理', '环境工程', 'env_mon',
+    '土木/化学/机械工程或相关工程领域学士，二等荣誉或以上',
+    '环境工程/化工/土木基础',
+    '二等荣誉；IELTS 6.5（各项 5.5）',
+    '港科大工学院环境工程与管理；UCHM（化工原理+环境化学）、UENV（环境科学，个案）、UMTS 可作环境工程方向',
+    'https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-evem', country='中国香港')
+CUHK_GS = 'https://www.gs.cuhk.edu.hk/admissions/programme/science'
+add('CUHK-BBS', CUHK, CUHK_CN, 'MSc in Biochemical and Biomedical Sciences', '生化与生物医学科学', '生物医学', 'bio_research',
+    '理学、医学科学或工程学士',
+    '生化/生物医学基础',
+    '二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5',
+    '港中文生化与生物医学科学硕士；UBMS、UBIO、UBIF、UBIP 对口',
+    CUHK_GS, country='中国香港')
+add('CUHK-NFST', CUHK, CUHK_CN, 'MSc in Nutrition, Food Science and Technology', '营养、食品科学与技术', '食品 / 营养', 'bio_biotech',
+    '理学、医学科学或工程学士（营养/食品相关优先）',
+    '生物/生化/食品科学',
+    '二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5',
+    '港中文营养、食品科学与技术硕士；UBMS（生理/生化）、UBIO、UBIP 可申',
+    CUHK_GS, country='中国香港')
+add('CUHK-BEMS', CUHK, CUHK_CN, 'MSc in Biodiversity, Environmental Management, Sustainability and Technology', '生物多样性、环境管理、可持续与技术', '环境管理', 'env_policy',
+    '理学、医学科学或工程学士',
+    '生态/环境基础',
+    '二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5',
+    '港中文生物多样性、环境管理、可持续与技术硕士；UENV 最对口',
+    CUHK_GS, country='中国香港')
+
+# ================= 美国 · 统计 / 生统 / 生物 / 材料 =================
+add('STAN-STAT', STAN, STAN_CN, 'MS in Statistics', '统计学', '统计', 'stats',
+    '不设专业名单；需多变量微积分、线性代数（MATH 51 级）、编程（CS 106A 级）、中级统计（STATS 191 级）、初等概率（STATS 117 级）',
+    '微积分+线代+概率+统计+编程',
+    '无最低 GPA；TOEFL 必需',
+    '斯坦福统计系 MS；官网 FAQ 写明 General GRE required、无最低 GPA/GRE；竞争极强，按官网预备课程逐门对照',
+    'https://statistics.stanford.edu/msadmissions/ms-admissions-faq',
+    gre='要求 GRE General（官网：除已持有博士者外所有申请人）；不设最低 GRE 分数', country='美国')
+add('BERK-MA', BERK, BERK_CN, 'MA in Statistics', '统计学', '统计', 'stats',
+    '不设专业名单；典型录取学生具备多变量微积分、线代、概率论、理论与应用统计、R 或 Python',
+    '微积分+线代+概率+统计+编程',
+    '按 UC Berkeley 研究生院要求；TOEFL 90 / IELTS 7.0',
+    'UC Berkeley 统计系 MA（1 年）；官网 prep coursework 写明微积分/线代/概率/统计/编程；GRE 政策以当年申请页为准',
+    'https://statistics.berkeley.edu/academics/masters/applying',
+    gre='GRE 政策以 UC Berkeley 统计系当年申请页为准（近年不强制）', country='美国')
+add('DUKE-MSS', DUKE, DUKE_CN, 'MS in Statistical Science', '统计科学', '统计', 'stats',
+    '不设专业名单；先修：微积分概率论、数理统计、回归分析、矩阵代数，编程课程 highly desirable',
+    '概率+数理统计+回归+矩阵代数+编程',
+    '按 Duke 研究生院；GRE 推荐提交（recommended, not required）',
+    '杜克统计科学硕士（MSS）；先修课清单明确；GRE 推荐但不强制，GMAT 不可替代',
+    'https://stat.duke.edu/ms/frequently-asked-questions',
+    gre='GRE 推荐但不强制；GMAT 不接受（官网 FAQ 明确）', country='美国')
+add('JHU-SCM', JHU, JHU_CN, 'ScM in Biostatistics', '生物统计学（理学硕士）', '生物统计', 'stats',
+    '需先修微积分与线性代数；国际成绩单需 WES/ECE 认证',
+    '微积分 + 线性代数',
+    '按 JHU 研究生院；TOEFL 100 / IELTS 7.0（JHU 统一要求）',
+    'JHU 公共卫生学院生物统计 ScM（2 年，含论文）；GRE 不要求也不审阅（not required and not reviewed）',
+    'https://publichealth.jhu.edu/academics/scm-dept-of-biostatistics',
+    gre='不要求 GRE/GMAT（官网：not required, not reviewed）', country='美国')
+add('UW-BIOSTAT', UW, UW_CN, 'MS in Biostatistics', '生物统计学', '生物统计', 'stats',
+    '学士学位；先修约 30 季度学分数学统计：3 学期微积分（含多变量）、线性代数、概率论（微积分基础）',
+    '三学期微积分+线代+概率',
+    'GPA 3.0 最低，竞争性 3.5+；TOEFL 100',
+    'UW 生物统计 MS；数学先修要求理学院式；官网写明竞争性申请者 GPA ≥3.5、数学统计课程多为 A',
+    'https://www.biostat.washington.edu/apply/requirements', country='美国')
+add('EMORY-MSPH', EMORY, EMORY_CN, 'MSPH in Biostatistics', '生物统计学（公共卫生科学硕士）', '生物统计', 'stats',
+    '需多变量微积分 B+ 以上、一学期线性代数 B+ 以上；本科 GPA 3.0+',
+    '多变量微积分 + 线性代数（B+）',
+    'GPA 3.0+；数学课程 B+；GRE 不要求',
+    'Emory Rollins 公共卫生学院 MSPH 生物统计；官网明确 GRE not required',
+    'https://sph.emory.edu/degrees-programs/msph/biostatistics',
+    gre='不要求 GRE（官网：not required and will not be considered）', country='美国')
+add('JHU-BIOTECH', JHU, JHU_CN, 'MS in Biotechnology', '生物技术', '生物技术', 'bio_biotech',
+    '自然科学或工程本科，GPA 3.0；先修：一学期生化 + 细胞生物/发育/表观遗传/遗传/微生物/分子生物/分子生理中至少两门',
+    '生物化学 + 两门细胞/分子/遗传/微生物',
+    'GPA 3.0（4.0 制）；TOEFL 100',
+    'JHU Advanced Academic Programs 生物技术 MS（10 门课，40 学分，线上/线下混合）；UBIP、UBMS、UBIO、UBIF 对口',
+    'https://advanced.jhu.edu/academics/graduate/ms-biotechnology/', country='美国')
+add('GTN-BIOCH', GTN, GTN_CN, 'MS in Biochemistry and Molecular Biology', '生物化学与分子生物学', '生物化学', 'bio_research',
+    '4 年制生物、化学或相关科学学士，GPA 3.0+',
+    '生化 + 分子生物学背景',
+    'GPA 3.0+；TOEFL/IELTS 按 Georgetown 研究生院要求',
+    '乔治城大学生化与分子生物学硕士（约 40 人/年，滚动录取）；UBMS、UBIO、UBIF 对口',
+    'https://msbiochemistry.georgetown.edu/how-to-apply/', country='美国')
+add('STAN-MSE', STAN, STAN_CN, 'MS in Materials Science and Engineering', '材料科学与工程', '材料', 'materials',
+    '不设专业名单，整体评审（holistic）；需材料/工程/物理/化学相关背景',
+    '材料科学/工程基础 + 数学物理',
+    '无最低 GPA；TOEFL 必需',
+    '斯坦福 MSE 硕士为 terminal MS；官网 FAQ 明确 GRE 不接受、无最低 GPA、只看整体背景',
+    'https://mse.stanford.edu/academics-admissions/graduate-programs/applying/masters-admissions',
+    gre='GRE 不接受（官网：will NOT accept GRE scores）', country='美国')
+add('UIUC-MSE', UIUC, UIUC_CN, 'MS in Materials Science and Engineering', '材料科学与工程', '材料', 'materials',
+    '材料或相关工程/科学背景；研究生院最低 GPA 3.0（录取均分约 3.65）',
+    '材料/物理/化学/工程基础',
+    'GPA 3.0 最低（录取均分 3.65）；TOEFL 103 / IELTS 7.5（系要求）',
+    'UIUC 材料系；GRE optional（waived）；语言门槛高（TOEFL 103 / IELTS 7.5）',
+    'https://matse.illinois.edu/admissions/graduate/frequently-asked-questions',
+    gre='GRE 可选（waived），不提交不影响审核', country='美国')
+add('UCSD-MSE', UCSD, UCSD_CN, 'MS in Materials Science and Engineering', '材料科学与工程', '材料', 'materials',
+    '材料或相关工程/科学背景',
+    '材料/物理/化学/工程基础',
+    '按 UCSD 研究生院要求；GRE optional',
+    'UCSD 材料科学与工程 MS；GRE optional（not required）',
+    'https://matsci.ucsd.edu/admissions',
+    gre='GRE 可选（not required）', country='美国')
+add('UCLA-MSE', UCLA, UCLA_CN, 'MS in Materials Science and Engineering', '材料科学与工程', '材料', 'materials',
+    '材料、冶金或陶瓷学士；化学、物理或其他工程学士如修过材料导论亦可（可能需补修）',
+    '材料导论/材料基础',
+    'GPA 3.0 最低；GRE 不要求（optional）',
+    'UCLA 材料系 MS；官网写明化学/物理/其他工程背景需修过材料导论；GRE optional（PhD 才鼓励提交）',
+    'https://www.mse.ucla.edu/graduate-admissions/',
+    gre='GRE 不要求（optional）', country='美国')
+
 # ---- 准入名单（按学科边界，避免“只对模板打分”造成虚高）----
 GROUPS = {
     'BIO': ['SHF-MBB', 'SHF-HMG', 'SHF-CBT', 'MAN-CELL', 'MAN-CRMB', 'KCL-BMSR', 'LEE-BBE'],
@@ -289,22 +565,33 @@ GROUPS = {
     'PSY': ['SHF-PRM', 'SHF-PEC', 'SOT-PRM'],
     'PHYS': ['SHF-PHYS', 'SHF-ASTRO'],
     'BIOINFO': ['MAN-BSYS', 'KCL-AB'],
+    # —— G5 / 新港 / 美国 ——
+    'BIO_SCI': ['HKU-FSTX', 'CUHK-BBS', 'CUHK-NFST', 'GTN-BIOCH', 'IMP-MULTI'],
+    'BIO_BIOT2': ['JHU-BIOTECH'],
+    'BIOINFO2': ['IMP-BIOINF'],
+    'PHARM2': ['UCL-OCDD', 'UCL-DDD', 'UCL-DDPM', 'UCL-PHARM'],
+    'CHEM2': ['CAM-CHEM', 'IMP-DCHEM', 'NUS-CHEM', 'HKU-CTHM', 'HKUST-ACHEM'],
+    'MAT2': ['STAN-MSE', 'UIUC-MSE', 'UCSD-MSE', 'UCLA-MSE'],
+    'ENV2': ['NTU-ENVENG', 'HKUST-EVEM', 'CUHK-BEMS'],
+    'STAT2': ['OXF-STAT', 'LSE-DS', 'LSE-FS', 'LSE-STAT', 'NUS-STAT', 'STAN-STAT', 'BERK-MA', 'DUKE-MSS', 'JHU-SCM', 'UW-BIOSTAT', 'EMORY-MSPH'],
+    'MATH2': ['OXF-MATH'],
+    'PHYS2': ['NUS-PHYS', 'HKU-PHYS', 'HKU-SPACE'],
 }
 ALLOW = {
-    'UBMS': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIOINFO'],
-    'UPHS': GROUPS['BIO'] + GROUPS['PHARM'],
-    'UMTS': ['SHF-MSE', 'SOT-ORDS', 'SHF-ESD', 'MAN-ENVMM'],
-    'UENV': GROUPS['ENV'],
-    'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'],
-    'UCHM': GROUPS['CHEM'] + ['SHF-DDS', 'SHF-MSE', 'SHF-ESD'],
-    'UAST': GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'],
+    'UBMS': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
+    'UPHS': GROUPS['BIO'] + GROUPS['PHARM'] + GROUPS['PHARM2'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'],
+    'UMTS': ['SHF-MSE', 'SOT-ORDS', 'SHF-ESD', 'MAN-ENVMM', 'HKU-CTHM'] + GROUPS['MAT2'],
+    'UENV': GROUPS['ENV'] + GROUPS['ENV2'] + ['HKU-FSTX'],
+    'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
+    'UCHM': GROUPS['CHEM'] + ['SHF-DDS', 'SHF-MSE', 'SHF-ESD', 'HKU-FSTX', 'HKUST-EVEM'] + GROUPS['CHEM2'] + GROUPS['PHARM2'],
+    'UAST': GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['STAT2'] + ['HKU-SPACE'],
     'UPSY': GROUPS['PSY'],
-    'UBIF': GROUPS['BIO'] + GROUPS['BIOINFO'] + ['MAN-MBDD'],
-    'UBIO': GROUPS['BIO'] + GROUPS['BIOINFO'],
-    'UAPH': GROUPS['PHYS'] + ['SHF-MSE'],
-    'UAMA': GROUPS['MATH'] + GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'],
-    'UASC': GROUPS['STAT'],
-    'UFMA': GROUPS['STAT'] + ['MAN-MBDD'],
+    'UBIF': GROUPS['BIO'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
+    'UBIO': GROUPS['BIO'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
+    'UAPH': GROUPS['PHYS'] + ['SHF-MSE'] + GROUPS['PHYS2'] + GROUPS['MAT2'],
+    'UAMA': GROUPS['MATH'] + GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['MATH2'] + GROUPS['STAT2'],
+    'UASC': GROUPS['STAT'] + GROUPS['STAT2'],
+    'UFMA': GROUPS['STAT'] + ['MAN-MBDD'] + GROUPS['STAT2'],
 }
 all_ids = [t['id'] for t in T]
 for t in T:
@@ -353,7 +640,7 @@ for code, cn, school, campus, degree, profile, note, summary in MAJORS:
 
 out = {
     'updated': UPDATED,
-    'scope': '首批覆盖英国 6 所大学（谢菲尔德、曼彻斯特、南安普顿、伦敦国王学院、利兹、华威）共 %d 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。' % len(T),
+    'scope': '覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 %d 所大学的 %d 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。' % (len(set(t['uni'] for t in T)), len(T)),
     'method': '匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70 且重大缺口 ≤1，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。',
     'categories': CATS,
     'cat_order': CAT_ORDER,

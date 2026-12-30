@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "scope": "首批覆盖英国 6 所大学（谢菲尔德、曼彻斯特、南安普顿、伦敦国王学院、利兹、华威）共 32 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
+ "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 26 所大学的 70 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
  "method": "匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70 且重大缺口 ≤1，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。",
  "categories": {
   "B": "生物 / 医学",
@@ -233,14 +233,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": 80.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-DDD",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": 80.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 8,
-    "B": 3,
+    "A": 14,
+    "B": 8,
     "C": 0,
     "D": 0,
-    "X": 21
+    "X": 48
    }
   },
   {
@@ -453,14 +681,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 8,
+    "A": 18,
     "B": 1,
     "C": 0,
     "D": 0,
-    "X": 23
+    "X": 51
    }
   },
   {
@@ -673,14 +1129,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 3,
+    "A": 7,
     "B": 0,
-    "C": 1,
+    "C": 2,
     "D": 0,
-    "X": 28
+    "X": 61
    }
   },
   {
@@ -893,14 +1577,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 4,
-    "B": 0,
+    "A": 7,
+    "B": 1,
     "C": 0,
     "D": 0,
-    "X": 28
+    "X": 62
    }
   },
   {
@@ -1113,14 +2025,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 8,
+    "A": 18,
     "B": 1,
-    "C": 0,
+    "C": 1,
     "D": 0,
-    "X": 23
+    "X": 50
    }
   },
   {
@@ -1333,14 +2473,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": 80.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": 62.5,
+     "level": "C",
+     "severe": 1
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 5,
-    "B": 0,
-    "C": 1,
+    "A": 13,
+    "B": 2,
+    "C": 2,
     "D": 0,
-    "X": 26
+    "X": 53
    }
   },
   {
@@ -1553,14 +2921,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": 40.0,
+     "level": "D",
+     "severe": 1
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 8,
+    "A": 19,
     "B": 1,
     "C": 0,
-    "D": 0,
-    "X": 23
+    "D": 1,
+    "X": 49
    }
   },
   {
@@ -1773,6 +3369,234 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -1780,7 +3604,7 @@
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 29
+    "X": 67
    }
   },
   {
@@ -1993,14 +3817,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 10,
+    "A": 17,
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 22
+    "X": 53
    }
   },
   {
@@ -2213,14 +4265,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 9,
+    "A": 16,
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 23
+    "X": 54
    }
   },
   {
@@ -2433,14 +4713,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-FS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
     }
    ],
    "dist": {
-    "A": 2,
-    "B": 1,
+    "A": 5,
+    "B": 5,
     "C": 0,
     "D": 0,
-    "X": 29
+    "X": 60
    }
   },
   {
@@ -2653,14 +5161,242 @@
      "score": 100.0,
      "level": "A",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "OXF-MATH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": 62.5,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "LSE-FS",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "LSE-STAT",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "BERK-MA",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "JHU-SCM",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": 75.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 3,
-    "B": 6,
-    "C": 1,
+    "A": 4,
+    "B": 16,
+    "C": 2,
     "D": 1,
-    "X": 21
+    "X": 47
    }
   },
   {
@@ -2873,14 +5609,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": 82.5,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "LSE-FS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 5,
-    "B": 1,
+    "A": 15,
+    "B": 2,
     "C": 0,
     "D": 0,
-    "X": 26
+    "X": 53
    }
   },
   {
@@ -3093,14 +6057,242 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "OXF-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "OXF-MATH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-DCHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-MULTI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-BIOINF",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "LSE-DS",
+     "score": 82.5,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "LSE-FS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "LSE-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-OCDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PHARM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DDPM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NUS-CHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NTU-ENVENG",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-FSTX",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-PHYS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-CTHM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKU-SPACE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-ACHEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "HKUST-EVEM",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BBS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-NFST",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CUHK-BEMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-STAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "BERK-MA",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "DUKE-MSS",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-SCM",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UW-BIOSTAT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "EMORY-MSPH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "JHU-BIOTECH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GTN-BIOCH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "STAN-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UIUC-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCSD-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCLA-MSE",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 5,
-    "B": 1,
+    "A": 15,
+    "B": 2,
     "C": 0,
     "D": 1,
-    "X": 25
+    "X": 52
    }
   }
  ],
@@ -4344,6 +7536,1493 @@
     "UBIF",
     "UBIO",
     "UAPH",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "OXF-STAT",
+   "uni": "University of Oxford",
+   "uni_cn": "牛津大学",
+   "country": "英国",
+   "name": "MSc Statistical Science",
+   "name_cn": "统计科学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "一等荣誉（First-class）或同等学历，学位须包含高阶数学与统计内容",
+   "prereq": "高阶数学 + 统计（微积分、线代、概率、统计推断等）",
+   "gpa_lang": "一等荣誉或同等；IELTS 7.5（各项 7.0）",
+   "gre": "不要求 GRE/GMAT（官网明确）；按一等学位与语言成绩审核",
+   "gre_status": "not_required",
+   "note": "牛津大学统计系硕士；要求一等学位 + 高阶数学统计背景，是理科页门槛最高的统计项目之一；官网注明不要求 GRE",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-statistical-science",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "OXF-MATH",
+   "uni": "University of Oxford",
+   "uni_cn": "牛津大学",
+   "country": "英国",
+   "name": "MSc Mathematical Sciences",
+   "name_cn": "数学科学",
+   "field": "数学",
+   "tpl": "math",
+   "background": "一等荣誉数学、统计、数据科学、机器学习或相关学科",
+   "prereq": "数学主修（分析/代数/概率等）",
+   "gpa_lang": "一等荣誉或同等；IELTS 7.5",
+   "gre": "不要求 GRE/GMAT；按一等学位与语言成绩审核",
+   "gre_status": "not_required",
+   "note": "牛津大学数学系硕士；数学主修最对口（UAMA）；一等学位 + IELTS 7.5 是硬门槛",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences",
+   "req": {
+    "M": 2
+   },
+   "weights": {
+    "M": 100
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "CAM-CHEM",
+   "uni": "University of Cambridge",
+   "uni_cn": "剑桥大学",
+   "country": "英国",
+   "name": "MPhil in Chemistry",
+   "name_cn": "化学（研究型）",
+   "field": "化学",
+   "tpl": "chemistry",
+   "background": "化学或相关化学学位，Good II.i 荣誉；化学系另要求 4 年制本科硕士或本科+硕士（部分研究经历强的 4 年制可个案）",
+   "prereq": "化学主修",
+   "gpa_lang": "Good II.i（约 65%+）；IELTS 7.0（听/写/说 7.0，读 6.5）；TOEFL 100（各项 25）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "剑桥化学系 MPhil 以科研为主（12 个月 + 15,000 字论文）；化学系页面注明通常需 4 年制本科学位或本科+硕士，且需提前联系导师；门槛高于大学统一要求",
+   "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcchmpmch/requirements",
+   "req": {
+    "C": 2,
+    "M": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 70,
+    "M": 15,
+    "R": 15
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "IMP-DCHEM",
+   "uni": "Imperial College London",
+   "uni_cn": "帝国理工学院",
+   "country": "英国",
+   "name": "MSc Digital Chemistry with AI and Automation",
+   "name_cn": "数字化学（AI 与自动化）",
+   "field": "化学 / 计算",
+   "tpl": "chem_ai",
+   "background": "2:1 化学、生物化学、化学工程；数据科学/计算背景个案考虑",
+   "prereq": "化学主修 + 编程/数据基础（可入学后补）",
+   "gpa_lang": "2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "帝国理工化学 + AI/自动化的交叉项目；UCHM（计算化学、化工原理、编程基础）最对口，UPHS 化学背景亦可尝试；英语为 Imperial Higher 档",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/digital-chemistry/",
+   "req": {
+    "C": 2,
+    "M": 1,
+    "D": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 50,
+    "M": 15,
+    "D": 20,
+    "R": 15
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "IMP-MULTI",
+   "uni": "Imperial College London",
+   "uni_cn": "帝国理工学院",
+   "country": "英国",
+   "name": "MSc Applied Multiomics in Biomedicine",
+   "name_cn": "生物医学应用多组学",
+   "field": "生物医学 / 组学",
+   "tpl": "bio_biotech",
+   "background": "2:1 化学、生物化学、生理学、相关生物医学学科",
+   "prereq": "生物化学 + 分子/细胞生物学 + 组学（转录组/蛋白组/代谢组）",
+   "gpa_lang": "2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "多组学（基因组/转录组/蛋白组/代谢组）应用方向；UBMS、UBIF（组学分析）、UBIO 对口；英语为 Higher 档",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applied-multiomics-biomedicine/",
+   "req": {
+    "B": 2,
+    "C": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 60,
+    "C": 15,
+    "R": 25
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "IMP-BIOINF",
+   "uni": "Imperial College London",
+   "uni_cn": "帝国理工学院",
+   "country": "英国",
+   "name": "MRes Bioinformatics and Theoretical Systems Biology",
+   "name_cn": "生物信息学与理论系统生物学（研究型）",
+   "field": "生物信息",
+   "tpl": "bioinfo",
+   "background": "2:1 生物/生物医学/生物工程、临床或物理科学、计算或数学学科；偏好计算或数学生物学与编程经历",
+   "prereq": "生物/计算/数学任一背景 + 编程经历（偏好）",
+   "gpa_lang": "2:1；英语 Higher requirement（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "帝国理工 MRes 研究型（1 年，多个研究项目）；UBIF 最对口，UAST（统计+机器学习+生物统计）可申；数学/计算背景同样欢迎",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/bioinformatics/",
+   "req": {
+    "B": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "weights": {
+    "B": 30,
+    "M": 20,
+    "S": 20,
+    "D": 30
+   },
+   "exclude": [
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "LSE-DS",
+   "uni": "London School of Economics and Political Science",
+   "uni_cn": "伦敦政治经济学院",
+   "country": "英国",
+   "name": "MSc Data Science",
+   "name_cn": "数据科学",
+   "field": "数据科学",
+   "tpl": "data_sci",
+   "background": "2:1 相关学科且包含大量数学内容",
+   "prereq": "数学（微积分/线代）+ 统计 + 编程",
+   "gpa_lang": "2:1；Standard English（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "LSE 统计系数据科学硕士；官网写明需大量数学；UAST、UFMA、UAMA、UBIF（计算侧）对口",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/msc-data-science",
+   "req": {
+    "M": 1,
+    "S": 2,
+    "D": 2
+   },
+   "weights": {
+    "M": 25,
+    "S": 40,
+    "D": 35
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "LSE-FS",
+   "uni": "London School of Economics and Political Science",
+   "uni_cn": "伦敦政治经济学院",
+   "country": "英国",
+   "name": "MSc Financial Statistics",
+   "name_cn": "金融统计",
+   "field": "统计 / 金融",
+   "tpl": "stats",
+   "background": "2:1 相关学科且包含大量统计与数学内容",
+   "prereq": "统计 + 数学（概率、数理统计、回归等）",
+   "gpa_lang": "2:1；Standard English（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "LSE 统计系金融统计；UASC（精算）、UFMA（金融数学）、UAST 对口",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/msc-financial-statistics",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "LSE-STAT",
+   "uni": "London School of Economics and Political Science",
+   "uni_cn": "伦敦政治经济学院",
+   "country": "英国",
+   "name": "MSc Statistics",
+   "name_cn": "统计学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "2:1 统计与数学内容充足的学科",
+   "prereq": "统计 + 数学",
+   "gpa_lang": "2:1；Standard English（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "LSE 统计系；与谢菲尔德/南安普顿统计相比语言门槛更高（Standard = IELTS 7.0）",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/msc-statistics",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "UCL-OCDD",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Organic Chemistry: Drug Discovery MSc",
+   "name_cn": "有机化学：药物发现",
+   "field": "药物化学",
+   "tpl": "drug_disc",
+   "background": "2 等科学或工程学位（second-class Bachelor in a science or engineering discipline）",
+   "prereq": "有机化学 + 药物化学/合成/分析",
+   "gpa_lang": "2 等科学/工程学位；英语 Level 1（IELTS 6.5，各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 药学院与化学系交叉；UCHM（有机 I–III + 药物化学）、UPHS（有机 + 药物化学）最对口；科学/工程背景均可申",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/organic-chemistry-drug-discovery-msc",
+   "req": {
+    "B": 1,
+    "C": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 30,
+    "C": 50,
+    "R": 20
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UCL-DDD",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Drug Discovery and Development MSc",
+   "name_cn": "药物发现与开发",
+   "field": "药学 / 药物发现",
+   "tpl": "drug_disc",
+   "background": "2 等药学、药物科学、药理、生理、物理科学、生化、生物技术、化学、化工、遗传、材料科学或医学学位",
+   "prereq": "药学/化学/生物医学相关模块",
+   "gpa_lang": "2 等；英语 Level 2（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 药学院；接受专业名单广（化学、化工、生物技术、材料等）；UPHS、UBIP、UBMS、UCHM 均可申",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/drug-discovery-and-development-msc",
+   "req": {
+    "B": 1,
+    "C": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 30,
+    "C": 50,
+    "R": 20
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UCL-PHARM",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Pharmaceutics MSc",
+   "name_cn": "药剂学",
+   "field": "药学 / 药剂",
+   "tpl": "pharm_sci",
+   "background": "2 等药学、药物科学、物理科学、化学、化工、材料科学、生物技术、药剂或生命/物理科学相关",
+   "prereq": "药剂学/物理化学/药物分析基础",
+   "gpa_lang": "2 等；英语 Level 2（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 药学院药剂学；UPHS（药剂学、药剂物理化学、药动学）最对口；UBIP（制药工艺）、UCHM（物理化学、分析）可申",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/pharmaceutics-msc",
+   "req": {
+    "B": 2,
+    "C": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 40,
+    "C": 40,
+    "R": 20
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UCL-DDPM",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Drug Discovery and Pharma Management MSc",
+   "name_cn": "药物发现与制药管理",
+   "field": "药学 / 药物管理",
+   "tpl": "drug_disc",
+   "background": "2 等药学、药物科学、药理、生理、物理科学、生化、生物技术、化学、化工、遗传、材料科学或医学学位",
+   "prereq": "药物发现 + 产业/管理兴趣",
+   "gpa_lang": "2 等；英语 Level 2（IELTS 7.0，各项 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 药学院与产业专家联合授课，科学+商业双线；适合希望往药企项目管理/注册方向发展的药学、化学、生物制药背景",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/drug-discovery-and-pharma-management-msc",
+   "req": {
+    "B": 1,
+    "C": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 30,
+    "C": 50,
+    "R": 20
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "NUS-STAT",
+   "uni": "National University of Singapore",
+   "uni_cn": "新加坡国立大学",
+   "country": "新加坡",
+   "name": "MSc in Statistics",
+   "name_cn": "统计学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "荣誉学士或 4 年制学士：数学、工程、统计、生物统计、量化金融、计算机、物理、经济等；3 年制或其他专业个案考虑",
+   "prereq": "数学 + 统计基础",
+   "gpa_lang": "荣誉/4 年制学士；IELTS 6.0 / TOEFL 85",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "NUS 统计与数据科学系；接受工程/物理/经济等定量背景；语言门槛相对低（IELTS 6.0）",
+   "url": "https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "NUS-CHEM",
+   "uni": "National University of Singapore",
+   "uni_cn": "新加坡国立大学",
+   "country": "新加坡",
+   "name": "MSc in Chemistry",
+   "name_cn": "化学",
+   "field": "化学",
+   "tpl": "chemistry",
+   "background": "化学或相关学科，至少二等荣誉（2nd Class Honours）或同等",
+   "prereq": "化学主修",
+   "gpa_lang": "至少二等荣誉；IELTS 6.0 / TOEFL 85",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "NUS 化学系；入学要求来自 NUS Bulletin 课程结构页 Admission Requirements；UCHM 对口，UPHS 化学半主修可尝试",
+   "url": "https://www.nus.edu.sg/nusbulletin/ay202223/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/",
+   "req": {
+    "C": 2,
+    "M": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 70,
+    "M": 15,
+    "R": 15
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "NUS-PHYS",
+   "uni": "National University of Singapore",
+   "uni_cn": "新加坡国立大学",
+   "country": "新加坡",
+   "name": "MSc in Physics",
+   "name_cn": "物理学",
+   "field": "物理",
+   "tpl": "physics",
+   "background": "Track 1（40 units）：4 年制物理/应用物理学士；Track 2（80 units）：3 年制物理/应用物理，或 4 年制半导体、电子、光子、材料等相关",
+   "prereq": "物理核心（量子、电磁、热力学、光学等）",
+   "gpa_lang": "4 年物理学位（Track 1）；IELTS 6.0 / TOEFL 85",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "NUS 物理系两个 track：4 年物理学位读 Track 1（40 units），其他相关 4 年制读 Track 2（80 units）；UAPH 对口，UAMA 需个案",
+   "url": "https://www.nus.edu.sg/nusbulletin/ay202425/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/",
+   "req": {
+    "P": 2,
+    "M": 2
+   },
+   "weights": {
+    "P": 60,
+    "M": 40
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "NTU-ENVENG",
+   "uni": "Nanyang Technological University",
+   "uni_cn": "南洋理工大学",
+   "country": "新加坡",
+   "name": "MSc in Sustainability and Environmental Engineering",
+   "name_cn": "可持续性与环境工程",
+   "field": "环境工程",
+   "tpl": "env_mon",
+   "background": "工程或相关学科良好学士学位（good Bachelor degree in Engineering or equivalent in a related discipline）",
+   "prereq": "环境/工程相关背景",
+   "gpa_lang": "良好学士；IELTS 6.0 / TOEFL 85；不要求 GRE/GMAT",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "NTU 土木与环境工程学院；官网明确 GRE/GMAT not required；UENV（环境科学）需个案确认，环境工程背景更稳",
+   "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-sustainability-and-environmental-engineering",
+   "req": {
+    "E": 2,
+    "R": 1
+   },
+   "weights": {
+    "E": 75,
+    "R": 25
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKU-FSTX",
+   "uni": "The University of Hong Kong",
+   "uni_cn": "香港大学",
+   "country": "中国香港",
+   "name": "MSc in the field of Food Safety and Toxicology",
+   "name_cn": "食品安全与毒理学",
+   "field": "生物医学 / 食品毒理",
+   "tpl": "bio_biotech",
+   "background": "科学学士；优先生理、生化、生物技术、食品科学、化学、生物科学、临床检验、环境科学、药理等",
+   "prereq": "生理/生化/化学/分子生物基础",
+   "gpa_lang": "科学学士；HKU 一般英语要求（TOEFL 80 / IELTS 6.0，各项 5.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港大生物科学学院；偏食品毒理/公共卫生监管；UBMS、UBIO、UPHS、UCHM、UENV 覆盖面广",
+   "url": "https://www.scifac.hku.hk/prospective/tpg/FSTX",
+   "req": {
+    "B": 2,
+    "C": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 60,
+    "C": 15,
+    "R": 25
+   },
+   "exclude": [
+    "UMTS",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKU-PHYS",
+   "uni": "The University of Hong Kong",
+   "uni_cn": "香港大学",
+   "country": "中国香港",
+   "name": "MSc in the field of Physics",
+   "name_cn": "物理学",
+   "field": "物理",
+   "tpl": "physics",
+   "background": "相关理科（物理、天文、地球科学、数学）或工程学士；需大学电磁学、量子力学、热力学、线代、多变量微积分、统计、编程基础",
+   "prereq": "物理核心 + 数学 + 编程",
+   "gpa_lang": "荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港大理学院物理硕士；官方规程列出先修知识要求（电磁/量子/热力学/线代/微积分/统计/编程）；UAPH 完全对口",
+   "url": "https://admissions.hku.hk/tpg/sites/default/files/R42_REGULATIONSYLLABUS_0.pdf",
+   "req": {
+    "P": 2,
+    "M": 2
+   },
+   "weights": {
+    "P": 60,
+    "M": 40
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKU-CTHM",
+   "uni": "The University of Hong Kong",
+   "uni_cn": "香港大学",
+   "country": "中国香港",
+   "name": "MSc in the field of Chemical Technologies for Health and Materials",
+   "name_cn": "健康与材料化学技术",
+   "field": "化学 / 材料",
+   "tpl": "chemistry",
+   "background": "优先相关理科（化学、生化、生物技术、健康科学、材料科学、医学或食品分析）或工程（化工、环境工程、材料、机械）学士",
+   "prereq": "化学/材料基础",
+   "gpa_lang": "荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港大理学院化学方向（健康与材料化学技术）；UCHM、UMTS、UPHS、UBIP 可申",
+   "url": "https://admissions.hku.hk/tpg/sites/default/files/R42_REGULATIONSYLLABUS_0.pdf",
+   "req": {
+    "C": 2,
+    "M": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 70,
+    "M": 15,
+    "R": 15
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UENV",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKU-SPACE",
+   "uni": "The University of Hong Kong",
+   "uni_cn": "香港大学",
+   "country": "中国香港",
+   "name": "MSc in the field of Space Science and Data Intelligence",
+   "name_cn": "太空科学与数据智能",
+   "field": "物理 / 数据",
+   "tpl": "physics",
+   "background": "相关理科或工程学士；需基础大学物理、数学、统计与编程知识",
+   "prereq": "物理 + 数学 + 统计 + 编程基础",
+   "gpa_lang": "荣誉学士；一般英语要求 IELTS 6.0（各项 5.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港大太空科学与数据智能硕士；UAPH（物理+数学+编程）对口，UAST（统计+编程）可作数据侧申请",
+   "url": "https://admissions.hku.hk/tpg/sites/default/files/R42_REGULATIONSYLLABUS_0.pdf",
+   "req": {
+    "P": 2,
+    "M": 2
+   },
+   "weights": {
+    "P": 60,
+    "M": 40
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKUST-ACHEM",
+   "uni": "The Hong Kong University of Science and Technology",
+   "uni_cn": "香港科技大学",
+   "country": "中国香港",
+   "name": "MSc in Analytical Chemistry",
+   "name_cn": "分析化学",
+   "field": "化学",
+   "tpl": "chemistry",
+   "background": "化学或相关学科，二等荣誉或同等，需具备一定化学基础知识",
+   "prereq": "化学（分析化学、仪器分析）",
+   "gpa_lang": "二等荣誉；IELTS 6.5（各项 5.5）/ TOEFL 80",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港科大理学院分析化学硕士，实验课程比重高；UCHM 最对口，UPHS 化学背景可尝试",
+   "url": "https://science.hkust.edu.hk/academic_programs/postgrad_prog/tpg_admissions",
+   "req": {
+    "C": 2,
+    "M": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 70,
+    "M": 15,
+    "R": 15
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "HKUST-EVEM",
+   "uni": "The Hong Kong University of Science and Technology",
+   "uni_cn": "香港科技大学",
+   "country": "中国香港",
+   "name": "MSc in Environmental Engineering and Management",
+   "name_cn": "环境工程与管理",
+   "field": "环境工程",
+   "tpl": "env_mon",
+   "background": "土木/化学/机械工程或相关工程领域学士，二等荣誉或以上",
+   "prereq": "环境工程/化工/土木基础",
+   "gpa_lang": "二等荣誉；IELTS 6.5（各项 5.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港科大工学院环境工程与管理；UCHM（化工原理+环境化学）、UENV（环境科学，个案）、UMTS 可作环境工程方向",
+   "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-evem",
+   "req": {
+    "E": 2,
+    "R": 1
+   },
+   "weights": {
+    "E": 75,
+    "R": 25
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UBIP",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "CUHK-BBS",
+   "uni": "The Chinese University of Hong Kong",
+   "uni_cn": "香港中文大学",
+   "country": "中国香港",
+   "name": "MSc in Biochemical and Biomedical Sciences",
+   "name_cn": "生化与生物医学科学",
+   "field": "生物医学",
+   "tpl": "bio_research",
+   "background": "理学、医学科学或工程学士",
+   "prereq": "生化/生物医学基础",
+   "gpa_lang": "二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港中文生化与生物医学科学硕士；UBMS、UBIO、UBIF、UBIP 对口",
+   "url": "https://www.gs.cuhk.edu.hk/admissions/programme/science",
+   "req": {
+    "B": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 70,
+    "R": 30
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "CUHK-NFST",
+   "uni": "The Chinese University of Hong Kong",
+   "uni_cn": "香港中文大学",
+   "country": "中国香港",
+   "name": "MSc in Nutrition, Food Science and Technology",
+   "name_cn": "营养、食品科学与技术",
+   "field": "食品 / 营养",
+   "tpl": "bio_biotech",
+   "background": "理学、医学科学或工程学士（营养/食品相关优先）",
+   "prereq": "生物/生化/食品科学",
+   "gpa_lang": "二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港中文营养、食品科学与技术硕士；UBMS（生理/生化）、UBIO、UBIP 可申",
+   "url": "https://www.gs.cuhk.edu.hk/admissions/programme/science",
+   "req": {
+    "B": 2,
+    "C": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 60,
+    "C": 15,
+    "R": 25
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "CUHK-BEMS",
+   "uni": "The Chinese University of Hong Kong",
+   "uni_cn": "香港中文大学",
+   "country": "中国香港",
+   "name": "MSc in Biodiversity, Environmental Management, Sustainability and Technology",
+   "name_cn": "生物多样性、环境管理、可持续与技术",
+   "field": "环境管理",
+   "tpl": "env_policy",
+   "background": "理学、医学科学或工程学士",
+   "prereq": "生态/环境基础",
+   "gpa_lang": "二等荣誉或 B 均分；TOEFL 79 / IELTS 6.5",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港中文生物多样性、环境管理、可持续与技术硕士；UENV 最对口",
+   "url": "https://www.gs.cuhk.edu.hk/admissions/programme/science",
+   "req": {
+    "E": 1,
+    "R": 1
+   },
+   "weights": {
+    "E": 50,
+    "R": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "STAN-STAT",
+   "uni": "Stanford University",
+   "uni_cn": "斯坦福大学",
+   "country": "美国",
+   "name": "MS in Statistics",
+   "name_cn": "统计学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "不设专业名单；需多变量微积分、线性代数（MATH 51 级）、编程（CS 106A 级）、中级统计（STATS 191 级）、初等概率（STATS 117 级）",
+   "prereq": "微积分+线代+概率+统计+编程",
+   "gpa_lang": "无最低 GPA；TOEFL 必需",
+   "gre": "要求 GRE General（官网：除已持有博士者外所有申请人）；不设最低 GRE 分数",
+   "gre_status": "not_required",
+   "note": "斯坦福统计系 MS；官网 FAQ 写明 General GRE required、无最低 GPA/GRE；竞争极强，按官网预备课程逐门对照",
+   "url": "https://statistics.stanford.edu/msadmissions/ms-admissions-faq",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "BERK-MA",
+   "uni": "University of California, Berkeley",
+   "uni_cn": "加州大学伯克利分校",
+   "country": "美国",
+   "name": "MA in Statistics",
+   "name_cn": "统计学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "不设专业名单；典型录取学生具备多变量微积分、线代、概率论、理论与应用统计、R 或 Python",
+   "prereq": "微积分+线代+概率+统计+编程",
+   "gpa_lang": "按 UC Berkeley 研究生院要求；TOEFL 90 / IELTS 7.0",
+   "gre": "GRE 政策以 UC Berkeley 统计系当年申请页为准（近年不强制）",
+   "gre_status": "not_required",
+   "note": "UC Berkeley 统计系 MA（1 年）；官网 prep coursework 写明微积分/线代/概率/统计/编程；GRE 政策以当年申请页为准",
+   "url": "https://statistics.berkeley.edu/academics/masters/applying",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "DUKE-MSS",
+   "uni": "Duke University",
+   "uni_cn": "杜克大学",
+   "country": "美国",
+   "name": "MS in Statistical Science",
+   "name_cn": "统计科学",
+   "field": "统计",
+   "tpl": "stats",
+   "background": "不设专业名单；先修：微积分概率论、数理统计、回归分析、矩阵代数，编程课程 highly desirable",
+   "prereq": "概率+数理统计+回归+矩阵代数+编程",
+   "gpa_lang": "按 Duke 研究生院；GRE 推荐提交（recommended, not required）",
+   "gre": "GRE 推荐但不强制；GMAT 不接受（官网 FAQ 明确）",
+   "gre_status": "not_required",
+   "note": "杜克统计科学硕士（MSS）；先修课清单明确；GRE 推荐但不强制，GMAT 不可替代",
+   "url": "https://stat.duke.edu/ms/frequently-asked-questions",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "JHU-SCM",
+   "uni": "Johns Hopkins University",
+   "uni_cn": "约翰斯·霍普金斯大学",
+   "country": "美国",
+   "name": "ScM in Biostatistics",
+   "name_cn": "生物统计学（理学硕士）",
+   "field": "生物统计",
+   "tpl": "stats",
+   "background": "需先修微积分与线性代数；国际成绩单需 WES/ECE 认证",
+   "prereq": "微积分 + 线性代数",
+   "gpa_lang": "按 JHU 研究生院；TOEFL 100 / IELTS 7.0（JHU 统一要求）",
+   "gre": "不要求 GRE/GMAT（官网：not required, not reviewed）",
+   "gre_status": "not_required",
+   "note": "JHU 公共卫生学院生物统计 ScM（2 年，含论文）；GRE 不要求也不审阅（not required and not reviewed）",
+   "url": "https://publichealth.jhu.edu/academics/scm-dept-of-biostatistics",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "UW-BIOSTAT",
+   "uni": "University of Washington",
+   "uni_cn": "华盛顿大学（西雅图）",
+   "country": "美国",
+   "name": "MS in Biostatistics",
+   "name_cn": "生物统计学",
+   "field": "生物统计",
+   "tpl": "stats",
+   "background": "学士学位；先修约 30 季度学分数学统计：3 学期微积分（含多变量）、线性代数、概率论（微积分基础）",
+   "prereq": "三学期微积分+线代+概率",
+   "gpa_lang": "GPA 3.0 最低，竞争性 3.5+；TOEFL 100",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UW 生物统计 MS；数学先修要求理学院式；官网写明竞争性申请者 GPA ≥3.5、数学统计课程多为 A",
+   "url": "https://www.biostat.washington.edu/apply/requirements",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "EMORY-MSPH",
+   "uni": "Emory University",
+   "uni_cn": "埃默里大学",
+   "country": "美国",
+   "name": "MSPH in Biostatistics",
+   "name_cn": "生物统计学（公共卫生科学硕士）",
+   "field": "生物统计",
+   "tpl": "stats",
+   "background": "需多变量微积分 B+ 以上、一学期线性代数 B+ 以上；本科 GPA 3.0+",
+   "prereq": "多变量微积分 + 线性代数（B+）",
+   "gpa_lang": "GPA 3.0+；数学课程 B+；GRE 不要求",
+   "gre": "不要求 GRE（官网：not required and will not be considered）",
+   "gre_status": "not_required",
+   "note": "Emory Rollins 公共卫生学院 MSPH 生物统计；官网明确 GRE not required",
+   "url": "https://sph.emory.edu/degrees-programs/msph/biostatistics",
+   "req": {
+    "M": 2,
+    "S": 2
+   },
+   "weights": {
+    "M": 50,
+    "S": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH"
+   ]
+  },
+  {
+   "id": "JHU-BIOTECH",
+   "uni": "Johns Hopkins University",
+   "uni_cn": "约翰斯·霍普金斯大学",
+   "country": "美国",
+   "name": "MS in Biotechnology",
+   "name_cn": "生物技术",
+   "field": "生物技术",
+   "tpl": "bio_biotech",
+   "background": "自然科学或工程本科，GPA 3.0；先修：一学期生化 + 细胞生物/发育/表观遗传/遗传/微生物/分子生物/分子生理中至少两门",
+   "prereq": "生物化学 + 两门细胞/分子/遗传/微生物",
+   "gpa_lang": "GPA 3.0（4.0 制）；TOEFL 100",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "JHU Advanced Academic Programs 生物技术 MS（10 门课，40 学分，线上/线下混合）；UBIP、UBMS、UBIO、UBIF 对口",
+   "url": "https://advanced.jhu.edu/academics/graduate/ms-biotechnology/",
+   "req": {
+    "B": 2,
+    "C": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 60,
+    "C": 15,
+    "R": 25
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "GTN-BIOCH",
+   "uni": "Georgetown University",
+   "uni_cn": "乔治城大学",
+   "country": "美国",
+   "name": "MS in Biochemistry and Molecular Biology",
+   "name_cn": "生物化学与分子生物学",
+   "field": "生物化学",
+   "tpl": "bio_research",
+   "background": "4 年制生物、化学或相关科学学士，GPA 3.0+",
+   "prereq": "生化 + 分子生物学背景",
+   "gpa_lang": "GPA 3.0+；TOEFL/IELTS 按 Georgetown 研究生院要求",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "乔治城大学生化与分子生物学硕士（约 40 人/年，滚动录取）；UBMS、UBIO、UBIF 对口",
+   "url": "https://msbiochemistry.georgetown.edu/how-to-apply/",
+   "req": {
+    "B": 2,
+    "R": 1
+   },
+   "weights": {
+    "B": 70,
+    "R": 30
+   },
+   "exclude": [
+    "UMTS",
+    "UENV",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "STAN-MSE",
+   "uni": "Stanford University",
+   "uni_cn": "斯坦福大学",
+   "country": "美国",
+   "name": "MS in Materials Science and Engineering",
+   "name_cn": "材料科学与工程",
+   "field": "材料",
+   "tpl": "materials",
+   "background": "不设专业名单，整体评审（holistic）；需材料/工程/物理/化学相关背景",
+   "prereq": "材料科学/工程基础 + 数学物理",
+   "gpa_lang": "无最低 GPA；TOEFL 必需",
+   "gre": "GRE 不接受（官网：will NOT accept GRE scores）",
+   "gre_status": "not_required",
+   "note": "斯坦福 MSE 硕士为 terminal MS；官网 FAQ 明确 GRE 不接受、无最低 GPA、只看整体背景",
+   "url": "https://mse.stanford.edu/academics-admissions/graduate-programs/applying/masters-admissions",
+   "req": {
+    "C": 1,
+    "M": 1,
+    "P": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 30,
+    "M": 20,
+    "P": 30,
+    "R": 20
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UIUC-MSE",
+   "uni": "University of Illinois Urbana-Champaign",
+   "uni_cn": "伊利诺伊大学厄巴纳-香槟分校",
+   "country": "美国",
+   "name": "MS in Materials Science and Engineering",
+   "name_cn": "材料科学与工程",
+   "field": "材料",
+   "tpl": "materials",
+   "background": "材料或相关工程/科学背景；研究生院最低 GPA 3.0（录取均分约 3.65）",
+   "prereq": "材料/物理/化学/工程基础",
+   "gpa_lang": "GPA 3.0 最低（录取均分 3.65）；TOEFL 103 / IELTS 7.5（系要求）",
+   "gre": "GRE 可选（waived），不提交不影响审核",
+   "gre_status": "not_required",
+   "note": "UIUC 材料系；GRE optional（waived）；语言门槛高（TOEFL 103 / IELTS 7.5）",
+   "url": "https://matse.illinois.edu/admissions/graduate/frequently-asked-questions",
+   "req": {
+    "C": 1,
+    "M": 1,
+    "P": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 30,
+    "M": 20,
+    "P": 30,
+    "R": 20
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UCSD-MSE",
+   "uni": "University of California, San Diego",
+   "uni_cn": "加州大学圣地亚哥分校",
+   "country": "美国",
+   "name": "MS in Materials Science and Engineering",
+   "name_cn": "材料科学与工程",
+   "field": "材料",
+   "tpl": "materials",
+   "background": "材料或相关工程/科学背景",
+   "prereq": "材料/物理/化学/工程基础",
+   "gpa_lang": "按 UCSD 研究生院要求；GRE optional",
+   "gre": "GRE 可选（not required）",
+   "gre_status": "not_required",
+   "note": "UCSD 材料科学与工程 MS；GRE optional（not required）",
+   "url": "https://matsci.ucsd.edu/admissions",
+   "req": {
+    "C": 1,
+    "M": 1,
+    "P": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 30,
+    "M": 20,
+    "P": 30,
+    "R": 20
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ]
+  },
+  {
+   "id": "UCLA-MSE",
+   "uni": "University of California, Los Angeles",
+   "uni_cn": "加州大学洛杉矶分校",
+   "country": "美国",
+   "name": "MS in Materials Science and Engineering",
+   "name_cn": "材料科学与工程",
+   "field": "材料",
+   "tpl": "materials",
+   "background": "材料、冶金或陶瓷学士；化学、物理或其他工程学士如修过材料导论亦可（可能需补修）",
+   "prereq": "材料导论/材料基础",
+   "gpa_lang": "GPA 3.0 最低；GRE 不要求（optional）",
+   "gre": "GRE 不要求（optional）",
+   "gre_status": "not_required",
+   "note": "UCLA 材料系 MS；官网写明化学/物理/其他工程背景需修过材料导论；GRE optional（PhD 才鼓励提交）",
+   "url": "https://www.mse.ucla.edu/graduate-admissions/",
+   "req": {
+    "C": 1,
+    "M": 1,
+    "P": 1,
+    "R": 1
+   },
+   "weights": {
+    "C": 30,
+    "M": 20,
+    "P": 30,
+    "R": 20
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAMA",
     "UASC",
     "UFMA"
    ]
