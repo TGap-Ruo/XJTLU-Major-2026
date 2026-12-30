@@ -30,36 +30,41 @@ TEMPLATES = {
   'proc_safety': ({'C':1,'M':1,'R':1}, {'C':20,'M':25,'R':55}),
   'energy_sys': ({'M':1,'R':2,'E':1,'P':1}, {'M':15,'R':40,'E':30,'P':15}),
   'energy_power': ({'M':2,'E':2,'R':1}, {'M':25,'E':55,'R':20}),
+  'emb_sys': ({'B':2,'P':1,'D':1,'E':1,'M':1}, {'B':35,'P':20,'D':20,'E':15,'M':10}),
+  'emb_kth': ({'B':2,'P':1,'D':1,'E':1,'M':2}, {'B':30,'P':15,'D':15,'E':15,'M':25}),
+  'emb_iot': ({'B':1,'P':1,'D':1,'S':1,'E':1}, {'B':20,'P':20,'D':20,'S':15,'E':25}),
+  'emb_ctrl': ({'B':1,'R':1,'M':1,'P':1}, {'B':25,'R':30,'M':20,'P':15,'E':10}),
+  'emb_ee': ({'B':2,'E':1,'M':1,'P':1}, {'B':30,'E':25,'M':20,'P':25}),
 }
 
 MAJORS = [
- {'code':'UAIT-TC','cn':'人工智能（先进工业人工智能）','school':'人工智能与先进技术学院','campus':'太仓','profile':{'M':1,'P':2,'D':2,'A':2,'E':0,'S':0,'R':0},
+ {'code':'UAIT-TC','cn':'人工智能（先进工业人工智能）','school':'人工智能与先进技术学院','campus':'太仓','profile':{'M':1,'P':2,'D':2,'A':2,'E':0,'S':0,'R':0,'B':1},
   'note':'AI 课程覆盖最广（ML/DL/CV/NLP/生成式 AI/数据分析），编程（Python/OOP/AI 软件工程）与 DSA/体系结构/OS/网络/数据建模齐全；数学集中在 1 门 5 学分“Mathematics for AI and Data Science”+ 选修最优化。选修池里虽有 1 门信号与图像处理（ADS203，5 学分），但只是单门选修，不构成信号/系统能力（S=0）；电子/机械与控制核心为零。'},
- {'code':'UAIT-SIP','cn':'人工智能（智能系统）','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':1,'A':2,'E':2,'S':1,'R':1},
+ {'code':'UAIT-SIP','cn':'人工智能（智能系统）','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':1,'A':2,'E':2,'S':1,'R':1,'B':2},
   'note':'AI + 电子/信号/嵌入式双核心（电路 12.5 学分、电子电路与数字电子 II、HDL、工业自动化与机器人控制、信号处理与信息论），是 AI 学院里最适合“AI+机器人/电子”交叉申请的方向；CS 核心仅 DSA 2.5 学分 + 微处理器 2.5 学分，无 OS/网络/数据库/体系结构，CS 类项目须补课；数学为工程数学 I + 机器学习数学基础。'},
- {'code':'UDMT','cn':'数字媒体技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':1,'S':1,'R':0},
+ {'code':'UDMT','cn':'数字媒体技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':1,'S':1,'R':0,'B':2},
   'note':'编程（Java/高级 OOP）、数据结构、数据库、网络、嵌入式齐全，另有 AI 导论/图像处理/计算机视觉/信号处理；电子课与电子专业同源（电路 I、电子电路、数字电子 I/II、电子电路与系统共 20 学分）但都是 Level 1 服务课，没有信号与系统/电磁/电力/IC 方向课，只算 E=1；机械/控制几乎空白。适合 CS/HCI/多媒体/图形/转换型 CS。'},
- {'code':'UDSB','cn':'数据科学与大数据技术','school':'人工智能与先进技术学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':2,'E':0,'S':0,'R':0},
+ {'code':'UDSB','cn':'数据科学与大数据技术','school':'人工智能与先进技术学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':2,'E':0,'S':0,'R':0,'B':0},
   'note':'统计建模、数值方法、DSA、数据库/分布式、数据挖掘、ML/DL/NLP/强化学习覆盖强，选修另有模式识别与计算机视觉；数学相关 3 门共 12.5 学分（AI 与数据科学数学基础 5 + 数值方法 2.5 + 应用线性统计模型 5），但只有 1 门工程数学打底，没有微积分/线代/概率的完整序列，统计型项目可申、重数学分析的项目仍不足，M=1；编程核心只有 C++ 一门（P=1）。'},
- {'code':'UMRS','cn':'机械电子工程','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':1,'E':2,'S':1,'R':2},
+ {'code':'UMRS','cn':'机械电子工程','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':1,'E':2,'S':1,'R':2,'B':2},
   'note':'机电一体化的“万金油”：数学 I/II + 优化、电子核心 47.5 学分、机械/机器人/控制 60 学分，另有 ML 与机器视觉；编程只有 C 与软件工程，缺独立 DSA/OS 课程。'},
- {'code':'UEST','cn':'电子科学与技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':2,'R':1,'I':2},
+ {'code':'UEST','cn':'电子科学与技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':2,'R':1,'I':2,'B':2},
   'note':'电子/半导体/IC 最纯：模拟/数字电路、CMOS、数字/模拟 IC、集成电路设计与制造、微纳制造、DSP 与通信；数学 I–III 完整。S2 选修只有 1 门 AI 应用设计（ISA104，5 学分）的入门课，没有 ML/DL 与数学基础课，不构成 AI 能力（A=0）；编程仅 C，机械几乎为零。'},
- {'code':'UEEA','cn':'电气工程及其自动化','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':1,'R':1,'I':1},
+ {'code':'UEEA','cn':'电气工程及其自动化','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':1,'R':1,'I':1,'B':2},
   'note':'强电 + 控制：电路、电子、电力电子、电力系统、继电保护、自动控制、PLC/仪器；数学 I–III + 优化。信号/通信方面必修仅 1 门信号与系统（COS202），DSP/信息论/光通信都在 S4 选修池里任选 15 学分，故 S=1；S2 的 AI 应用设计（ISA104）只是单门入门选修，不构成 AI 能力（A=0）；编程仅 C。'},
- {'code':'UCST','cn':'计算机科学与技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':1,'S':1,'R':0},
+ {'code':'UCST','cn':'计算机科学与技术','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':1,'S':1,'R':0,'B':2},
   'note':'标准 CS 核心：Java/OOP/软件工程、DSA、数据库、网络、体系结构/OS、安全；电子课与电子专业同源（电路 I、电子电路、数字电子 I/II、电子电路与系统、HDL 等 27.5 学分）但都是 Level 1 服务课，没有信号与系统/电磁/电力等深化课，只算 E=1，不构成 EEE 方向申请能力；AI 为大数据分析 + 机器视觉/模式识别（AI 应用设计为选修），数学为工程数学 I/II。'},
- {'code':'UTEL','cn':'通信工程','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':2,'R':1,'I':1},
+ {'code':'UTEL','cn':'通信工程','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':2,'P':1,'D':1,'A':0,'E':2,'S':2,'R':1,'I':1,'B':2},
   'note':'通信/信号/电磁/光通信核心完整（信号与系统、DSP、通信 I/II、信息论、无线系统、天线、微波），数学 I–III；S2 选修只有 1 门 AI 应用设计（ISA104，5 学分）的入门课，没有 ML/DL，不构成 AI 能力（A=0）；编程仅 C，嵌入式/网络基础有但无 DSA/OS。'},
- {'code':'UICS','cn':'信息与计算科学','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':0,'S':0,'R':0},
+ {'code':'UICS','cn':'信息与计算科学','school':'人工智能与先进技术学院','campus':'苏州','profile':{'M':1,'P':2,'D':2,'A':1,'E':0,'S':0,'R':0,'B':0},
   'note':'课程表偏 CS：Java/OOP/软件工程、DSA、算法复杂度、OS、网络、数据库、安全、图形、AI/ML/大数据；数学仅离散数学与统计（1 门 5 学分），申请重数学项目需补微积分/线代。'},
- {'code':'URBE','cn':'机器人工程（智能机器人）','school':'智能机器人学院','campus':'太仓','profile':{'M':1,'P':2,'D':1,'A':2,'E':1,'S':0,'R':2},
+ {'code':'URBE','cn':'机器人工程（智能机器人）','school':'智能机器人学院','campus':'太仓','profile':{'M':1,'P':2,'D':1,'A':2,'E':1,'S':0,'R':2,'B':2},
   'note':'机器人核心强：C/C++、ROS、机器人建模与控制、机电、移动机器人、微处理器与嵌入式；AI 侧有机器学习数学基础、计算机视觉与深度学习、NLP 与深度学习、生成式 AI 与 AI 控制选修。必修数学 7.5 学分、电子 17.5 学分（电路、电子电路、微处理器、PLC），无信号与通信课。'},
- {'code':'UIME','cn':'智能制造工程','school':'智能制造学院','campus':'太仓','profile':{'M':1,'P':0,'D':0,'A':1,'E':1,'S':0,'R':2},
+ {'code':'UIME','cn':'智能制造工程','school':'智能制造学院','campus':'太仓','profile':{'M':1,'P':0,'D':0,'A':1,'E':1,'S':0,'R':2,'B':0},
   'note':'机械/制造/机电/热流/传感器/工业系统强，含增材制造、AI 数据分析与 NLP/深度学习；编程只有 1 门 2.5 学分入门选修（MFE113TC 编程基础），无 DSA/OS，不足以支撑 CS/软工类申请（P=0），数学 5 学分。'},
- {'code':'UINT','cn':'物联网工程','school':'物联网学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':1,'E':1,'S':1,'R':1},
+ {'code':'UINT','cn':'物联网工程','school':'物联网学院','campus':'太仓','profile':{'M':1,'P':1,'D':2,'A':1,'E':1,'S':1,'R':1,'B':2},
   'note':'物联网系统栈：C/C++、DSA、网络、计算机体系/OS、无线传感网、IoT 安全、移动应用；电子/传感器/控制各有一组，另有 RF 工程与 RFID、嵌入式系统选修，数学 5 学分。'},
- {'code':'UMSE','cn':'微电子科学与工程','school':'芯片学院','campus':'太仓','profile':{'M':1,'P':1,'D':0,'A':0,'E':2,'S':0,'R':1,'I':2},
+ {'code':'UMSE','cn':'微电子科学与工程','school':'芯片学院','campus':'太仓','profile':{'M':1,'P':1,'D':0,'A':0,'E':2,'S':0,'R':1,'I':2,'B':2},
   'note':'半导体/IC 最专：IC 设计制造、CMOS、模拟 IC、数字 VLSI/EDA、光子学、传感器；选修含 RF 工程与电磁、连续与离散时间信号与系统、半导体存储器件。编程仅 C，CS 核心与 AI 基本空白，数学 5 学分。'},
 ]
 
@@ -1138,6 +1143,64 @@ add(tmpl='energy_power', id='UCL-PSE', uni='University College London', uni_cn='
  note='UCL 机械工程系电力方向 MSc，课程覆盖电力系统、可再生并网、储能与电力市场。UEEA（电力系统/电力电子/发电技术）最对口，UMRS、UEST 具备电学基础亦可；按模型评估 A/B。',
  url='https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/power-systems-engineering-msc', exclude=_PE_EXCL_CS)
 
+# ================================================================ 嵌入式（2026-12-30 新增 8 个项目）
+add(tmpl='emb_sys', id='LEE-EMB', uni='University of Leeds', uni_cn='利兹大学', country='英国',
+ name='Embedded Systems Engineering MSc (Eng)', name_cn='嵌入式系统工程硕士', field='嵌入式',
+ background='2:1，电子与电气工程、通信工程、电信工程、计算机工程、机器人、机电一体化、计算机科学、物理等有数学与技术含量的相关专业；须修过 C/C++/Java/Python 等编程模块。2:2 + 相关工作经历可个案考虑。',
+ prereq='编程模块 1 门（C/C++/Java/Python）+ 电子/计算机/机器人/机电类工程学位。',
+ gpa_lang='2:1；IELTS 6.5（各项 6.0）', gre='不需要',
+ note='利兹电子与电气工程学院 MSc(Eng)，课程覆盖嵌入式软硬件、FPGA、实时系统、IoT 与片上系统。UEST/UTEL/UMRS/UEEA/UCST/UDMT/UINT/URBE/UAIT-SIP 等有微处理器/HDL/嵌入式课程的专业最对口；UIME 无编程模块，不满足官网要求。',
+ url='https://courses.leeds.ac.uk/f310/embedded-systems-engineering-msc-eng', exclude=['UIME'])
+add(tmpl='emb_iot', id='UCL-IOT', uni='University College London', uni_cn='伦敦大学学院', country='英国',
+ name='Systems Engineering for the Internet of Things MSc', name_cn='物联网系统工程硕士', field='嵌入式/物联网',
+ background='2:1，电子与电气工程、计算机科学或相关领域（工程数学、工程物理、信息系统、数学与计算、数据科学、电子等）；须有 C/C++/Python/Java 编程经历，以及代数/数值分析/概率统计基础。',
+ prereq='EEE/CS/相关定量学科 + 编程（C/C++/Python/Java）+ 数学（代数/数值/概率）。',
+ gpa_lang='2:1；UCL 英语 Level 2', gre='不需要',
+ note='UCL 计算机科学系物联网系统工程项目（物联网系统、嵌入式、无线网络、机器学习）；偏软件与系统集成，纯弱电/机械背景不建议。',
+ url='https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc', exclude=['UIME'])
+add(tmpl='emb_ctrl', id='LEIC-ESCE', uni='University of Leicester', uni_cn='莱斯特大学', country='英国',
+ name='Embedded Systems and Control Engineering MSc', name_cn='嵌入式系统与控制工程硕士', field='嵌入式/控制',
+ background='相关学科 2:2 即可（电子、计算机、控制、机械/机电等相关工程或物理背景）。',
+ prereq='相关工程/物理本科；控制 + 嵌入式系统模块。',
+ gpa_lang='2:2（门槛较低）；IELTS 6.0', gre='不需要',
+ note='莱斯特工程学院课程，覆盖嵌入式系统、实时控制、数字信号处理与 FPGA；适合做保底；UIME 机械背景在此也属相关学科。',
+ url='https://le.ac.uk/courses/embedded-systems-and-control-engineering-msc/2026')
+add(tmpl='emb_ee', id='COV-ESE', uni='Coventry University', uni_cn='考文垂大学', country='英国',
+ name='Embedded Systems Engineering MSc', name_cn='嵌入式系统工程硕士', field='嵌入式',
+ background='2:2，相关学科（电子、计算机、工程等）。',
+ prereq='电子/计算机/工程相关 2:2。',
+ gpa_lang='2:2（门槛较低）；IELTS 6.5（各项 5.5）', gre='不需要',
+ note='以工程实践与行业项目为主，门槛低；作为嵌入式方向的保底选择。',
+ url='https://www.coventry.ac.uk/course-structure/pg/ees/embedded-systems-engineering-msc/')
+add(tmpl='emb_kth', id='KTH-EMB', uni='KTH Royal Institute of Technology', uni_cn='KTH 瑞典皇家理工学院', country='瑞典',
+ name='MSc Embedded Systems', name_cn='嵌入式系统硕士', field='嵌入式',
+ background='180 ECTS 的电气工程/计算机工程/计算机科学/ICT 学士；数学≥30 ECTS（单变量微积分、线性代数、概率统计，另需多变量微积分或离散数学）；电子/计算机工程/CS 相关≥60 ECTS；编程≥6 ECTS（C/C++ 优先）；计算机体系结构≥6 ECTS；数字设计基础。',
+ prereq='数学 30 ECTS + 电子/计算机 60 ECTS + 编程 6 ECTS（C/C++）+ 计算机体系结构 6 ECTS + 数字设计。',
+ gpa_lang='IELTS 6.5；数学与课程学分要求严格', gre='不需要',
+ note='两条 track：Embedded Electronics（电路板/ASIC/FPGA）与 Embedded Systems Design（嵌入式平台与实时软件）。数学学分（30 ECTS）是硬门槛；UEST/UTEL/UEEA/UMRS/UMSE 匹配，AI/数据类专业缺电子学分与数学深度需补。',
+ url='https://www.kth.se/en/studies/master/embedded-systems', exclude=['UIME'])
+add(tmpl='emb_sys', id='TUE-EMB', uni='Eindhoven University of Technology', uni_cn='埃因霍温理工大学（TU/e）', country='荷兰',
+ name='MSc Embedded Systems', name_cn='嵌入式系统硕士', field='嵌入式',
+ background='计算机科学或电气工程学士（国际学位须招生委员会审核）；数学≥20 EC（线代、微积分、概率统计、离散数学）、计算机体系结构、编程（C）；并在 6 门中至少 3 门有扎实基础：数据结构与算法、软件开发、信号处理、操作系统、数字系统与电路、系统与控制。',
+ prereq='数学 20EC + 计算机体系结构 + C 编程 + 6 门中 3 门（DSA/软件/信号处理/OS/数字电路/控制）。',
+ gpa_lang='IELTS 6.5（各项 6.0）；本科 CGPA 75%+ 档', gre='不需要',
+ note='荷兰嵌入式强校（ES 硕士），课程含嵌入式系统、实时调度、VLSI/FPGA、汽车与工业嵌入式；需 CS/EE 本科背景，跨专业需 pre-master。',
+ url='https://www.tue.nl/en/education/graduate-school/master-embedded-systems/', exclude=['UIME'])
+add(tmpl='emb_sys', id='TUD-CESE', uni='Delft University of Technology', uni_cn='代尔夫特理工大学', country='荷兰',
+ name='MSc Computer & Embedded Systems Engineering', name_cn='计算机与嵌入式系统工程硕士', field='嵌入式',
+ background='相关学士（EE/CS 方向），本科 CGPA ≥75%；项目按 EE→嵌入式硬件、CS→软件系统双向衔接，偏好有计算机体系结构、数字系统与编程基础。',
+ prereq='EE 或 CS 相关学士；CGPA ≥75%；编程与体系结构基础。',
+ gpa_lang='CGPA ≥75%；IELTS 7.0（各项 6.5）/TOEFL 100（22）', gre='不需要',
+ note='两年制 120 EC，TU Delft EEMCS 学院；四个方向 Computer Architecture / Software / Networking / Control，主打嵌入式与高性能系统、处理器设计与实时系统。英语要求高（IELTS 7.0）。',
+ url='https://www.tudelft.nl/en/education/programmes/masters/cese/msc-computer-embedded-systems-engineering', exclude=['UIME'])
+add(tmpl='emb_sys', id='NUS-CE', uni='National University of Singapore', uni_cn='新加坡国立大学', country='新加坡',
+ name='Master of Science (Computer Engineering)', name_cn='计算机工程硕士', field='嵌入式/计算机工程',
+ background='认可院校学士（偏好荣誉学位），工程学科或含计算/应用数学的其他学科；竞争性录取。',
+ prereq='计算机/电气/电子工程或密切相关（含计算/应用数学）学士。',
+ gpa_lang='IELTS 6.0 / TOEFL 85；GRE 不需要', gre='不需要',
+ note='NUS ECE 的 MSc(Comp Eng)：核心含 Hardware Technologies, Principles & Platforms、Modern Computer Networking、机器学习；方向含 Computing Hardware Infrastructure（嵌入式与体系结构）。适合 UEST/UTEL/UEEA/UCST/UDMT/UINT/URBE 等。',
+ url='https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/', exclude=['UIME'])
+
 DEFAULT_GRE = ('not_seen', '项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。')
 for t in T:
   st, txt = GRE.get(t['id'], DEFAULT_GRE)
@@ -1174,10 +1237,10 @@ for t in T:
 out = {
   'updated': '2026-12-30',
   'scope': '西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典、丹麦、芬兰。',
-  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 9 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路、化学/化工过程），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
+  'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 10 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路、化学/化工过程、嵌入式/微处理器/实时系统），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
   'categories': {
     'M': '数学/统计', 'P': '编程/软件', 'D': '数据结构/算法/CS 核心', 'A': 'AI/ML/数据',
-    'E': '电路/电子/器件', 'S': '信号/系统/通信', 'R': '机械/机器人/控制/制造', 'I': '集成电路/半导体', 'C': '化学/化工过程'
+    'E': '电路/电子/器件', 'S': '信号/系统/通信', 'R': '机械/机器人/控制/制造', 'I': '集成电路/半导体', 'C': '化学/化工过程', 'B': '嵌入式/微处理器/实时系统'
   },
   'majors': MAJORS,
   'targets': T
