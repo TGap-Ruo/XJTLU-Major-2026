@@ -74,6 +74,7 @@
   .fit-d{background:#F1F5F9;color:#64748B;border-color:#CBD5E1}
   .fit-x{background:#FEE2E2;color:#991B1B;border-color:#FCA5A5}
   .fit-score{font-family:var(--mono);font-size:11px;color:var(--soft)}
+  .mt-checked{font-size:11px;color:var(--soft);margin-top:6px}
   .mt-card h3{font-size:1.02rem;line-height:1.35;margin:0}
   .mt-card h3 .en{display:block;font-family:var(--sans);font-size:11.5px;font-weight:500;color:var(--soft);margin-top:2px;line-height:1.45}
   .mt-uni{font-size:12px;color:var(--muted)}
@@ -348,7 +349,7 @@
         </div>
       </div>
       <div class="method-box" style="margin-top:16px">
-                <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的 26 所大学官网项目页 / 入学要求页（英国 6 校 + G5 五校牛津、剑桥、帝国理工、LSE、UCL；美国斯坦福、UC Berkeley、杜克、JHU、华盛顿大学、埃默里、乔治城、UIUC、UCSD、UCLA；中国香港大学、港科大、港中文；新加坡国立、南洋理工）；本科课程来自西浦 2026–27 Programme Specification 的 14 个 AoLNS / SMP 专业模块表。覆盖范围为 4 个国家/地区 26 校 70 个项目；GRE 政策以各项目官网原文为准（如斯坦福统计要求 GRE、斯坦福 MSE 不接受 GRE、JHU 生统/生技不要求 GRE），已写在每张卡的「成绩/语言门槛提示」；语言、均分、模块前置只摘录官网页面明确信息，未列出的以官网当年申请页为准；该页面不构成申请承诺。
+                <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的 26 所大学官网项目页 / 入学要求页（英国 6 校 + G5 五校牛津、剑桥、帝国理工、LSE、UCL；美国斯坦福、UC Berkeley、杜克、JHU、华盛顿大学、埃默里、乔治城、UIUC、UCSD、UCLA；中国香港大学、港科大、港中文；新加坡国立、南洋理工）；本科课程来自西浦 2026–27 Programme Specification 的 14 个 AoLNS / SMP 专业模块表。覆盖范围为 4 个国家/地区 26 校 70 个项目；GRE 政策以各项目官网原文为准（如斯坦福统计要求 GRE、斯坦福 MSE 不接受 GRE、JHU 生统/生技不要求 GRE），已写在每张卡的「成绩/语言门槛提示」；语言、均分、模块前置只摘录官网页面明确信息，未列出的以官网当年申请页为准；该页面不构成申请承诺。 每张卡片底部标注「数据核对于 2026-12-30」（申请季请以官网当年页面为准）；「不限背景 · 可申」徽章表示转换型/不限背景项目不显示课程匹配百分比；「学分门槛未量化」表示该项目官网设 ECTS/学分组别硬门槛，模型分数未计入学分数量，需逐项核算。
         <details class="src-details"><summary>查看全部 70 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
       </div>
     </section>
@@ -569,6 +570,7 @@
       '<p class="mt-block"><b>成绩/语言门槛提示：</b>' + esc(t.gre) + '</p>' +
       (t.note ? '<p class="mt-block"><b>选校提示：</b>' + esc(t.note) + '</p>' : '') +
       '<a class="mt-link" href="' + esc(t.url) + '" target="_blank" rel="noopener">查看官网要求 ↗</a>' +
+      '<div class="mt-checked">数据核对于 ' + esc(t.checked || DATA.updated) + ' · 申请季请以官网当年页面为准</div>' +
     '</article>';
   }
 

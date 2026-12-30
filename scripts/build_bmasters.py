@@ -661,7 +661,9 @@ def main():
             'name': t['name'], 'name_cn': t['name_cn'], 'field': t['field'], 'tpl': t['tpl'],
             'background': t['background'], 'prereq': t['prereq'], 'gpa_lang': t['gpa_lang'],
             'gre': t['gre'], 'gre_status': t['gre_status'], 'note': t['note'], 'url': t['url'],
-            'req': req, 'weights': w,
+            'req': req, 'weights': w, 'checked': '2026-12-30',
+            # CONV 转换型模板（不限背景）单独标记：前端不显示 100% 分数，改「不限背景 · 可申」
+            'is_conv': t['tpl'] == 'CONV',
         })
     data = {
         'updated': '2026-12-30',

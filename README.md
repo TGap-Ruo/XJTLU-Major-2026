@@ -58,17 +58,19 @@
 ├── data/
 │   ├── programmes.json      # 本科专业结构化数据（59 个专业）
 │   ├── programmes.js        # programmes.json 的 window 导出，供页面直接加载
-│   ├── masters.json         # 14 个工科专业 + 129 个硕士项目匹配数据
+│   ├── masters.json         # 14 个工科专业 + 146 个硕士项目匹配数据
 │   ├── bmasters.json        # 11 个商科专业 + 277 个商科硕士项目匹配数据
 │   ├── smasters.json        # 14 个理科专业 + 70 个理科硕士项目匹配数据
 │   ├── masters.js           # masters.json 的 window.MASTERS_DATA 导出
 │   ├── bmasters.js          # bmasters.json 的 window.BMASTERS_DATA 导出
-│   └── smasters.js          # smasters.json 的 window.SMASTERS_DATA 导出
+│   ├── smasters.js          # smasters.json 的 window.SMASTERS_DATA 导出
+│   └── match_audit.md       # 匹配质量审计报告（audit_matches.py 生成）
 ├── scripts/
 │   ├── build_masters.py     # 生成 masters.json / masters.js 的数据构建脚本
 │   ├── build_bmasters.py    # 生成 bmasters.json / bmasters.js 的数据构建脚本
 │   ├── bmasters_uk.py       # 商科英国 14 校 197 个项目数据模块
-│   └── build_smasters.py    # 生成 smasters.json / smasters.js 的数据构建脚本
+│   ├── build_smasters.py    # 生成 smasters.json / smasters.js 的数据构建脚本
+│   └── audit_matches.py     # 匹配质量审计：复算三页等级/分数、输出矛盾与饱和清单
 ├── files/                   # 培养方案（Programme Specification）与就业报告 PDF
 └── README.md
 ```

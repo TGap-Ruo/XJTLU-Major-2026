@@ -74,6 +74,8 @@
   .fit-d{background:#F1F5F9;color:#64748B;border-color:#CBD5E1}
   .fit-x{background:#FEE2E2;color:#991B1B;border-color:#FCA5A5}
   .fit-score{font-family:var(--mono);font-size:11px;color:var(--soft)}
+  .fit-score.conv{color:#1D6F42;font-weight:600}
+  .mt-checked{font-size:11px;color:var(--soft);margin-top:6px}
   .mt-card h3{font-size:1.02rem;line-height:1.35;margin:0}
   .mt-card h3 .en{display:block;font-family:var(--sans);font-size:11.5px;font-weight:500;color:var(--soft);margin-top:2px;line-height:1.45}
   .mt-uni{font-size:12px;color:var(--muted)}
@@ -347,7 +349,7 @@
         </div>
       </div>
       <div class="method-box" style="margin-top:16px">
-        <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的各商学院官网项目页 / 招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，不包含英语、翻译、信息与计算科学等非商科专业。语言、均分与 GMAT/GRE 只摘录官网页面明确信息（2026-12-30 已按各校官网逐条复核：页面用「不要求 / 可选 / 部分申请人必须 / 必须提交」四种口径标注），未列出的以官网当年申请页为准；该页面不构成申请承诺。
+        <b>数据来源与边界：</b>所有项目要求来自 2026-12-30 可访问的各商学院官网项目页 / 招生页；本科课程来自西浦 2026–27 Programme Specification。仅覆盖 IBSS 10 个商科专业与太仓智能供应链 1 个专业，不包含英语、翻译、信息与计算科学等非商科专业。语言、均分与 GMAT/GRE 只摘录官网页面明确信息（2026-12-30 已按各校官网逐条复核：页面用「不要求 / 可选 / 部分申请人必须 / 必须提交」四种口径标注），未列出的以官网当年申请页为准；该页面不构成申请承诺。 每张卡片底部标注「数据核对于 2026-12-30」（申请季请以官网当年页面为准）；「不限背景 · 可申」徽章表示转换型/不限背景项目不显示课程匹配百分比；「学分门槛未量化」表示该项目官网设 ECTS/学分组别硬门槛，模型分数未计入学分数量，需逐项核算。
         <details class="src-details"><summary>查看全部 277 个项目的官网来源链接</summary><div id="sourceList" class="src-list"></div></details>
       </div>
     </section>
@@ -556,9 +558,9 @@
 
   function cardHtml(r) {
     var t = r.t, ev = r.ev, lb = LABELS[ev.level];
-    var scoreTxt = ev.score == null ? '—' : '课程匹配 ' + ev.score + '%';
+    var scoreTxt = t.is_conv ? '不限背景 · 可申' : (ev.score == null ? '—' : '课程匹配 ' + ev.score + '%');
     return '<article class="mt-card" data-tid="' + t.id + '">' +
-      '<div class="mt-card-top"><span class="fit-badge fit-' + ev.level.toLowerCase() + '">' + lb.t + '</span><span class="fit-score">' + scoreTxt + '</span></div>' +
+      '<div class="mt-card-top"><span class="fit-badge fit-' + ev.level.toLowerCase() + '">' + lb.t + '</span><span class="fit-score' + (t.is_conv ? ' conv' : '') + '">' + scoreTxt + '</span></div>' +
       '<h3>' + esc(t.name_cn) + '<span class="en">' + esc(t.name) + '</span></h3>' +
       '<div class="mt-uni">' + esc(t.uni_cn) + ' · ' + esc(t.country) + ' · ' + esc(t.field) + '</div>' +
       '<div class="mt-gaps">' + gapChips(ev, majorBy(state.code)) + '</div>' +
@@ -568,6 +570,7 @@
       '<div class="mt-gre"><span class="gre-badge gre-' + esc(t.gre_status || 'not_seen') + '">' + esc(GRE_LABELS[t.gre_status] || 'GRE') + '</span><span class="gre-txt"><b>GMAT/GRE：</b>' + esc(t.gre) + '</span></div>' +
       (t.note ? '<p class="mt-block"><b>选校提示：</b>' + esc(t.note) + '</p>' : '') +
       '<a class="mt-link" href="' + esc(t.url) + '" target="_blank" rel="noopener">查看官网要求 ↗</a>' +
+      '<div class="mt-checked">数据核对于 ' + esc(t.checked || DATA.updated) + ' · 申请季请以官网当年页面为准</div>' +
     '</article>';
   }
 
@@ -631,7 +634,7 @@
       DATA.targets.filter(function(t){ return t.country === reg; }).forEach(function(t){
         body += '<tr><th>' + esc(t.name_cn) + '<span class="tu">' + esc(t.uni_cn) + ' · ' + esc(t.id) + '</span></th>' + DATA.majors.map(function(m){
           var ev = evaluate(m, t);
-          var tip = LABELS[ev.level].t + (ev.score != null ? ' · ' + ev.score + '%' : '') + (ev.gaps.length ? ' · 缺 ' + ev.gaps.map(function(g){ return CAT_CN[g.k]; }).join('、') : '');
+          var tip = LABELS[ev.level].t + (t.is_conv ? ' · 不限背景可申' : (ev.score != null ? ' · ' + ev.score + '%' : '')) + (ev.gaps.length ? ' · 缺 ' + ev.gaps.map(function(g){ return CAT_CN[g.k]; }).join('、') : '');
           return '<td class="cell-' + ev.level.toLowerCase() + (m.code === state.code ? ' is-sel' : '') + '"><button type="button" data-code="' + m.code + '" data-tid="' + t.id + '" title="' + esc(tip) + '">' + ev.level + '</button></td>';
         }).join('') + '</tr>';
       });

@@ -307,7 +307,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "not_required"
+   "is_conv": true,
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-AI",
@@ -335,7 +337,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-AIML",
@@ -363,7 +366,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-ROBO",
@@ -393,7 +397,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-COMM",
@@ -421,7 +426,8 @@
     "E": 25,
     "S": 50
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-IC",
@@ -449,7 +455,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-CS",
@@ -485,7 +492,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "is_conv": true,
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-ROBOAI",
@@ -517,7 +526,8 @@
     "E": 10,
     "R": 15
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ED-AI",
@@ -545,7 +555,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-ACS",
@@ -573,7 +584,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-ROBO",
@@ -603,7 +615,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-AI",
@@ -631,7 +644,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-EE",
@@ -663,7 +677,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BRIST-CS",
@@ -699,7 +714,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "is_conv": true,
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "KCL-AI",
@@ -727,7 +744,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-ACS",
@@ -755,7 +773,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-CS",
@@ -783,7 +802,8 @@
     "D": 40,
     "A": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-ROBO",
@@ -813,7 +833,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-EEE",
@@ -845,7 +866,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-MICRO",
@@ -873,7 +895,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-IT",
@@ -899,7 +922,8 @@
     "P": 25,
     "D": 65
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-BDT",
@@ -927,7 +951,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-ECE",
@@ -959,7 +984,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-CS",
@@ -987,7 +1013,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-EE",
@@ -1019,7 +1046,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-MAE",
@@ -1043,7 +1071,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-AI",
@@ -1080,7 +1109,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "required"
+   "gre_status": "required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-EE",
@@ -1112,7 +1142,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-ME",
@@ -1136,7 +1167,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-ROBO",
@@ -1166,7 +1198,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-AI",
@@ -1194,7 +1227,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-EE",
@@ -1226,7 +1260,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-ROBO",
@@ -1256,7 +1291,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CMU-ROBO",
@@ -1286,7 +1322,8 @@
     "E": 10,
     "R": 30
    },
-   "gre_status": "required"
+   "gre_status": "required",
+   "checked": "2026-12-30"
   },
   {
    "id": "CMU-ECE",
@@ -1318,7 +1355,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UPENN-ROBO",
@@ -1348,7 +1386,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UMICH-ROBO",
@@ -1378,7 +1417,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UIUC-ECE",
@@ -1410,7 +1450,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "GT-ECE",
@@ -1442,7 +1483,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "GT-ROBO",
@@ -1472,7 +1514,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "USC-CS",
@@ -1509,7 +1552,8 @@
     "A": 5,
     "E": 5
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NEU-CS",
@@ -1541,7 +1585,9 @@
     "E": 30,
     "R": 30
    },
-   "gre_status": "optional"
+   "is_conv": true,
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "ETH-CS",
@@ -1567,7 +1613,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "ETH-DS",
@@ -1595,7 +1642,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "ETH-ROBO",
@@ -1625,7 +1673,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "ETH-ME",
@@ -1654,7 +1703,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "ETH-ETIT",
@@ -1686,7 +1736,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "EPFL-CS",
@@ -1712,7 +1763,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "EPFL-ROBO",
@@ -1742,7 +1794,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUD-CS",
@@ -1777,7 +1830,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUD-ROBO",
@@ -1812,7 +1866,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "OXF-ACS",
@@ -1845,7 +1900,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "CAM-MLMI",
@@ -1873,7 +1929,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-DSML",
@@ -1901,7 +1958,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ED-DS",
@@ -1929,7 +1987,9 @@
     "D": 10,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "MAN-AI",
@@ -1957,7 +2017,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BRIST-ROBO",
@@ -1985,7 +2046,8 @@
     "R": 20,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "KCL-ROBO",
@@ -2015,7 +2077,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-DS",
@@ -2047,7 +2110,8 @@
     "D": 10,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-EEE",
@@ -2079,7 +2143,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-ACSE",
@@ -2109,7 +2174,8 @@
     "S": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-ROBO",
@@ -2139,7 +2205,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "WARW-AI",
@@ -2165,7 +2232,8 @@
     "P": 35,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-MDASC",
@@ -2191,7 +2259,8 @@
     "P": 30,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-AI",
@@ -2228,7 +2297,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-DSML",
@@ -2256,7 +2326,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-DSDS",
@@ -2284,7 +2355,8 @@
     "D": 15,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-COMM",
@@ -2312,7 +2384,8 @@
     "E": 25,
     "S": 50
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-SPML",
@@ -2342,7 +2415,8 @@
     "S": 35,
     "A": 15
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-IC",
@@ -2370,7 +2444,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-SMM",
@@ -2394,7 +2469,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-ME",
@@ -2418,7 +2494,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CMU-ML",
@@ -2446,7 +2523,8 @@
     "D": 25,
     "A": 20
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UPENN-EE",
@@ -2478,7 +2556,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UPENN-MEAM",
@@ -2502,7 +2581,8 @@
     "M": 25,
     "R": 75
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UMICH-ECE",
@@ -2534,7 +2614,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "USC-ECE",
@@ -2562,7 +2643,8 @@
     "E": 25,
     "A": 25
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUM-ROBO",
@@ -2592,7 +2674,9 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "TUM-INFO",
@@ -2624,7 +2708,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "KTH-SCR",
@@ -2654,7 +2739,9 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "TUD-EE",
@@ -2686,7 +2773,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-CRO",
@@ -2716,7 +2804,8 @@
     "S": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ICL-POWER",
@@ -2748,7 +2837,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-ML",
@@ -2776,7 +2866,8 @@
     "D": 25,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-CGVI",
@@ -2804,7 +2895,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "ED-SPC",
@@ -2832,7 +2924,8 @@
     "E": 25,
     "S": 50
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-ACSE",
@@ -2862,7 +2955,8 @@
     "S": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-COMM",
@@ -2890,7 +2984,8 @@
     "E": 25,
     "S": 50
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-SCSP",
@@ -2920,7 +3015,8 @@
     "S": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-MICRO",
@@ -2948,7 +3044,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BRIST-IC",
@@ -2976,7 +3073,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-AIE",
@@ -3002,7 +3100,8 @@
     "P": 35,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "OXF-STAT",
@@ -3030,7 +3129,8 @@
     "D": 10,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "CAM-ACS",
@@ -3058,7 +3158,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "WARW-CS",
@@ -3086,7 +3187,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-DDM",
@@ -3112,7 +3214,8 @@
     "P": 30,
     "A": 40
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-TEL",
@@ -3140,7 +3243,8 @@
     "E": 25,
     "S": 50
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-ROBO",
@@ -3170,7 +3274,8 @@
     "E": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-AI",
@@ -3196,7 +3301,8 @@
     "P": 35,
     "A": 40
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-MICRO",
@@ -3224,7 +3330,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-CCA",
@@ -3254,7 +3361,8 @@
     "S": 15,
     "R": 35
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-CS",
@@ -3288,7 +3396,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "required"
+   "gre_status": "required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-MCOMP-GT",
@@ -3315,7 +3424,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "required"
+   "is_conv": true,
+   "gre_status": "required",
+   "checked": "2026-12-30"
   },
   {
    "id": "USC-VLSI",
@@ -3343,7 +3454,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "NEU-ECE",
@@ -3375,7 +3487,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "UPENN-MASCS",
@@ -3402,7 +3515,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "optional"
+   "is_conv": true,
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UPENN-CIS",
@@ -3436,7 +3551,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "UMICH-CSE",
@@ -3473,7 +3589,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_required"
+   "gre_status": "not_required",
+   "checked": "2026-12-30"
   },
   {
    "id": "EPFL-EE",
@@ -3505,7 +3622,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "optional"
+   "gre_status": "optional",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUD-DSAIT",
@@ -3542,7 +3660,8 @@
     "D": 25,
     "A": 20
    },
-   "gre_status": "required_for_specific"
+   "gre_status": "required_for_specific",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUM-MSCD",
@@ -3570,7 +3689,8 @@
     "E": 15,
     "I": 60
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "KTH-EPE",
@@ -3602,7 +3722,9 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "GLA-CS",
@@ -3630,7 +3752,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "GLA-SD",
@@ -3666,7 +3789,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "is_conv": true,
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BHM-CS",
@@ -3702,7 +3827,9 @@
     "A": 5,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "is_conv": true,
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BHM-ACS",
@@ -3730,7 +3857,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "LEE-ACS",
@@ -3758,7 +3886,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NOTT-ACS",
@@ -3786,7 +3915,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CITYU-CS",
@@ -3814,7 +3944,8 @@
     "D": 40,
     "A": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "CITYU-EIE",
@@ -3846,7 +3977,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "POLYU-IT",
@@ -3872,7 +4004,8 @@
     "P": 25,
     "D": 65
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "POLYU-EE",
@@ -3904,7 +4037,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MELB-CS",
@@ -3932,7 +4066,8 @@
     "D": 45,
     "A": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UNSW-IT",
@@ -3958,7 +4093,8 @@
     "P": 25,
     "D": 65
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UOT-ECE",
@@ -3990,7 +4126,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UBC-ECE",
@@ -4022,7 +4159,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UWO-ECE",
@@ -4054,7 +4192,8 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "AALTO-CS",
@@ -4080,7 +4219,8 @@
     "P": 20,
     "D": 50
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "DTU-EE",
@@ -4112,7 +4252,9 @@
     "S": 10,
     "R": 5
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "ICL-ACE",
@@ -4146,7 +4288,8 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-ACE",
@@ -4180,7 +4323,8 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "BHM-ACE",
@@ -4214,7 +4358,8 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "SHEF-PSLP",
@@ -4248,7 +4393,8 @@
     "M": 25,
     "R": 55
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "KTH-CEEE",
@@ -4282,7 +4428,9 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "KTH-SEE",
@@ -4325,7 +4473,9 @@
     "E": 30,
     "P": 15
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "DTU-CBE",
@@ -4359,7 +4509,9 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "HKUST-CBME",
@@ -4393,7 +4545,8 @@
     "M": 20,
     "R": 30
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-PSE",
@@ -4427,7 +4580,8 @@
     "E": 55,
     "R": 20
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "LEE-EMB",
@@ -4460,7 +4614,8 @@
     "E": 15,
     "M": 10
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-IOT",
@@ -4493,7 +4648,8 @@
     "S": 15,
     "E": 25
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "LEIC-ESCE",
@@ -4522,7 +4678,8 @@
     "P": 15,
     "E": 10
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "COV-ESE",
@@ -4550,7 +4707,8 @@
     "M": 20,
     "P": 25
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "KTH-EMB",
@@ -4583,7 +4741,9 @@
     "E": 15,
     "M": 25
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30",
+   "credit_gate": true
   },
   {
    "id": "TUE-EMB",
@@ -4616,7 +4776,8 @@
     "E": 15,
     "M": 10
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "TUD-CESE",
@@ -4649,7 +4810,8 @@
     "E": 15,
     "M": 10
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-CE",
@@ -4682,7 +4844,8 @@
     "E": 15,
     "M": 10
    },
-   "gre_status": "not_seen"
+   "gre_status": "not_seen",
+   "checked": "2026-12-30"
   }
  ]
 }

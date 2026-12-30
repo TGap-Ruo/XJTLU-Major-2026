@@ -74,6 +74,8 @@ def add(**kw):
   if tmpl:
     req, w = TEMPLATES[tmpl]
     kw['req'] = dict(req); kw['weights'] = dict(w)
+    if tmpl in ('conversion_cs', 'align'):
+      kw['is_conv'] = True
   T.append(kw)
 
 # ---------- UK ----------
@@ -1202,10 +1204,17 @@ add(tmpl='emb_sys', id='NUS-CE', uni='National University of Singapore', uni_cn=
  url='https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/', exclude=['UIME'])
 
 DEFAULT_GRE = ('not_seen', '项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。')
+CHECKED = '2026-12-30'
 for t in T:
   st, txt = GRE.get(t['id'], DEFAULT_GRE)
   t['gre_status'] = st
   t['gre'] = txt
+  # P0：每个项目的核对日期（全量复核时统一更新）
+  t['checked'] = CHECKED
+  # P0：ECTS / 学分门槛项目——模型分数不含学分数量，打 credit_gate 让前端压制分数显示并提示逐项核算
+  _blob = (t.get('background') or '') + (t.get('prereq') or '') + (t.get('note') or '')
+  if 'ECTS' in _blob:
+    t['credit_gate'] = True
 
 # summaries per major
 SUMMARIES = {
@@ -1232,6 +1241,9 @@ for t in T:
   if t.get('tmpl') == 'align':
     t['req'] = {'M':1,'P':1,'D':1,'A':1,'E':1,'R':1}
     t['weights'] = {'M':10,'P':10,'D':10,'A':10,'E':30,'R':30}
+  # 转换型 / 不限背景项目：不显示课程匹配百分比，前端改「不限背景 · 可申」徽章（避免 100% 被误读为完美匹配）
+  if t.get('tmpl') in ('conversion_cs', 'align'):
+    t['is_conv'] = True
   t.pop('tmpl', None)
 
 out = {

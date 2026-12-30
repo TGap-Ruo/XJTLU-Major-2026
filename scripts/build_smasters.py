@@ -101,7 +101,7 @@ def add(tid, uni, uni_cn, name, name_cn, field, tpl, background, prereq, gpa_lan
     r, w = TPL[tpl]
     T.append(dict(id=tid, uni=uni, uni_cn=uni_cn, country=country, name=name, name_cn=name_cn, field=field, tpl=tpl,
                   background=background, prereq=prereq, gpa_lang=gpa_lang, gre=gre, gre_status='not_required', note=note,
-                  url=url, req=r, weights=w, exclude=exclude or []))
+                  url=url, req=r, weights=w, exclude=exclude or [], checked=UPDATED))
 
 SHF, MAN, SOT, KCL, LEE, WAR = 'University of Sheffield', 'The University of Manchester', 'University of Southampton', 'King\'s College London', 'University of Leeds', 'University of Warwick'
 SHF_CN, MAN_CN, SOT_CN, KCL_CN, LEE_CN, WAR_CN = '谢菲尔德大学', '曼彻斯特大学', '南安普顿大学', '伦敦国王学院', '利兹大学', '华威大学'

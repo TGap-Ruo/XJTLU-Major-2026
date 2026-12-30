@@ -6333,7 +6333,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-HMG",
@@ -6369,7 +6370,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-CBT",
@@ -6405,7 +6407,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-DDS",
@@ -6444,7 +6447,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-MSE",
@@ -6486,7 +6490,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-CHEM",
@@ -6528,7 +6533,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-STAT",
@@ -6565,7 +6571,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-SFM",
@@ -6602,7 +6609,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-ESD",
@@ -6642,7 +6650,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-PRM",
@@ -6684,7 +6693,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-PEC",
@@ -6724,7 +6734,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-PHYS",
@@ -6764,7 +6775,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-ASTRO",
@@ -6804,7 +6816,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SHF-MATH",
@@ -6842,7 +6855,8 @@
     "UAPH",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-BSYS",
@@ -6882,7 +6896,8 @@
     "UAPH",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-CELL",
@@ -6918,7 +6933,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-MBDD",
@@ -6956,7 +6972,8 @@
     "UBIO",
     "UAPH",
     "UASC"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-CRMB",
@@ -6992,7 +7009,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-ENVMM",
@@ -7031,7 +7049,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-CHEM",
@@ -7073,7 +7092,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "MAN-EIA",
@@ -7113,7 +7133,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-CHEM",
@@ -7155,7 +7176,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-STAT",
@@ -7192,7 +7214,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-ORDS",
@@ -7230,7 +7253,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-DS",
@@ -7269,7 +7293,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-ACT",
@@ -7306,7 +7331,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "SOT-PRM",
@@ -7348,7 +7374,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "KCL-AB",
@@ -7388,7 +7415,8 @@
     "UAPH",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "KCL-BMSR",
@@ -7424,7 +7452,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "LEE-BBE",
@@ -7460,7 +7489,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "LEE-SED",
@@ -7500,7 +7530,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "WAR-MATH",
@@ -7538,7 +7569,8 @@
     "UAPH",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "OXF-STAT",
@@ -7575,7 +7607,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "OXF-MATH",
@@ -7613,7 +7646,8 @@
     "UAPH",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "CAM-CHEM",
@@ -7655,7 +7689,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "IMP-DCHEM",
@@ -7699,7 +7734,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "IMP-MULTI",
@@ -7737,7 +7773,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "IMP-BIOINF",
@@ -7778,7 +7815,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "LSE-DS",
@@ -7817,7 +7855,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "LSE-FS",
@@ -7854,7 +7893,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "LSE-STAT",
@@ -7891,7 +7931,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-OCDD",
@@ -7930,7 +7971,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-DDD",
@@ -7969,7 +8011,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-PHARM",
@@ -8008,7 +8051,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCL-DDPM",
@@ -8047,7 +8091,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-STAT",
@@ -8084,7 +8129,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-CHEM",
@@ -8126,7 +8172,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "NUS-PHYS",
@@ -8166,7 +8213,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "NTU-ENVENG",
@@ -8206,7 +8254,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-FSTX",
@@ -8242,7 +8291,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-PHYS",
@@ -8282,7 +8332,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-CTHM",
@@ -8323,7 +8374,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKU-SPACE",
@@ -8362,7 +8414,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-ACHEM",
@@ -8404,7 +8457,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "HKUST-EVEM",
@@ -8443,7 +8497,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-BBS",
@@ -8479,7 +8534,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-NFST",
@@ -8517,7 +8573,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "CUHK-BEMS",
@@ -8557,7 +8614,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "STAN-STAT",
@@ -8594,7 +8652,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "BERK-MA",
@@ -8631,7 +8690,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "DUKE-MSS",
@@ -8668,7 +8728,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "JHU-SCM",
@@ -8705,7 +8766,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UW-BIOSTAT",
@@ -8742,7 +8804,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "EMORY-MSPH",
@@ -8779,7 +8842,8 @@
     "UBIF",
     "UBIO",
     "UAPH"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "JHU-BIOTECH",
@@ -8817,7 +8881,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "GTN-BIOCH",
@@ -8853,7 +8918,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "STAN-MSE",
@@ -8896,7 +8962,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UIUC-MSE",
@@ -8939,7 +9006,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCSD-MSE",
@@ -8982,7 +9050,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "UCLA-MSE",
@@ -9025,7 +9094,8 @@
     "UAMA",
     "UASC",
     "UFMA"
-   ]
+   ],
+   "checked": "2026-12-30"
   }
  ]
 }
