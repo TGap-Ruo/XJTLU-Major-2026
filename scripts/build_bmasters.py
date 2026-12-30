@@ -580,7 +580,7 @@ S('University of Manchester', '曼彻斯特大学', '英国', MAN_GPA, MAN_GRE, 
 from bmasters_uk import add_uk
 add_uk(S, TPL)
 
-# ================================================================ 美国 6 所商学院（JHU Carey / Rochester Simon / BU Questrom / USC Marshall / Maryland Smith / UIUC Gies）
+# ================================================================ 美国 4 所商学院（JHU Carey / BU Questrom / USC Marshall / UIUC Gies；已按 QS 前 100 / 全美前 50 口径剔除 Rochester Simon 与 Maryland Smith）
 from bmasters_us import add_us
 add_us(S, TPL)
 
@@ -624,9 +624,6 @@ _GRE_FIX = {
     'SOU-ECON': ('optional', '官网：GMAT/GRE not required；强 GRE Quant（162+）或 GMAT/GMAT Focus（≥80th percentile）可加分'),
 }
 _GRE_FIX.update({
-    'UMD-MSA': ('not_required', '官网：会计硕士（MSA）不要求 GMAT/GRE'),
-    'UMD-MIM': ('not_required', '官网：管理学研究硕士（MiM）不要求 GMAT/GRE'),
-    'UMD-MSF': ('required_for_specific', '官网：金融硕士要求 GMAT/GRE，但量化学位 GPA 3.2/4 或 24 个月相关工作经验可申请豁免'),
     'USC-MSF': ('optional', '官网：GMAT/GRE is optional（可选提交）；TOEFL/IELTS 为国际生必交'),
     'JHU-MFIN': ('optional', '官网：GMAT/GRE score (optional)；TOEFL 100 / IELTS 7.0 为 preferred minimums'),
     'JHU-MBAAI': ('optional', '官网：GMAT/GRE score (optional)；TOEFL 100 / IELTS 7.0 为 preferred minimums'),

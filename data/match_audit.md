@@ -325,9 +325,9 @@
 
 ## 商科硕士匹配（`bmasters.json`）
 
-- 专业 11 × 项目 297；可申组合 3267（X 不适用 0）
-- 等级分布：A 1312（占可申 40%）/ B 925 / C 407 / D 623
-- 100 分组合 1197 个（占可申 37%）；≥80% 可申专业为 A 的饱和项目 52 个
+- 专业 11 × 项目 289；可申组合 3179（X 不适用 0）
+- 等级分布：A 1290（占可申 41%）/ B 897 / C 388 / D 604
+- 100 分组合 1180 个（占可申 37%）；≥80% 可申专业为 A 的饱和项目 51 个
 - 学分门槛(credit_gate) 项目 0 个；CONV 转换型 14 个
   - CONV：WAR-BWAI、WAR-BWC、WAR-BWM、WAR-BWOM、WAR-BWF、WAR-DAI、WAR-IB、WAR-MGMT、MAN-IBM、MAN-IME、IMP-MIM、BRI-MGT、GLA-MGT、SOU-MGT
 
@@ -445,7 +445,7 @@
 | SOU-ACTU | USCM | B | 85 | 不建议 | 泛述 |
 | BU-MSMFT | USCM | B | 82 | 不建议 | 泛述 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 520 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 506 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
 | 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
 |---|---|---|---|---|---|
@@ -511,10 +511,8 @@
 | SOU-MKM | UACC | D | 40 | 最对口 | 泛述 |
 | SOU-HRM | UACC | C | 65 | 最对口 | 泛述 |
 | JHU-MFIN | UACC | D | 50 | 最对口 | 同段 |
-| ROC-MSF | UACC | D | 50 | 最对口 | 同段 |
 | BU-MSF | UACC | D | 50 | 最对口 | 同段 |
 | USC-MSF | UACC | D | 50 | 最对口 | 同段 |
-| UMD-MSF | UACC | D | 50 | 最对口 | 同段 |
 | HKU-MSAF | UIBL | D | 48 | 最对口 | 同段 |
 | NUS-MSCACC | UIBL | D | 50 | 最对口 | 泛述 |
 | NTU-MSCACC | UIBL | D | 30 | 最对口 | 泛述 |
@@ -564,10 +562,8 @@
 | SOU-FIN | UIBL | D | 50 | 最对口 | 泛述 |
 | SOU-FINV | UIBL | D | 50 | 最对口 | 泛述 |
 | JHU-MFIN | UIBL | D | 50 | 最对口 | 泛述 |
-| ROC-MSF | UIBL | D | 50 | 最对口 | 泛述 |
 | BU-MSF | UIBL | D | 50 | 最对口 | 泛述 |
 | USC-MSF | UIBL | D | 50 | 最对口 | 泛述 |
-| UMD-MSF | UIBL | D | 50 | 最对口 | 泛述 |
 | HKU-MSAF | UBAD | C | 65 | 最对口 | 泛述 |
 | NTU-MSCACC | UBAD | C | 65 | 最对口 | 泛述 |
 | WAR-AFM | UBAD | C | 65 | 最对口 | 泛述 |
@@ -612,10 +608,8 @@
 | SOU-FIN | UBAD | D | 50 | 最对口 | 泛述 |
 | SOU-FINV | UBAD | D | 50 | 最对口 | 泛述 |
 | JHU-MFIN | UBAD | D | 50 | 最对口 | 泛述 |
-| ROC-MSF | UBAD | D | 50 | 最对口 | 泛述 |
 | BU-MSF | UBAD | D | 50 | 最对口 | 泛述 |
 | USC-MSF | UBAD | D | 50 | 最对口 | 泛述 |
-| UMD-MSF | UBAD | D | 50 | 最对口 | 泛述 |
 | HKU-MSAF | UMKT | C | 65 | 最对口 | 泛述 |
 | NTU-MSCACC | UMKT | C | 65 | 最对口 | 泛述 |
 | WAR-AFM | UMKT | C | 65 | 最对口 | 泛述 |
@@ -649,6 +643,12 @@
 | NOT-AF | UMKT | C | 65 | 最对口 | 泛述 |
 | NOT-BF | UMKT | D | 50 | 最对口 | 泛述 |
 | NOT-FI | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-ACC | UMKT | C | 65 | 最对口 | 泛述 |
+| DUR-FIN | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-FAF | UMKT | C | 65 | 最对口 | 泛述 |
+| DUR-FFI | UMKT | D | 50 | 最对口 | 泛述 |
+| DUR-FCIF | UMKT | D | 50 | 最对口 | 泛述 |
+| SOU-ACCAF | UMKT | C | 65 | 最对口 | 泛述 |
 
 ### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 3 条见 DRIFT_ACK）
 
@@ -665,7 +665,7 @@
 
 </details>
 
-### 4) 饱和项目（≥80% 可申专业判 A，52 个）
+### 4) 饱和项目（≥80% 可申专业判 A，51 个）
 
 | 项目 | 中文名 | 大学 | A 数 / 可申数 |
 |---|---|---|---|
@@ -720,9 +720,8 @@
 | SOU-PM | 项目管理理学硕士 | 南安普顿大学 | 11 / 11 |
 | SOU-MGT | 管理学理学硕士 | 南安普顿大学 | 11 / 11 |
 | BU-MIM | 管理学硕士 | 波士顿大学（Questrom 商学院） | 11 / 11 |
-| UMD-MIM | 管理学研究硕士 | 马里兰大学帕克分校（Smith 商学院） | 11 / 11 |
 
-分数分布（按 10 分一档，可申组合）：50–59: 485，60–69: 386，70–79: 325，80–89: 621，90–99: 115，100–109: 1197
+分数分布（按 10 分一档，可申组合）：50–59: 471，60–69: 367，70–79: 321，80–89: 597，90–99: 110，100–109: 1180
 
 ## 理科硕士匹配（`smasters.json`）
 

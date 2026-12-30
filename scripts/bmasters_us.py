@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 """商科硕士匹配：美国商学院项目数据（2026-12-30 核对官网）。
+筛选口径：仅保留 QS 2026 世界前 100 且 U.S. News 2026 全美前 50 的美国商学院（JHU QS 24 / BU 88 / UIUC 70；USC 为 U.S. News 全美第 28，按「美国前 50」保留）。
+已移除：罗切斯特大学 Simon（U.S. News 全美第 46、QS 未进前 200）、马里兰大学 Smith（U.S. News 全美第 42、QS 未进前 100）。
 由 scripts/build_bmasters.py 导入调用：add_us(S, TPL)。
 每条项目字段：id / name / name_cn / field / tpl / background / prereq / note / url。
 background、prereq 均为官网项目页 / 招生页原文要点的中文摘录（保守转述，具体以当年官网为准）。
@@ -21,32 +23,6 @@ def add_us(S, TPL):
              prereq='官网未列硬性先修；必修含 Statistical Analysis、Business Analytics、Data Analytics、Operations Management 与 AI/ML 课程，偏好统计与编程基础',
              note='STEM 指定，华盛顿 DC 校区；UIMS/UFDA/UBAD 的统计 + 数据库/编程课程最匹配；纯会计/管理背景需补统计与编程。',
              url='https://carey.jhu.edu/programs/master-science/business-analytics-artificial-intelligence/full-time'),
-    ])
-
-    # ================================================================ 罗切斯特大学 Simon 商学院（4 个项目）
-    ROC_GPA = 'TOEFL 100 / IELTS 7.5（建议，小分 7+）；英语授课学位可免；官网未公布最低 GPA'
-    ROC_GRE = '官网 FAQ：No GMAT/GRE score required（全日制 MS 不要求 GMAT/GRE）；可自愿提交作为加分'
-    S('University of Rochester', '罗切斯特大学（Simon 商学院）', '美国', ROC_GPA, ROC_GRE, 'not_required', [
-        dict(id='ROC-MSF', name='MS in Finance', name_cn='金融学硕士', field='金融', tpl='FIN',
-             background='认可学士学位（不限本科专业）；不要求 GMAT/GRE；需提交文书与视频面试',
-             prereq='无硬性先修；偏好数学/定量课程（微积分、统计）与金融基础课',
-             note='STEM 指定、以量化金融见长；UECF/UFDA 的金融 + 统计最对口；UACC/UECO 需补公司金融与投资学。',
-             url='https://simon.rochester.edu/programs/full-time-ms-in-finance'),
-        dict(id='ROC-MSBA', name='MS in Business Analytics', name_cn='商业分析硕士', field='商业分析', tpl='BA',
-             background='认可学士学位（不限本科专业）；不要求 GMAT/GRE；需提交文书与视频面试',
-             prereq='无硬性先修；偏好统计与编程基础（Python / R / SQL）',
-             note='STEM 指定；UIMS/UFDA/UBAD 的统计 + 编程课匹配；商科其他专业需补编程与统计建模。',
-             url='https://simon.rochester.edu/programs/full-time-ms-in-business-analytics'),
-        dict(id='ROC-MSAC', name='MS in Accountancy', name_cn='会计学硕士', field='会计', tpl='ACC',
-             background='认可学士学位；会计背景本科生可申、也接受少量非会计背景；不要求 GMAT/GRE',
-             prereq='官网：需完成财务会计原理、管理会计原理等基础会计课程（非会计背景可先修或选 extended track）',
-             note='UACC 的财务会计、管理会计、审计、税务全序列直接对口；UECF/UFDA 金融背景需补会计核心课。',
-             url='https://simon.rochester.edu/programs/full-time-ms-in-accountancy'),
-        dict(id='ROC-MSMA', name='MS in Marketing Analytics', name_cn='市场营销分析硕士', field='营销', tpl='MKTAN',
-             background='认可学士学位（不限本科专业）；不要求 GMAT/GRE',
-             prereq='无硬性先修；偏好统计/数据分析与营销基础（STP、消费者行为、定价）',
-             note='STEM 指定，营销 + 定量分析组合；UBAD/UFDA 的营销与统计课程对口；UACC 等纯会计/金融背景需补营销基础。',
-             url='https://simon.rochester.edu/programs/full-time-ms-in-marketing-analytics'),
     ])
 
     # ================================================================ 波士顿大学 Questrom 商学院（4 个项目）
@@ -104,32 +80,6 @@ def add_us(S, TPL):
              prereq='无硬性先修；偏好运营管理、统计/定量课程',
              note='供应链与运营方向：UIMS/UIBL/UFDA 的运营、物流与定量课程对口；纯会计/金融背景差距较大。',
              url='https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-global-supply-chain-management'),
-    ])
-
-    # ================================================================ 马里兰大学帕克分校 Smith 商学院（4 个项目）
-    UMD_GPA = '非美国/非英语授课学位须提交 TOEFL 或 IELTS（研究生院口径，官网未列统一最低分）'
-    UMD_GRE = '官网：所有商科硕士要求 GMAT/GRE，会计（MSA）与管理学研究（MiM）除外；BA&AI/金融等可申请豁免（量化学位 GPA 3.2/4 或 24 个月相关工作经验）'
-    S('University of Maryland, College Park', '马里兰大学帕克分校（Smith 商学院）', '美国', UMD_GPA, UMD_GRE, 'required_for_specific', [
-        dict(id='UMD-MSBA', name='MS in Business Analytics & AI', name_cn='商业分析与人工智能硕士', field='商业分析', tpl='BA',
-             background='认可学士学位（不限专业，官网：regardless of your undergraduate major，文理背景均可）；需修过项目相关课程；GMAT/GRE 可申请豁免（量化学位 GPA 3.2/4 或 24 个月相关工作经验）',
-             prereq='官网未列硬性先修（提供 Analytics Bridge 数理与编程衔接课）；偏好统计、微积分与编程接触',
-             note='STEM 指定、华盛顿特区就业圈；UIMS/UFDA/UBAD 的统计 + 编程课程匹配；非量化背景需补统计与编程。',
-             url='https://www.rhsmith.umd.edu/programs/business-masters/academics/business-analytics-ai-person'),
-        dict(id='UMD-MSF', name='MS in Finance', name_cn='金融学硕士', field='金融', tpl='FIN',
-             background='认可学士学位（偏好定量背景）；GMAT/GRE required，可申请豁免（量化学位 GPA 3.2/4 + 或 24 个月相关工作经验）',
-             prereq='官网：偏好定量课程（微积分、统计、会计与金融基础）',
-             note='STEM 指定；UECF/UFDA 最对口；UACC 会计背景需补公司金融与定量课程。',
-             url='https://www.rhsmith.umd.edu/programs/business-masters/academics/finance'),
-        dict(id='UMD-MSA', name='MS in Accounting', name_cn='会计学硕士', field='会计', tpl='ACC',
-             background='认可学士学位；官网：会计硕士（MSA）不要求 GMAT/GRE；会计背景本科生可直接申',
-             prereq='需完成会计核心先修（财务会计、管理会计、审计、税务等，官网列有先修清单）',
-             note='UACC 的会计核心课全序列对口；其他商科专业需补 4–6 门会计先修。',
-             url='https://www.rhsmith.umd.edu/programs/business-masters/academics/accounting'),
-        dict(id='UMD-MIM', name='MS in Management Studies (MiM)', name_cn='管理学研究硕士', field='管理', tpl='MGMT',
-             background='认可学士学位（不限专业，面向早期职业/转换型申请者）；官网：MiM 不要求 GMAT/GRE',
-             prereq='无硬性先修；管理通才课程',
-             note='转换型管理项目：UBAD/UIBL/UMGT 最对口；商科各专业均为 A/B 档可申。',
-             url='https://www.rhsmith.umd.edu/programs/business-masters/academics/management-studies'),
     ])
 
     # ================================================================ 伊利诺伊大学厄巴纳-香槟分校 Gies 商学院（1 个项目）
