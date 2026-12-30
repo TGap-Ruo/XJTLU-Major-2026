@@ -4,7 +4,7 @@
 
 - **线上站点**：<http://114.55.102.209:8000/>
 - **技术形态**：纯静态 HTML + CSS + 原生 JavaScript，无需后端或数据库
-- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；129 个硕士目标项目，覆盖 41 所海外及港新高校（含澳大利亚、加拿大、丹麦、芬兰）
+- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；129 个工科硕士目标项目覆盖 41 所高校；11 个商科专业 × 8 所商学院 92 个商科硕士项目
 
 ## 页面与功能
 
@@ -14,7 +14,8 @@
 | `majors.html` | 专业总览：按学院、学科门类、学位筛选全部本科专业；移动端筛选栏可收起 |
 | `major.html` | 专业详情：培养目标、课程结构、升学 / 就业信息与对应培养方案文件 |
 | `compare.html` | 工科课程对比：在 14 个工科专业之间并排比较课程覆盖与差异 |
-| `masters.html` | 硕士申请匹配：按本科专业查看硕士项目匹配度、先修缺口、GRE 口径、项目总结与差距建议 |
+| `masters.html` | 硕士申请匹配（工科）：按本科专业查看硕士项目匹配度、先修缺口、GRE 口径、项目总结与差距建议 |
+| `bmasters.html` | 商科硕士匹配：IBSS 10 个商科专业 + 太仓智能供应链，覆盖 8 所商学院 92 个硕士项目（会计、金融、经济、管理、营销、商业分析、供应链、精算、金融科技、房地产、ESG、人力资源） |
 | `about.html` | 关于与源文件：数据来源、培养方案 PDF、免责声明与使用说明 |
 
 ### 硕士申请匹配页说明
@@ -25,11 +26,18 @@
 - GRE 按官网口径细分为：`必须提交`、`部分申请人必须`、`推荐但不强制`、`可选提交`、`明确不要求`、`官网未列 GRE`。
 - 每个专业页顶部自动生成“这个专业大概可以申请哪些硕士项目”的 A/B/C 代表项目，并保留手写方向总结。
 
+### 商科硕士匹配页说明
+
+- 覆盖 11 个商科专业：会计学、国际商务（含语言）、工商管理、市场营销、数字与智能营销、人力资源管理（人力与人才分析）、经济学、经济与金融、金融学（金融与数据分析）、信息管理与信息系统（以上 IBSS），以及太仓智能金融与商业学院的供应链管理（智能供应链）。
+- 8 所商学院 92 个项目：香港大学（12）、香港科技大学（11）、香港中文大学（11）、新加坡国立大学（9）、南洋理工大学（7）、华威大学（17）、曼彻斯特大学（13）、新南威尔士大学（12）。院校数刻意少于工科（41 所），单校项目覆盖面更宽。
+- 用 8 类先修能力（数学与统计 Q、经济学原理 E、金融与财务 F、会计与审计 A、管理/战略/运营 M、市场营销 K、数据分析与编程 D、研究方法与论文 R）做 0–2 级课程覆盖匹配，评分与等级规则和工科页一致。
+- 转换型项目（Warwick Business with X、UNSW Master of Commerce / Professional Accounting 等官网写明不限本科专业）用 CONV 模板，只要求管理类基础，因此所有商科专业判 A —— 语义是“可直接申”，不代表录取。
+
 ## 目录结构
 
 ```text
 .
-├── index.html / majors.html / major.html / compare.html / masters.html / about.html
+├── index.html / majors.html / major.html / compare.html / masters.html / bmasters.html / about.html
 ├── assets/
 │   ├── css/                 # 全站样式
 │   ├── js/                  # 页面交互与渲染脚本
@@ -38,9 +46,12 @@
 │   ├── programmes.json      # 本科专业结构化数据（59 个专业）
 │   ├── programmes.js        # programmes.json 的 window 导出，供页面直接加载
 │   ├── masters.json         # 14 个工科专业 + 129 个硕士项目匹配数据
-│   └── masters.js           # masters.json 的 window.MASTERS_DATA 导出
+│   ├── bmasters.json        # 11 个商科专业 + 92 个商科硕士项目匹配数据
+│   ├── masters.js           # masters.json 的 window.MASTERS_DATA 导出
+│   └── bmasters.js          # bmasters.json 的 window.BMASTERS_DATA 导出
 ├── scripts/
-│   └── build_masters.py     # 生成 masters.json / masters.js 的数据构建脚本
+│   ├── build_masters.py     # 生成 masters.json / masters.js 的数据构建脚本
+│   └── build_bmasters.py    # 生成 bmasters.json / bmasters.js 的数据构建脚本
 ├── files/                   # 培养方案（Programme Specification）与就业报告 PDF
 └── README.md
 ```
@@ -63,10 +74,13 @@ python3 -m http.server 8123
 - `GRE` / `DEFAULT_GRE`：按项目 ID 维护 GRE 状态与细则；
 - `SUMMARIES`：每个本科专业的手写方向总结。
 
+商科硕士匹配数据维护在 `scripts/build_bmasters.py`：`CATS` 8 类商科能力、`TPL` 匹配模板（FIN / AF / ACC / ACCAN / ECON / FINEC / QFIN / FINTECH / BA / MKT / MKTAN / SCM / HRM / MGMT / IB / ESG / DIGI / ENT / REST / ACTU / ISM / WM / ACCS / CONV）、`MAJORS` 11 个商科专业画像、`S(...)` 按学校批量添加项目。
+
 修改后执行：
 
 ```bash
 python3 scripts/build_masters.py
+python3 scripts/build_bmasters.py
 ```
 
 脚本会依据自身位置定位 `data/`，同时重写 `data/masters.json` 与 `data/masters.js`（无需硬编码本机路径）。如果更新了静态资源，记得同步调整页面里的 `?v=YYYYMMDDx` 缓存版本号。
