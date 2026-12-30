@@ -1006,20 +1006,6 @@ add(tmpl='eee', id='UWO-ECE', uni='University of Waterloo', uni_cn='滑铁卢大
  gpa_lang='75%（最后两年）；IELTS 6.5（写/说 6.0）', gre='—',
  note='电子/电气/通信/机电/微电子背景对口；CS/数据背景需有电子或系统课程；75% 均分门槛相对友好。',
  url='https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/electrical-and-computer-engineering-master-engineering-meng')
-add(tmpl='cs_strict_math', id='AALTO-CS', uni='Aalto University', uni_cn='阿尔托大学', country='芬兰',
- name='Master’s Programme in Computer, Communication and Information Sciences – Computer Science', name_cn='计算机科学硕士（CCIS）', field='CS',
- background='相关学士；评估依据：学业成绩（中国内地申请人近年参考线 GPA 3.5/4 或 85/100）、既往课程相关性、院校认可度。',
- prereq='要求大学阶段完成：数学（线代、微积分、概率统计、离散数学）、良好编程、算法与数据结构、数据库、计算理论、操作系统/计算机网络/分布式系统、软件工程；CS/软工/通信/电子本科优先，其他工程背景需足够上述课程。',
- gpa_lang='中国内地参考 GPA 3.5/4 或 85/100（择优，非保证录取）；IELTS 6.5（写作 5.5）', gre='—',
- note='课程要求最细的项目之一：UCST/UICS/UAIT-TC 最对口；UAIT-SIP/UDMT/UINT/UDSB 缺 OS/网络/数据库/计算理论等需补课；均分需高（85+）。',
- url='https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology')
-add(tmpl='eee', id='DTU-EE', uni='Technical University of Denmark', uni_cn='丹麦技术大学', country='丹麦',
- name='MSc in Electrical Engineering', name_cn='电气工程硕士', field='EEE',
- background='相关学士（工程或理科，学位须 <10 年）；须在相关领域完成至少 95 ECTS，按组别核对：数学/统计 30、物理 10、电子 20、自动化/控制 15、电磁/信号处理 15、编程 5。',
- prereq='严格按 ECTS 组别审核：数学统计 30、物理 10、电子 20、控制 15、电磁与信号 15、编程 5；不足需在申请前补修。',
- gpa_lang='相关学士且满足 ECTS 组别；IELTS 6.5 / TOEFL 按 DTU 语言要求', gre='—',
- note='UEST/UTEL/UEEA/UMRS 可按组别逐项核对（数学/控制/信号较接近）；CS/AI/数据科学背景通常电子/电磁学分不足，不建议。',
- url='https://www.dtu.dk/english/education/graduate/msc-programmes/electrical-engineering/prerequisites')
 
 
 # GRE 状态：required / required_for_specific / recommended / optional / not_required / not_seen
@@ -1123,13 +1109,6 @@ add(tmpl='energy_sys', id='KTH-SEE', uni='KTH Royal Institute of Technology', un
  note='KTH 能源工程硕士（太阳能、发电、能源系统转型）。四项先修是硬门槛：XJTLU 课程表里只有 UIME 的 Thermodynamics and Fluid Mechanics 同时覆盖热力学+流体，但仍缺传热与编程，故只对 UIME 评估（B）；机械电子只有流体力学、无热力学/传热，电气强电方向无热流基础，均不纳入。',
  url='https://www.kth.se/en/studies/master/sustainable-energy-engineering',
  exclude=['UMRS','UEST','UEEA','UMSE','UINT','UTEL','URBE','UCST','UICS','UAIT-TC','UAIT-SIP','UDSB','UDMT'])
-add(tmpl='chem_proc', id='DTU-CBE', uni='Technical University of Denmark', uni_cn='丹麦技术大学', country='丹麦',
- name='MSc Chemical and Biochemical Engineering', name_cn='化学与生物化学工程硕士', field='过程/化工',
- background='相关工程/理工学士（毕业不超过 10 年）；数学 20–25 ECTS、化学 20–25 ECTS、热力学与物理化学 10–15 ECTS、物理 10–15 ECTS。',
- prereq='数学 + 化学 + 热力学/物理化学 + 物理 组合学分。',
- gpa_lang='相关学士；雅思 6.5', gre='不需要',
- note='DTU 化工与生化主力项目。学分构成以化学/物理化学为主，XJTLU 工科不满足化学学分，按模型评估为 D（跨度大）。',
- url='https://www.dtu.dk/english/education/graduate/msc-programmes/chemical-and-biochemical-engineering', exclude=_PE_EXCL_CS)
 add(tmpl='chem_proc', id='HKUST-CBME', uni='HKUST', uni_cn='香港科技大学', country='中国香港',
  name='MSc in Chemical and Biomolecular Engineering', name_cn='化学与生物分子工程硕士', field='过程/化工',
  background='化学工程学士或相关学科二等荣誉学位；或具化工相关经验的专业人士。',
@@ -1160,20 +1139,6 @@ add(tmpl='emb_iot', id='UCL-IOT', uni='University College London', uni_cn='伦�
  gpa_lang='2:1；UCL 英语 Level 2', gre='不需要',
  note='UCL 计算机科学系物联网系统工程项目（物联网系统、嵌入式、无线网络、机器学习）；偏软件与系统集成，纯弱电/机械背景不建议。',
  url='https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc', exclude=['UIME'])
-add(tmpl='emb_ctrl', id='LEIC-ESCE', uni='University of Leicester', uni_cn='莱斯特大学', country='英国',
- name='Embedded Systems and Control Engineering MSc', name_cn='嵌入式系统与控制工程硕士', field='嵌入式/控制',
- background='相关学科 2:2 即可（电子、计算机、控制、机械/机电等相关工程或物理背景）。',
- prereq='相关工程/物理本科；控制 + 嵌入式系统模块。',
- gpa_lang='2:2（门槛较低）；IELTS 6.0', gre='不需要',
- note='莱斯特工程学院课程，覆盖嵌入式系统、实时控制、数字信号处理与 FPGA；适合做保底；UIME 机械背景在此也属相关学科。',
- url='https://le.ac.uk/courses/embedded-systems-and-control-engineering-msc/2026')
-add(tmpl='emb_ee', id='COV-ESE', uni='Coventry University', uni_cn='考文垂大学', country='英国',
- name='Embedded Systems Engineering MSc', name_cn='嵌入式系统工程硕士', field='嵌入式',
- background='2:2，相关学科（电子、计算机、工程等）。',
- prereq='电子/计算机/工程相关 2:2。',
- gpa_lang='2:2（门槛较低）；IELTS 6.5（各项 5.5）', gre='不需要',
- note='以工程实践与行业项目为主，门槛低；作为嵌入式方向的保底选择。',
- url='https://www.coventry.ac.uk/course-structure/pg/ees/embedded-systems-engineering-msc/')
 add(tmpl='emb_kth', id='KTH-EMB', uni='KTH Royal Institute of Technology', uni_cn='KTH 瑞典皇家理工学院', country='瑞典',
  name='MSc Embedded Systems', name_cn='嵌入式系统硕士', field='嵌入式',
  background='180 ECTS 的电气工程/计算机工程/计算机科学/ICT 学士；数学≥30 ECTS（单变量微积分、线性代数、概率统计，另需多变量微积分或离散数学）；电子/计算机工程/CS 相关≥60 ECTS；编程≥6 ECTS（C/C++ 优先）；计算机体系结构≥6 ECTS；数字设计基础。',
@@ -1181,13 +1146,6 @@ add(tmpl='emb_kth', id='KTH-EMB', uni='KTH Royal Institute of Technology', uni_c
  gpa_lang='IELTS 6.5；数学与课程学分要求严格', gre='不需要',
  note='两条 track：Embedded Electronics（电路板/ASIC/FPGA）与 Embedded Systems Design（嵌入式平台与实时软件）。数学学分（30 ECTS）是硬门槛；UEST/UTEL/UEEA/UMRS 匹配（UMSE 微处理器仅单门 2.5 学分、数学 5 学分，判 C 需补嵌入式与数学），AI/数据类专业缺电子学分与数学深度需补。',
  url='https://www.kth.se/en/studies/master/embedded-systems', exclude=['UIME'])
-add(tmpl='emb_sys', id='TUE-EMB', uni='Eindhoven University of Technology', uni_cn='埃因霍温理工大学（TU/e）', country='荷兰',
- name='MSc Embedded Systems', name_cn='嵌入式系统硕士', field='嵌入式',
- background='计算机科学或电气工程学士（国际学位须招生委员会审核）；数学≥20 EC（线代、微积分、概率统计、离散数学）、计算机体系结构、编程（C）；并在 6 门中至少 3 门有扎实基础：数据结构与算法、软件开发、信号处理、操作系统、数字系统与电路、系统与控制。',
- prereq='数学 20EC + 计算机体系结构 + C 编程 + 6 门中 3 门（DSA/软件/信号处理/OS/数字电路/控制）。',
- gpa_lang='IELTS 6.5（各项 6.0）；本科 CGPA 75%+ 档', gre='不需要',
- note='荷兰嵌入式强校（ES 硕士），课程含嵌入式系统、实时调度、VLSI/FPGA、汽车与工业嵌入式；需 CS/EE 本科背景，跨专业需 pre-master。',
- url='https://www.tue.nl/en/education/graduate-school/master-embedded-systems/', exclude=['UIME'])
 add(tmpl='emb_sys', id='TUD-CESE', uni='Delft University of Technology', uni_cn='代尔夫特理工大学', country='荷兰',
  name='MSc Computer & Embedded Systems Engineering', name_cn='计算机与嵌入式系统工程硕士', field='嵌入式',
  background='相关学士（EE/CS 方向），本科 CGPA ≥75%；项目按 EE→嵌入式硬件、CS→软件系统双向衔接，偏好有计算机体系结构、数字系统与编程基础。',
@@ -1248,7 +1206,7 @@ for t in T:
 
 out = {
   'updated': '2026-12-30',
-  'scope': '西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典、丹麦、芬兰。',
+  'scope': '西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典。',
   'method': '基于各校官网公布的 degree background / prerequisite courses，抽象为 10 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路、化学/化工过程、嵌入式/微处理器/实时系统），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。',
   'categories': {
     'M': '数学/统计', 'P': '编程/软件', 'D': '数据结构/算法/CS 核心', 'A': 'AI/ML/数据',

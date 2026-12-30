@@ -132,7 +132,10 @@ def add(**kw):
 
 def S(uni, uni_cn, country, gpa_lang, gre, gre_status, items):
     for it in items:
-        add(uni=uni, uni_cn=uni_cn, country=country, gpa_lang=gpa_lang, gre=gre, gre_status=gre_status, **it)
+        it = dict(it)
+        gs = it.pop('gre_status', gre_status)
+        gg = it.pop('gre', gre)
+        add(uni=uni, uni_cn=uni_cn, country=country, gpa_lang=gpa_lang, gre=gg, gre_status=gs, **it)
 
 # ================================================================ 香港大学 HKU Business School（12 个项目）
 HKU_GPA = 'IELTS 6.0（各单项≥5.5）/ TOEFL 80（2026-01-21 前考）或新分制 4.5；本科全英文授课可免'

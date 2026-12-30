@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "scope": "西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典、丹麦、芬兰。",
+ "scope": "西浦人工智能与先进技术学院（AIAT）10 个工科专业 + 太仓工科（URBE/UIME/UINT/UMSE，含已在 AIAT 的 UAIT-TC/UDSB），共 14 个本科专业；目标项目覆盖英国、中国香港、新加坡、澳大利亚、加拿大、美国、瑞士、荷兰、德国、瑞典。",
  "method": "基于各校官网公布的 degree background / prerequisite courses，抽象为 10 类先修能力（数学、编程、CS 核心、AI、电子、信号、机械机器人与控制、集成电路、化学/化工过程、嵌入式/微处理器/实时系统），按 XJTLU 官方培养方案的课程覆盖程度做 0–2 级匹配；分数为课程匹配度而非录取概率。",
  "categories": {
   "M": "数学/统计",
@@ -7710,74 +7710,6 @@
    }
   },
   {
-   "id": "AALTO-CS",
-   "uni": "Aalto University",
-   "uni_cn": "阿尔托大学",
-   "country": "芬兰",
-   "name": "Master’s Programme in Computer, Communication and Information Sciences – Computer Science",
-   "name_cn": "计算机科学硕士（CCIS）",
-   "field": "CS",
-   "background": "相关学士；评估依据：学业成绩（中国内地申请人近年参考线 GPA 3.5/4 或 85/100）、既往课程相关性、院校认可度。",
-   "prereq": "要求大学阶段完成：数学（线代、微积分、概率统计、离散数学）、良好编程、算法与数据结构、数据库、计算理论、操作系统/计算机网络/分布式系统、软件工程；CS/软工/通信/电子本科优先，其他工程背景需足够上述课程。",
-   "gpa_lang": "中国内地参考 GPA 3.5/4 或 85/100（择优，非保证录取）；IELTS 6.5（写作 5.5）",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "课程要求最细的项目之一：UCST/UICS/UAIT-TC 最对口；UAIT-SIP/UDMT/UINT/UDSB 缺 OS/网络/数据库/计算理论等需补课；均分需高（85+）。",
-   "url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
-   "req": {
-    "M": 2,
-    "P": 2,
-    "D": 2
-   },
-   "weights": {
-    "M": 30,
-    "P": 20,
-    "D": 50
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "grade": {
-    "ielts": "6.5",
-    "gpa": "3.5"
-   }
-  },
-  {
-   "id": "DTU-EE",
-   "uni": "Technical University of Denmark",
-   "uni_cn": "丹麦技术大学",
-   "country": "丹麦",
-   "name": "MSc in Electrical Engineering",
-   "name_cn": "电气工程硕士",
-   "field": "EEE",
-   "background": "相关学士（工程或理科，学位须 <10 年）；须在相关领域完成至少 95 ECTS，按组别核对：数学/统计 30、物理 10、电子 20、自动化/控制 15、电磁/信号处理 15、编程 5。",
-   "prereq": "严格按 ECTS 组别审核：数学统计 30、物理 10、电子 20、控制 15、电磁与信号 15、编程 5；不足需在申请前补修。",
-   "gpa_lang": "相关学士且满足 ECTS 组别；IELTS 6.5 / TOEFL 按 DTU 语言要求",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "UEST/UTEL/UEEA/UMRS 可按组别逐项核对（数学/控制/信号较接近）；CS/AI/数据科学背景通常电子/电磁学分不足，不建议。",
-   "url": "https://www.dtu.dk/english/education/graduate/msc-programmes/electrical-engineering/prerequisites",
-   "req": {
-    "M": 2,
-    "P": 1,
-    "D": 1,
-    "E": 2,
-    "S": 1,
-    "R": 1
-   },
-   "weights": {
-    "M": 20,
-    "P": 5,
-    "D": 5,
-    "E": 55,
-    "S": 10,
-    "R": 5
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "credit_gate": true,
-   "grade": {
-    "ielts": "6.5"
-   }
-  },
-  {
    "id": "ICL-ACE",
    "uni": "Imperial College London",
    "uni_cn": "帝国理工学院",
@@ -8021,45 +7953,6 @@
    }
   },
   {
-   "id": "DTU-CBE",
-   "uni": "Technical University of Denmark",
-   "uni_cn": "丹麦技术大学",
-   "country": "丹麦",
-   "name": "MSc Chemical and Biochemical Engineering",
-   "name_cn": "化学与生物化学工程硕士",
-   "field": "过程/化工",
-   "background": "相关工程/理工学士（毕业不超过 10 年）；数学 20–25 ECTS、化学 20–25 ECTS、热力学与物理化学 10–15 ECTS、物理 10–15 ECTS。",
-   "prereq": "数学 + 化学 + 热力学/物理化学 + 物理 组合学分。",
-   "gpa_lang": "相关学士；雅思 6.5",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "DTU 化工与生化主力项目。学分构成以化学/物理化学为主，XJTLU 工科不满足化学学分，按模型评估为 D（跨度大）。",
-   "url": "https://www.dtu.dk/english/education/graduate/msc-programmes/chemical-and-biochemical-engineering",
-   "exclude": [
-    "UCST",
-    "UICS",
-    "UAIT-TC",
-    "UAIT-SIP",
-    "UDSB",
-    "UDMT"
-   ],
-   "req": {
-    "C": 2,
-    "M": 1,
-    "R": 1
-   },
-   "weights": {
-    "C": 50,
-    "M": 20,
-    "R": 30
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "credit_gate": true,
-   "grade": {
-    "ielts": "6.5"
-   }
-  },
-  {
    "id": "HKUST-CBME",
    "uni": "HKUST",
    "uni_cn": "香港科技大学",
@@ -8213,73 +8106,6 @@
    }
   },
   {
-   "id": "LEIC-ESCE",
-   "uni": "University of Leicester",
-   "uni_cn": "莱斯特大学",
-   "country": "英国",
-   "name": "Embedded Systems and Control Engineering MSc",
-   "name_cn": "嵌入式系统与控制工程硕士",
-   "field": "嵌入式/控制",
-   "background": "相关学科 2:2 即可（电子、计算机、控制、机械/机电等相关工程或物理背景）。",
-   "prereq": "相关工程/物理本科；控制 + 嵌入式系统模块。",
-   "gpa_lang": "2:2（门槛较低）；IELTS 6.0",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "莱斯特工程学院课程，覆盖嵌入式系统、实时控制、数字信号处理与 FPGA；适合做保底；UIME 机械背景在此也属相关学科。",
-   "url": "https://le.ac.uk/courses/embedded-systems-and-control-engineering-msc/2026",
-   "req": {
-    "B": 1,
-    "R": 1,
-    "M": 1,
-    "P": 1
-   },
-   "weights": {
-    "B": 25,
-    "R": 30,
-    "M": 20,
-    "P": 15,
-    "E": 10
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "grade": {
-    "cls": "2:2",
-    "ielts": "6.0"
-   }
-  },
-  {
-   "id": "COV-ESE",
-   "uni": "Coventry University",
-   "uni_cn": "考文垂大学",
-   "country": "英国",
-   "name": "Embedded Systems Engineering MSc",
-   "name_cn": "嵌入式系统工程硕士",
-   "field": "嵌入式",
-   "background": "2:2，相关学科（电子、计算机、工程等）。",
-   "prereq": "电子/计算机/工程相关 2:2。",
-   "gpa_lang": "2:2（门槛较低）；IELTS 6.5（各项 5.5）",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "以工程实践与行业项目为主，门槛低；作为嵌入式方向的保底选择。",
-   "url": "https://www.coventry.ac.uk/course-structure/pg/ees/embedded-systems-engineering-msc/",
-   "req": {
-    "B": 2,
-    "E": 1,
-    "M": 1,
-    "P": 1
-   },
-   "weights": {
-    "B": 30,
-    "E": 25,
-    "M": 20,
-    "P": 25
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "grade": {
-    "cls": "2:2",
-    "ielts": "6.5"
-   }
-  },
-  {
    "id": "KTH-EMB",
    "uni": "KTH Royal Institute of Technology",
    "uni_cn": "KTH 瑞典皇家理工学院",
@@ -8315,44 +8141,6 @@
    "credit_gate": true,
    "grade": {
     "ielts": "6.5"
-   }
-  },
-  {
-   "id": "TUE-EMB",
-   "uni": "Eindhoven University of Technology",
-   "uni_cn": "埃因霍温理工大学（TU/e）",
-   "country": "荷兰",
-   "name": "MSc Embedded Systems",
-   "name_cn": "嵌入式系统硕士",
-   "field": "嵌入式",
-   "background": "计算机科学或电气工程学士（国际学位须招生委员会审核）；数学≥20 EC（线代、微积分、概率统计、离散数学）、计算机体系结构、编程（C）；并在 6 门中至少 3 门有扎实基础：数据结构与算法、软件开发、信号处理、操作系统、数字系统与电路、系统与控制。",
-   "prereq": "数学 20EC + 计算机体系结构 + C 编程 + 6 门中 3 门（DSA/软件/信号处理/OS/数字电路/控制）。",
-   "gpa_lang": "IELTS 6.5（各项 6.0）；本科 CGPA 75%+ 档",
-   "gre": "项目页申请要求未列 GRE；按不提交准备，如申请页/当年政策新增要求则以官网为准。",
-   "note": "荷兰嵌入式强校（ES 硕士），课程含嵌入式系统、实时调度、VLSI/FPGA、汽车与工业嵌入式；需 CS/EE 本科背景，跨专业需 pre-master。",
-   "url": "https://www.tue.nl/en/education/graduate-school/master-embedded-systems/",
-   "exclude": [
-    "UIME"
-   ],
-   "req": {
-    "B": 2,
-    "P": 1,
-    "D": 1,
-    "E": 1,
-    "M": 1
-   },
-   "weights": {
-    "B": 35,
-    "P": 20,
-    "D": 20,
-    "E": 15,
-    "M": 10
-   },
-   "gre_status": "not_seen",
-   "checked": "2026-12-30",
-   "grade": {
-    "ielts": "6.5",
-    "gpa": "7"
    }
   },
   {

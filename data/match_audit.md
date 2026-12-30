@@ -7,14 +7,14 @@
 
 ## 工科硕士匹配（`masters.json`）
 
-- 专业 14 × 项目 146；可申组合 1935（X 不适用 109）
-- 等级分布：A 434（占可申 22%）/ B 404 / C 491 / D 606
-- 100 分组合 427 个（占可申 22%）；≥80% 可申专业为 A 的饱和项目 12 个
-- 学分门槛(credit_gate) 项目 9 个；CONV 转换型 8 个
-  - credit_gate：ED-DS、TUM-ROBO、KTH-SCR、KTH-EPE、DTU-EE、KTH-CEEE、KTH-SEE、DTU-CBE、KTH-EMB
+- 专业 14 × 项目 140；可申组合 1858（X 不适用 102）
+- 等级分布：A 408（占可申 22%）/ B 393 / C 473 / D 584
+- 100 分组合 401 个（占可申 22%）；≥80% 可申专业为 A 的饱和项目 12 个
+- 学分门槛(credit_gate) 项目 7 个；CONV 转换型 8 个
+  - credit_gate：ED-DS、TUM-ROBO、KTH-SCR、KTH-EPE、KTH-CEEE、KTH-SEE、KTH-EMB
   - CONV：ICL-CS、UCL-CS、BRIST-CS、NEU-CS、NUS-MCOMP-GT、UPENN-MASCS、GLA-SD、BHM-CS
 
-### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 131 组；另有 3 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
+### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 125 组；另有 3 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
 
 > 「同句」= note 同一句中既提及该专业又含负面措辞，**真矛盾候选，优先复核**；「同段/泛述」多为 note 针对其他专业的表述被关键词误伤。
@@ -38,7 +38,6 @@
 | OXF-STAT | UAIT-SIP | B | 82 | 不建议 | 泛述 |
 | CAM-ACS | UAIT-SIP | B | 78 | 不建议 | 泛述 |
 | POLYU-EE | UAIT-SIP | B | 90 | 跨度大 | 同段 |
-| DTU-EE | UAIT-SIP | B | 90 | 不建议 | 泛述 |
 | UCL-IOT | UAIT-SIP | A | 100 | 不建议 | 泛述 |
 | MAN-ACS | UDMT | A | 100 | 跨度大 | 泛述 |
 | SHEF-ACS | UDMT | A | 100 | 跨度大 | 泛述 |
@@ -63,7 +62,6 @@
 | GLA-SD | UMRS | A | 100 | 不适用 | 泛述 |
 | BHM-CS | UMRS | A | 100 | 不适用 | 泛述 |
 | POLYU-EE | UMRS | A | 100 | 跨度大 | 同段 |
-| DTU-EE | UMRS | A | 100 | 不建议 | 同段 |
 | SHEF-PSLP | UMRS | B | 80 | 不建议 | 泛述 |
 | UCL-IOT | UMRS | A | 100 | 不建议 | 泛述 |
 | ICL-CS | UEST | A | 100 | 不适用 | 泛述 |
@@ -75,7 +73,6 @@
 | GLA-SD | UEST | A | 100 | 不适用 | 泛述 |
 | BHM-CS | UEST | A | 100 | 不适用 | 泛述 |
 | POLYU-EE | UEST | A | 100 | 跨度大 | 同段 |
-| DTU-EE | UEST | A | 100 | 不建议 | 同段 |
 | SHEF-PSLP | UEST | B | 80 | 不建议 | 泛述 |
 | UCL-IOT | UEST | A | 100 | 不建议 | 泛述 |
 | ICL-CS | UEEA | A | 100 | 不适用 | 泛述 |
@@ -87,7 +84,6 @@
 | GLA-SD | UEEA | A | 100 | 不适用 | 泛述 |
 | BHM-CS | UEEA | A | 100 | 不适用 | 泛述 |
 | POLYU-EE | UEEA | A | 100 | 跨度大 | 同段 |
-| DTU-EE | UEEA | A | 100 | 不建议 | 同段 |
 | SHEF-PSLP | UEEA | B | 80 | 不建议 | 泛述 |
 | UCL-IOT | UEEA | A | 100 | 不建议 | 泛述 |
 | MAN-ACS | UCST | A | 100 | 跨度大 | 泛述 |
@@ -108,7 +104,6 @@
 | GLA-SD | UTEL | A | 100 | 不适用 | 泛述 |
 | BHM-CS | UTEL | A | 100 | 不适用 | 泛述 |
 | POLYU-EE | UTEL | A | 100 | 跨度大 | 同段 |
-| DTU-EE | UTEL | A | 100 | 不建议 | 同段 |
 | SHEF-PSLP | UTEL | B | 80 | 不建议 | 泛述 |
 | UCL-IOT | UTEL | A | 100 | 不建议 | 泛述 |
 | MAN-ACS | UICS | A | 100 | 跨度大 | 泛述 |
@@ -150,10 +145,9 @@
 | GLA-SD | UMSE | A | 100 | 不适用 | 泛述 |
 | BHM-CS | UMSE | A | 100 | 不适用 | 泛述 |
 | POLYU-EE | UMSE | B | 75 | 跨度大 | 同段 |
-| DTU-EE | UMSE | B | 75 | 不建议 | 泛述 |
 | SHEF-PSLP | UMSE | B | 80 | 不建议 | 泛述 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 128 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 118 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
 | 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
 |---|---|---|---|---|---|
@@ -173,7 +167,6 @@
 | NTU-SMM | UAIT-SIP | C | 62 | 最对口、直接匹配 | 泛述 |
 | TUM-INFO | UAIT-SIP | C | 60 | 最匹配 | 泛述 |
 | CUHK-MICRO | UAIT-SIP | D | 32 | 最对口 | 泛述 |
-| AALTO-CS | UAIT-SIP | C | 60 | 最对口 | 同段 |
 | ICL-IC | UDMT | D | 32 | 最对口 | 泛述 |
 | ED-AI | UDMT | C | 68 | 直接匹配 | 泛述 |
 | HKU-MICRO | UDMT | D | 32 | 最对口 | 泛述 |
@@ -195,7 +188,6 @@
 | TUM-INFO | UDSB | D | None | 最匹配 | 泛述 |
 | ICL-POWER | UDSB | D | 20 | 最对口 | 泛述 |
 | CUHK-MICRO | UDSB | D | 18 | 最对口 | 泛述 |
-| AALTO-CS | UDSB | C | 75 | 最对口 | 同段 |
 | LEE-EMB | UDSB | D | 50 | 最对口 | 泛述 |
 | ICL-IC | UMRS | D | 40 | 最对口 | 泛述 |
 | ED-AI | UMRS | C | 70 | 直接匹配 | 泛述 |
@@ -204,17 +196,14 @@
 | NTU-IC | UMRS | D | 40 | 最对口 | 泛述 |
 | TUM-INFO | UMRS | D | None | 最匹配 | 泛述 |
 | CUHK-MICRO | UMRS | D | 40 | 最对口 | 泛述 |
-| AALTO-CS | UMRS | C | 65 | 最对口 | 泛述 |
 | ED-AI | UEST | C | 70 | 直接匹配 | 泛述 |
 | SOT-DS | UEST | D | None | 最匹配 | 泛述 |
 | NTU-SMM | UEST | C | 62 | 最对口、直接匹配 | 泛述 |
 | TUM-INFO | UEST | D | None | 最匹配 | 泛述 |
-| AALTO-CS | UEST | C | 65 | 最对口 | 泛述 |
 | ED-AI | UEEA | C | 70 | 直接匹配 | 泛述 |
 | SOT-DS | UEEA | D | None | 最匹配 | 泛述 |
 | NTU-SMM | UEEA | C | 62 | 最对口、直接匹配 | 泛述 |
 | TUM-INFO | UEEA | D | None | 最匹配 | 泛述 |
-| AALTO-CS | UEEA | C | 65 | 最对口 | 泛述 |
 | ICL-IC | UCST | D | 32 | 最对口 | 泛述 |
 | ED-AI | UCST | C | 68 | 直接匹配 | 泛述 |
 | HKU-MICRO | UCST | D | 32 | 最对口 | 泛述 |
@@ -229,7 +218,6 @@
 | SOT-DS | UTEL | D | None | 最匹配 | 泛述 |
 | NTU-SMM | UTEL | C | 62 | 最对口、直接匹配 | 泛述 |
 | TUM-INFO | UTEL | D | None | 最匹配 | 泛述 |
-| AALTO-CS | UTEL | C | 65 | 最对口 | 泛述 |
 | ICL-IC | UICS | D | 18 | 最对口 | 泛述 |
 | ED-AI | UICS | C | 68 | 直接匹配 | 泛述 |
 | HKU-MICRO | UICS | D | 18 | 最对口 | 泛述 |
@@ -249,7 +237,6 @@
 | TUM-INFO | URBE | D | None | 最匹配 | 泛述 |
 | ICL-POWER | URBE | D | 52 | 最对口 | 泛述 |
 | CUHK-MICRO | URBE | D | 32 | 最对口 | 泛述 |
-| AALTO-CS | URBE | C | 60 | 最对口 | 泛述 |
 | UCL-PSE | URBE | C | 60 | 最对口 | 泛述 |
 | ICL-IC | UIME | D | 22 | 最对口 | 泛述 |
 | ED-AI | UIME | D | 32 | 直接匹配 | 泛述 |
@@ -262,7 +249,6 @@
 | ICL-POWER | UIME | D | 42 | 最对口 | 泛述 |
 | CUHK-MICRO | UIME | D | 22 | 最对口 | 泛述 |
 | NUS-MCOMP-GT | UIME | C | 56 | 首选 | 泛述 |
-| AALTO-CS | UIME | D | 15 | 最对口 | 泛述 |
 | UCL-PSE | UIME | C | 60 | 最对口 | 泛述 |
 | ICL-IC | UINT | D | 32 | 最对口 | 泛述 |
 | ED-AI | UINT | C | 57 | 直接匹配 | 泛述 |
@@ -275,7 +261,6 @@
 | TUM-INFO | UINT | D | None | 最匹配 | 泛述 |
 | ICL-POWER | UINT | C | 62 | 最对口 | 泛述 |
 | CUHK-MICRO | UINT | D | 32 | 最对口 | 泛述 |
-| AALTO-CS | UINT | C | 75 | 最对口 | 同段 |
 | UCL-PSE | UINT | C | 60 | 最对口 | 泛述 |
 | ED-AI | UMSE | D | 22 | 直接匹配 | 泛述 |
 | SOT-DS | UMSE | D | None | 最匹配 | 泛述 |
@@ -283,7 +268,6 @@
 | NTU-SPML | UMSE | D | 40 | 最对口 | 泛述 |
 | NTU-SMM | UMSE | C | 62 | 最对口、直接匹配 | 泛述 |
 | TUM-INFO | UMSE | D | None | 最匹配 | 泛述 |
-| AALTO-CS | UMSE | D | 25 | 最对口 | 泛述 |
 | LEE-EMB | UMSE | C | 62 | 最对口 | 泛述 |
 
 ### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 6 条见 DRIFT_ACK）
@@ -321,17 +305,17 @@
 | GLA-SD | 软件开发硕士（转专业） | 格拉斯哥大学 | 6 / 7 |
 | BHM-CS | 计算机科学硕士（转专业） | 伯明翰大学 | 6 / 7 |
 
-分数分布（按 10 分一档，可申组合）：50–59: 133，60–69: 267，70–79: 206，80–89: 300，90–99: 122，100–109: 434
+分数分布（按 10 分一档，可申组合）：50–59: 122，60–69: 255，70–79: 202，80–89: 288，90–99: 121，100–109: 408
 
 ## 商科硕士匹配（`bmasters.json`）
 
-- 专业 11 × 项目 289；可申组合 3179（X 不适用 0）
-- 等级分布：A 1290（占可申 41%）/ B 897 / C 388 / D 604
-- 100 分组合 1180 个（占可申 37%）；≥80% 可申专业为 A 的饱和项目 51 个
+- 专业 11 × 项目 302；可申组合 3322（X 不适用 0）
+- 等级分布：A 1349（占可申 41%）/ B 946 / C 398 / D 629
+- 100 分组合 1224 个（占可申 37%）；≥80% 可申专业为 A 的饱和项目 55 个
 - 学分门槛(credit_gate) 项目 0 个；CONV 转换型 14 个
   - CONV：WAR-BWAI、WAR-BWC、WAR-BWM、WAR-BWOM、WAR-BWF、WAR-DAI、WAR-IB、WAR-MGMT、MAN-IBM、MAN-IME、IMP-MIM、BRI-MGT、GLA-MGT、SOU-MGT
 
-### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 106 组；另有 9 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
+### 1) 乐观矛盾：A/B 等级但选校提示含负面措辞（待复核 125 组；另有 9 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
 
 > 「同句」= note 同一句中既提及该专业又含负面措辞，**真矛盾候选，优先复核**；「同段/泛述」多为 note 针对其他专业的表述被关键词误伤。
@@ -352,24 +336,30 @@
 | DUR-ACC | UACC | A | 100 | 跨度大 | 同段 |
 | DUR-FAF | UACC | B | 82 | 跨度大 | 同段 |
 | SOU-ACCAF | UACC | A | 100 | 不建议 | 同段 |
+| UCLA-MSBA | UACC | B | 75 | 不建议 | 泛述 |
 | BRI-ECDS | UIBL | B | 78 | 不建议 | 泛述 |
 | BHM-EADS | UIBL | B | 78 | 跨度大 | 泛述 |
+| UCLA-MSBA | UIBL | B | 75 | 不建议 | 泛述 |
 | KCL-AAFM | UBAD | B | 70 | 跨度大 | 泛述 |
 | BRI-AAS | UBAD | B | 70 | 跨度大 | 泛述 |
 | BRI-ECDS | UBAD | B | 78 | 不建议 | 泛述 |
 | BHM-EADS | UBAD | B | 78 | 跨度大 | 泛述 |
+| UCLA-MSBA | UBAD | B | 75 | 不建议 | 泛述 |
 | KCL-AAFM | UMKT | B | 70 | 跨度大 | 泛述 |
 | BRI-AAS | UMKT | B | 70 | 跨度大 | 泛述 |
 | BRI-ECDS | UMKT | B | 78 | 不建议 | 泛述 |
 | BHM-EADS | UMKT | B | 78 | 跨度大 | 泛述 |
+| UCLA-MSBA | UMKT | B | 75 | 不建议 | 泛述 |
 | KCL-AAFM | UDIM | B | 70 | 跨度大 | 泛述 |
 | BRI-AAS | UDIM | B | 70 | 跨度大 | 泛述 |
 | BRI-ECDS | UDIM | B | 78 | 不建议 | 泛述 |
 | BHM-EADS | UDIM | B | 78 | 跨度大 | 泛述 |
+| UCLA-MSBA | UDIM | B | 75 | 不建议 | 泛述 |
 | KCL-AAFM | UHRP | B | 70 | 跨度大 | 泛述 |
 | BRI-AAS | UHRP | B | 70 | 跨度大 | 泛述 |
 | BRI-ECDS | UHRP | B | 78 | 不建议 | 泛述 |
 | BHM-EADS | UHRP | B | 78 | 跨度大 | 泛述 |
+| UCLA-MSBA | UHRP | B | 75 | 不建议 | 泛述 |
 | LSE-FINEC | UECO | B | 78 | 不建议 | 同段 |
 | LSE-FINMATH | UECO | B | 82 | 不建议 | 泛述 |
 | LSE-ECON | UECO | A | 100 | 不建议 | 同段 |
@@ -387,6 +377,9 @@
 | LEE-QFIN | UECO | B | 82 | 不建议 | 泛述 |
 | SOU-ACTU | UECO | A | 100 | 不建议 | 泛述 |
 | BU-MSMFT | UECO | B | 82 | 不建议 | 泛述 |
+| UCLA-MSBA | UECO | B | 75 | 不建议 | 泛述 |
+| UCLA-MFE | UECO | B | 82 | 跨度大、不建议 | 泛述 |
+| UCB-MFE | UECO | B | 82 | 跨度大、不建议 | 泛述 |
 | HKUST-MSCECON | UECF | A | 100 | 不建议 | 同段 |
 | LSE-ACCAF | UECF | B | 82 | 跨度大 | 同段 |
 | LSE-FINEC | UECF | A | 100 | 不建议 | 同段 |
@@ -409,6 +402,9 @@
 | DUR-FAF | UECF | B | 82 | 跨度大 | 同段 |
 | SOU-ACTU | UECF | A | 100 | 不建议 | 泛述 |
 | BU-MSMFT | UECF | A | 100 | 不建议 | 同句 |
+| UCLA-MSBA | UECF | B | 75 | 不建议 | 泛述 |
+| UCLA-MFE | UECF | A | 100 | 跨度大、不建议 | 同段 |
+| UCB-MFE | UECF | A | 100 | 跨度大、不建议 | 泛述 |
 | HKUST-MSCECON | UFDA | B | 75 | 不建议 | 泛述 |
 | LSE-ACCAF | UFDA | B | 82 | 跨度大 | 同段 |
 | LSE-FINEC | UFDA | A | 100 | 不建议 | 同段 |
@@ -432,11 +428,15 @@
 | DUR-FAF | UFDA | B | 82 | 跨度大 | 同段 |
 | SOU-ACTU | UFDA | A | 100 | 不建议 | 同段 |
 | BU-MSMFT | UFDA | A | 100 | 不建议 | 同句 |
+| UCLA-MSBA | UFDA | A | 100 | 不建议 | 同段 |
+| UCLA-MFE | UFDA | A | 100 | 跨度大、不建议 | 同段 |
+| UCB-MFE | UFDA | A | 100 | 跨度大、不建议 | 同段 |
 | IMP-AIEP | UIMS | B | 82 | 不建议 | 同段 |
 | KCL-AAFM | UIMS | B | 70 | 跨度大 | 泛述 |
 | BRI-AAS | UIMS | B | 70 | 跨度大 | 泛述 |
 | BRI-ECDS | UIMS | A | 100 | 不建议 | 泛述 |
 | BHM-EADS | UIMS | A | 100 | 跨度大 | 泛述 |
+| UCLA-MSBA | UIMS | A | 100 | 不建议 | 同段 |
 | LSE-FINMATH | USCM | B | 82 | 不建议 | 泛述 |
 | IMP-RMFE | USCM | B | 82 | 不建议 | 泛述 |
 | KCL-FAP | USCM | B | 82 | 不建议 | 泛述 |
@@ -444,8 +444,11 @@
 | LEE-QFIN | USCM | B | 82 | 不建议 | 泛述 |
 | SOU-ACTU | USCM | B | 85 | 不建议 | 泛述 |
 | BU-MSMFT | USCM | B | 82 | 不建议 | 泛述 |
+| UCLA-MSBA | USCM | B | 75 | 不建议 | 泛述 |
+| UCLA-MFE | USCM | B | 82 | 跨度大、不建议 | 泛述 |
+| UCB-MFE | USCM | B | 82 | 跨度大、不建议 | 泛述 |
 
-### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 506 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
+### 2) 悲观矛盾：C/D 等级但选校提示含强正面措辞（待复核 513 组；另有 1 组句级矛盾已复核为误伤，见 CONFLICT_ACK）
 
 | 项目 | 专业 | 等级 | 分数 | 提示中的措辞 | 指向 |
 |---|---|---|---|---|---|
@@ -513,6 +516,7 @@
 | JHU-MFIN | UACC | D | 50 | 最对口 | 同段 |
 | BU-MSF | UACC | D | 50 | 最对口 | 同段 |
 | USC-MSF | UACC | D | 50 | 最对口 | 同段 |
+| UT-MSF | UACC | D | 50 | 最对口 | 同段 |
 | HKU-MSAF | UIBL | D | 48 | 最对口 | 同段 |
 | NUS-MSCACC | UIBL | D | 50 | 最对口 | 泛述 |
 | NTU-MSCACC | UIBL | D | 30 | 最对口 | 泛述 |
@@ -564,6 +568,7 @@
 | JHU-MFIN | UIBL | D | 50 | 最对口 | 泛述 |
 | BU-MSF | UIBL | D | 50 | 最对口 | 泛述 |
 | USC-MSF | UIBL | D | 50 | 最对口 | 泛述 |
+| UT-MSF | UIBL | D | 50 | 最对口 | 泛述 |
 | HKU-MSAF | UBAD | C | 65 | 最对口 | 泛述 |
 | NTU-MSCACC | UBAD | C | 65 | 最对口 | 泛述 |
 | WAR-AFM | UBAD | C | 65 | 最对口 | 泛述 |
@@ -610,6 +615,7 @@
 | JHU-MFIN | UBAD | D | 50 | 最对口 | 泛述 |
 | BU-MSF | UBAD | D | 50 | 最对口 | 泛述 |
 | USC-MSF | UBAD | D | 50 | 最对口 | 泛述 |
+| UT-MSF | UBAD | D | 50 | 最对口 | 泛述 |
 | HKU-MSAF | UMKT | C | 65 | 最对口 | 泛述 |
 | NTU-MSCACC | UMKT | C | 65 | 最对口 | 泛述 |
 | WAR-AFM | UMKT | C | 65 | 最对口 | 泛述 |
@@ -646,9 +652,6 @@
 | DUR-ACC | UMKT | C | 65 | 最对口 | 泛述 |
 | DUR-FIN | UMKT | D | 50 | 最对口 | 泛述 |
 | DUR-FAF | UMKT | C | 65 | 最对口 | 泛述 |
-| DUR-FFI | UMKT | D | 50 | 最对口 | 泛述 |
-| DUR-FCIF | UMKT | D | 50 | 最对口 | 泛述 |
-| SOU-ACCAF | UMKT | C | 65 | 最对口 | 泛述 |
 
 ### 3) 画像等级 vs 必修关联学分漂移（待复核 0 条；已人工复核并保留 3 条见 DRIFT_ACK）
 
@@ -665,7 +668,7 @@
 
 </details>
 
-### 4) 饱和项目（≥80% 可申专业判 A，51 个）
+### 4) 饱和项目（≥80% 可申专业判 A，55 个）
 
 | 项目 | 中文名 | 大学 | A 数 / 可申数 |
 |---|---|---|---|
@@ -720,8 +723,12 @@
 | SOU-PM | 项目管理理学硕士 | 南安普顿大学 | 11 / 11 |
 | SOU-MGT | 管理学理学硕士 | 南安普顿大学 | 11 / 11 |
 | BU-MIM | 管理学硕士 | 波士顿大学（Questrom 商学院） | 11 / 11 |
+| GT-MIM | 管理学硕士 | 乔治城大学（McDonough 商学院） | 11 / 11 |
+| GT-GRA | 全球不动产与基础设施硕士 | 乔治城大学（McDonough 商学院） | 10 / 11 |
+| DUKE-MMS | 管理学硕士 | 杜克大学（Fuqua 商学院） | 11 / 11 |
+| NU-MIM | 管理学硕士 | 西北大学（Kellogg 商学院） | 11 / 11 |
 
-分数分布（按 10 分一档，可申组合）：50–59: 471，60–69: 367，70–79: 321，80–89: 597，90–99: 110，100–109: 1180
+分数分布（按 10 分一档，可申组合）：50–59: 492，60–69: 377，70–79: 324，80–89: 643，90–99: 125，100–109: 1224
 
 ## 理科硕士匹配（`smasters.json`）
 
