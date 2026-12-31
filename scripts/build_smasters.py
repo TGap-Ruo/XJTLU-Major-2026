@@ -4,7 +4,7 @@ import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-UPDATED = '2026-12-30'
+UPDATED = '2026-12-31'
 
 CATS = {'B': '生物 / 医学', 'C': '化学', 'P': '物理', 'M': '数学', 'S': '统计 / 数据', 'D': '编程 / 计算', 'E': '环境 / 地球', 'R': '研究 / 实验'}
 CAT_ORDER = ['B', 'C', 'P', 'M', 'S', 'D', 'E', 'R']
@@ -29,6 +29,14 @@ TPL = {
     'data_sci':      ({'M': 1, 'S': 2, 'D': 2}, {'M': 25, 'S': 40, 'D': 35}),
     'psych_res':     ({'B': 1, 'S': 2, 'R': 2}, {'B': 35, 'S': 35, 'R': 30}),
     'psych_conv':    ({'B': 1, 'R': 1}, {'B': 50, 'R': 50}),
+    # 心理学（UPSY）扩充方向：临床/心理健康、认知神经、组织社会、行为科学、人机交互、认知科学
+    'psych_clinical':({'B': 2, 'S': 1, 'R': 2}, {'B': 40, 'S': 20, 'R': 40}),
+    'psych_cogneuro':({'B': 2, 'S': 1, 'R': 2}, {'B': 46, 'S': 18, 'R': 36}),
+    'psych_org':     ({'B': 1, 'S': 1, 'D': 1, 'R': 2}, {'B': 35, 'S': 20, 'D': 20, 'R': 25}),
+    'psych_behav':   ({'S': 2, 'M': 1, 'D': 1, 'R': 1}, {'S': 40, 'M': 20, 'D': 20, 'R': 20}),
+    'psych_hci':     ({'D': 2, 'S': 1, 'B': 1, 'R': 1}, {'D': 50, 'S': 20, 'B': 15, 'R': 15}),
+    'psych_prof':    ({'B': 2, 'S': 2, 'R': 2}, {'B': 36, 'S': 32, 'R': 32}),
+    'cogsci':        ({'D': 2, 'M': 2, 'S': 1}, {'D': 40, 'M': 36, 'S': 24}),
     'physics':       ({'P': 2, 'M': 2}, {'P': 60, 'M': 40}),
     'math':          ({'M': 2}, {'M': 100}),
     'actuarial':     ({'M': 2, 'S': 2}, {'M': 55, 'S': 45}),
@@ -553,6 +561,225 @@ add('UCLA-MSE', UCLA, UCLA_CN, 'MS in Materials Science and Engineering', '材�
     'https://www.mse.ucla.edu/graduate-admissions/',
     gre='GRE 不要求（optional）', country='美国')
 
+# ================= 心理学（UPSY）可申硕士项目扩充（2026-12-31 核对）=================
+# 覆盖：心理学 / 心理健康·临床精神科学 / 认知神经 · 认知科学 / 组织社会 / 行为科学 / 人机交互
+ED, ED_CN = 'The University of Edinburgh', '爱丁堡大学'
+NOT, NOT_CN = 'University of Nottingham', '诺丁汉大学'
+BIR, BIR_CN = 'University of Birmingham', '伯明翰大学'
+GLA, GLA_CN = 'University of Glasgow', '格拉斯哥大学'
+BRI, BRI_CN = 'University of Bristol', '布里斯托大学'
+CMU, CMU_CN = 'Carnegie Mellon University', '卡内基梅隆大学'
+GT, GT_CN = 'Georgia Institute of Technology', '佐治亚理工学院'
+NYU, NYU_CN = 'New York University', '纽约大学'
+
+# ---- UCL（英国·G5）----
+add('UCL-HCI', UCL, UCL_CN, 'Human-Computer Interaction MSc', '人机交互', '人机交互', 'psych_hci',
+    '2:1 计算机、心理学或人因工程（ergonomics）本科，或上述相关领域（界面设计、商业 IT、产品设计）；看重相关实践/工作经历与个人陈述',
+    '心理学或计算机背景 + 人机交互/设计基础（非硬性先修）', '2:1；英语 Level 4（UCL 最高语言档）',
+    'UCL 计算机科学系设的跨学科 HCI 硕士（2 年制），官网明确把 psychology 与 ergonomics 列为接受背景，并写明面向心理学/计算机背景学生；但语言 Level 4 与 2 年学制是实际门槛，编程/交互设计在模型里为 1/2，需补 Python 与作品',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/human-computer-interaction-msc')
+add('UCL-CMHS', UCL, UCL_CN, 'Clinical Mental Health Sciences MSc', '临床精神健康科学', '心理健康 / 精神科学', 'psych_clinical',
+    '2:1 心理学或相关科学/社会科学本科，或医学/护理/作业治疗/社工等专业健康资格',
+    '心理学 2:1（或相关健康专业资格）', '2:1 心理学或相关；英语 Level 2',
+    'UCL 精神病学部（Division of Psychiatry）临床实践导向硕士，官网明写面向 psychology graduates，整合生物-心理-社会视角；无 ≥6 个月心理健康服务/临床研究经历者须加修 Clinical Mental Health double module（官网明文）',
+    'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-mental-health-sciences-msc')
+add('UCL-MHSR', UCL, UCL_CN, 'Mental Health Sciences Research MSc', '精神健康科学研究', '心理健康 / 精神科学', 'psych_clinical',
+    '2:1 心理学或相关科学/社会科学本科，另须 ≥6 个月全职心理健康服务或临床精神健康研究经历',
+    '心理学 2:1 + ≥6 个月相关经历', '2:1 心理学或相关；英语 Level 2',
+    '研究型版本（Research MSc），课程匹配与 CMHS 相同，但官网硬性要求至少 6 个月全职心理健康服务/临床研究经历——应届生需先积累实习或科研经历，可先申 CMHS',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/mental-health-sciences-research-msc-2026')
+add('UCL-CNS', UCL, UCL_CN, 'Cognitive Neuroscience MSc', '认知神经科学', '认知神经科学', 'psych_cogneuro',
+    '2:1 相关学科，官网欢迎 psychology、neuroscience、medicine、linguistics、biomedical science、philosophy、cognitive science 等背景',
+    '心理学/神经科学相关 + 统计与实验设计基础', '2:1 相关学科；英语 Level 2',
+    'UCL 认知神经科学研究所（ICN）招牌项目；官网 FAQ 明确欢迎心理学背景，并强调需统计、实验设计能力（UPSY 方法学训练正对口）；但神经科学/生物深度官网更看重，模型里生物类仅 1/2 需补神经科学模块',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/cognitive-neuroscience-msc/2025')
+# ---- KCL（英国）----
+add('KCL-MHS', KCL, KCL_CN, 'Mental Health Studies MSc', '精神健康研究', '心理健康 / 精神科学', 'psych_clinical',
+    '2:1 相关学科，官网列 Psychology、Neuroscience 或同等专业资格；心理健康领域经验为加分项非必需',
+    '心理学/神经科学 2:1', '2:1 相关学科；英语 Band B（IELTS 7.0，各项 6.5）',
+    'KCL IoPPN（欧洲最大精神病学研究与教育中心）项目：理论知识 + 可选理论或实证研究路径；官网写经验 desirable 非 essential，对应届生友好',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/mental-health-studies-msc')
+add('KCL-DPP', KCL, KCL_CN, 'Developmental Psychology & Psychopathology MSc', '发展心理学与精神病理学', '心理学', 'psych_org',
+    '2:1（60%）心理学，或行为/生物科学、医学及医学相关专业荣誉学位',
+    '心理学 2:1', '2:1（均分 60%）；英语 Band B',
+    'KCL IoPPN 发展精神病理方向：官网写面向青少年心理健康领域（学术、教育、公益、媒体、政策）或计划读博者；非 BPS 认证课程（不授予 GBC）；UPSY 的发展/变态心理+研究方法高度对口',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/developmental-psychology-psychopathology-msc')
+add('KCL-OPP', KCL, KCL_CN, 'Organisational Psychiatry & Psychology MSc', '组织精神病学与心理学', '组织与社会心理', 'psych_org',
+    '2:1 相关本科；官网强调申请者本科须修过心理学模块与研究方法（solid foundation in Psychology 必需），工作经验 desirable 非必需',
+    '心理学基础 + 研究方法模块', '2:1 相关学科；英语 Band B',
+    'KCL IoPPN 的组织精神病学与心理学硕士，是 UPSY 组织心理 + 社会/文化心理 + 方法学组合的直接对口方向；官网写明必须有心理学与研究方法的本科基础——UPSY 恰好满足，其他 13 个理科专业多为 X',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/organisational-psychiatry-and-psychology-msc')
+add('KCL-CAMH', KCL, KCL_CN, 'Child & Adolescent Mental Health MSc', '儿童与青少年精神健康', '心理健康 / 精神科学', 'psych_clinical',
+    '2:1 心理学/医学/护理/社工/教育本科，另须 1 年全职研究生阶段儿童青少年精神健康相关经历',
+    '心理学 2:1 + 1 年儿童青少年心理健康经历', '2:1（均分 60%）；英语 Band B',
+    '官网硬性要求 1 年儿童青少年心理健康领域全职经历，应届生不满足；有相关志愿服务/实习或工作后再申更现实',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/child-and-adolescent-mental-health-msc')
+add('KCL-CNEURO', KCL, KCL_CN, 'Clinical Neuroscience MSc', '临床神经科学', '认知神经科学', 'psych_cogneuro',
+    '2:1 医学或含神经生物学成分的生物学科（官网按成绩单核查 neurobiology 模块，需在个人陈述中说明）',
+    '神经生物学模块 + 2:1', '2:1 相关学科；英语 Band B',
+    '偏临床/神经生物学方向：官网要求本科含神经生物学成分；UPSY 的生理心理、神经心理、脑与行为可作部分支撑，但生物/神经深度不足（B=1/2），跨申需补神经科学/生物心理课程——认知神经方向更对口的是 UCL CNS / ED HCN',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/clinical-neuroscience-msc')
+# ---- 爱丁堡大学（英国）----
+add('ED-PR', ED, ED_CN, 'Psychological Research MSc', '心理学研究', '心理学', 'psych_res',
+    '2:1 心理学或相关学科；非心理学背景如能证明研究人类行为的能力亦可考虑',
+    '心理学 2:1 + 研究方法/统计', '2:1；IELTS 7.0（各项 6.5）',
+    '爱大心理系研究型硕士，方法学课程为核心；UPSY 的心理学方法论、心理统计、高级统计与两段研究训练（R=2）高度对口；同系另设 Psychology MScR（研究学位）',
+    'https://study.ed.ac.uk/programmes/postgraduate-taught/1035-psychological-research')
+add('ED-COGS', ED, ED_CN, 'Cognitive Science MSc', '认知科学', '人机交互 / 认知科学', 'cogsci',
+    '2:1 信息学、人工智能、认知科学、计算机、计量经济、电子工程、语言学、数学、神经科学、哲学、物理或心理学；须有编程入门经历 + 60 SCQF/30 ECTS 数学（微积分、线性代数、离散数学、概率统计）',
+    '编程入门 + 30 ECTS 数学（微积分/线代/离散/概率统计）', '2:1；IELTS 7.0（各项 6.5）',
+    '爱大信息学院认知科学硕士，官网明确接受 psychology 本科，但同时列出硬性先修：入门编程 + 30 ECTS 数学（微积分、线代、离散、概率统计）。UPSY 的数学只有心理统计（M=1）且编程为行为数据分析（D=1），缺口较大，按模型判 C——需补数学/编程再申；竞争激烈',
+    'https://study.ed.ac.uk/programmes/postgraduate-taught/108-cognitive-science')
+add('ED-HCN', ED, ED_CN, 'Human Cognitive Neuropsychology MSc', '人类认知神经心理学', '认知神经科学', 'psych_cogneuro',
+    '英国一等（First class）心理学荣誉学位或同等；非心理学背景须修过认知心理/认知神经/生物心理/临床心理并有扎实方法统计训练；官网注明竞争极激烈',
+    '一等心理学学位 + 认知/神经心理基础', '一等荣誉（First）或同等；IELTS 7.0（各项 6.5）',
+    '课程与 UPSY（神经心理、认知心理、脑与行为）高度对口，但官网门槛是 first class 且注明 extremely competitive；西浦 2:1 均分需冲 70%+ 才具竞争力',
+    'https://study.ed.ac.uk/programmes/postgraduate-taught/1054-human-cognitive-neuropsychology')
+# ---- 曼彻斯特大学（英国）----
+add('MAN-FPMH', MAN, MAN_CN, 'Forensic Psychology and Mental Health MSc', '司法心理学与精神健康', '心理健康 / 精神科学', 'psych_prof',
+    'BSc Psychology 2:1 且须 confer BPS 的 GBC（BPS 认证学位）；心理学研究方法模块与毕业论文均需 2:1；个人陈述须体现对英国司法心理学家角色/应用/动机三点的理解（审核含面试）',
+    '心理学 2:1（含 GBC）+ 研究方法与论文 2:1', '2:1 心理学（GBC）；IELTS 7.0（各项 6.5）',
+    '曼大司法心理学与心理健康硕士（BPS Stage 1 路径）；官网硬性要求 GBC——西浦心理学学位是否获 BPS 认可需向 BPS 核实（海外学位可先申 BPS graduate membership）；个人陈述须覆盖三点要求，有司法/风险人群相关经历更佳',
+    'https://www.manchester.ac.uk/study/postgraduate-certificate-diploma/postgraduate-diploma-courses/09847/msc-forensic-psychology-and-mental-health/')
+# ---- LSE（英国·G5）----
+add('LSE-OSP', LSE, LSE_CN, 'MSc Organisational and Social Psychology', '组织与社会心理学', '组织与社会心理', 'psych_org',
+    '2:1 社会科学学科（官网鼓励心理学和/或经济学强背景，整体评估）',
+    '社会科学 2:1（心理学优先）', '2:1；英语 Higher 档（LSE 最高语言档）',
+    'LSE 心理与行为科学系（PBS）组织与社会心理学硕士：UPSY 组织心理 + 社会/文化心理 + 方法学组合直接对口；LSE 竞争极强，官网明确“满足最低要求不保证录取”，建议高均分 + 高语言',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-organisational-and-social-psychology')
+add('LSE-BSC', LSE, LSE_CN, 'MSc Behavioural Science', '行为科学', '行为科学', 'psych_behav',
+    '2:1 社会科学学科（官网鼓励心理学/经济学背景，整体评估）',
+    '社会科学 2:1 + 定量基础', '2:1；英语 Higher 档',
+    'LSE PBS 行为科学硕士（另有面向在职人士的 Executive MSc）；心理 + 经济跨学科，UPSY 的心理统计、高级统计、行为数据分析（S=2, D=1）对口；竞争极强',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-behavioural-science')
+add('LSE-PPC', LSE, LSE_CN, 'MSc Psychology of Public Communication', '公共传播心理学', '社会与传播心理', 'psych_org',
+    '2:1 社会科学学科（整体评估，鼓励心理学背景）',
+    '社会科学 2:1', '2:1；英语 Higher 档',
+    'LSE PBS 前身 MSc Social and Public Communication；传播 + 心理交叉，适合 UPSY 社会/文化心理 + 研究方法背景；竞争极强',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-psychology-of-public-communication')
+add('LSE-SEP', LSE, LSE_CN, 'MSc Societal and Environmental Psychology', '社会与环境心理学', '社会与传播心理', 'psych_org',
+    '2:1 社会科学学科（整体评估）',
+    '社会科学 2:1', '2:1；英语 Higher 档',
+    'LSE PBS 环境/社会心理方向（前身 MSc Psychology of Economic Life）；适合对可持续行为、经济生活心理感兴趣的 UPSY 学生；竞争极强',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-societal-and-environmental-psychology')
+add('LSE-SCP', LSE, LSE_CN, 'MSc Social and Cultural Psychology', '社会与文化心理学', '社会与传播心理', 'psych_org',
+    '2:1 社会科学学科（官网：psychology 背景 desirable but not required）',
+    '社会科学 2:1（心理学加分）', '2:1；英语 Higher 档',
+    'LSE PBS 社会与文化心理学硕士（当代社会与文化心理、定性与定量研究方法）；UPSY 社会/文化/批判心理学 + 质性方法与统计双修，对口度高；竞争极强',
+    'https://www.lse.ac.uk/study-at-lse/graduate/msc-social-and-cultural-psychology')
+# ---- 华威大学（英国）----
+add('WAR-BES', WAR, WAR_CN, 'Behavioural and Economic Science (Science Track) MSc', '行为与经济科学（科学方向）', '行为科学', 'psych_behav',
+    '2:1 定量取向学科——官网明列 Psychology、Sociology、Mathematics、Engineering、Physics 等，不要求心理或经济先修；英语 Band B',
+    '2:1 定量相关学科（心理学可）', '2:1 相关学科；英语 Band B（IELTS 7.0，小分 6.0/6.5）',
+    '华威心理系与经济学系合办，分 Economics Track 与 Science Track：Science Track 专门面向心理学等非经济学定量背景；课程含统计（回归/ANOVA）与 R 编程、数学建模——UPSY 心理统计/高级统计对口，但官网提示需对数学方法不畏惧',
+    'https://warwick.ac.uk/fac/sci/psych/bes/admissions/')
+# ---- 牛津 / 剑桥（英国·G5）----
+add('OXF-EXPR', OXF, OXF_CN, 'MSc by Research in Experimental Psychology', '实验心理学（研究型）', '心理学', 'psych_res',
+    '一等或强 2:1 荣誉学位，心理学或与拟研究课题相关的学科；申请前须联系潜在导师并提交研究计划',
+    '心理学一等/强 2:1 + 研究计划 + 导师', '一等或强 2:1 荣誉学位；美本 GPA ≥3.5；无需 GRE',
+    '牛津实验心理学系研究型硕士（MSc by Research，另有 MSc in Psychological Research）；官网明确不要求 GRE/GMAT；UPSY 两段研究训练对口，但牛津实际录取极度看重学术成绩与导师匹配，须提前套磁',
+    'https://www.ox.ac.uk/admissions/graduate/courses/msc-research-experimental-psychology')
+add('CAM-PSY', CAM, CAM_CN, 'MPhil in Biological Science (Psychology)', '生物科学（心理学）哲学硕士', '心理学', 'psych_res',
+    'Good II.i 荣誉学位；心理学、神经科学或相关学科（生理、社会学、语言学、计算机、工程等）；美本 GPA ≥3.5',
+    '心理学/神经科学/相关学科 2:1 + 研究经历', 'Good 2:1；IELTS 7.0（听 7.0 写 7.0 读 6.5 说 7.0）',
+    '剑桥心理系 MPhil（官方课程名 MPhil in Biological Science (Psychology)，课程代码 BLPCM1），一年制研究学位，可在心理学任一方向做研究；官网明确不要求 GRE，且非心理学背景（计算机/工程/语言学等）亦可',
+    'https://www.psychol.cam.ac.uk/study/grads/prosp-stu-pg/mphil-biological-science-psychology')
+# ---- 南安普顿大学（英国）----
+add('SOT-HP', SOT, SOT_CN, 'Health Psychology MSc', '健康心理学', '心理学', 'psych_org',
+    '2:1 心理学或密切相关学科',
+    '心理学 2:1', '2:1；IELTS 6.5（各项 6.0）',
+    '南安健康心理学硕士：官网要求 2:1 心理学或密切相关学科；UPSY 健康/临床/变态心理 + 研究方法与统计对口；如志在英国 BPS 健康心理执业路径需核实 GBC',
+    'https://www.southampton.ac.uk/courses/health-psychology-masters-msc')
+# ---- 香港大学（中国香港）----
+add('HKU-MSPSY', HKU, HKU_CN, 'Master of Social Sciences in the field of Psychology', '社会科学（心理学）硕士', '心理学', 'psych_res',
+    '学士学位（官网未限心理学专业）；英语按港大研究生院要求',
+    '荣誉学士；心理学背景对口', '荣誉学士；IELTS 6.0（各项 5.5）/ TOEFL 80',
+    '港大心理系 1 年制（兼读 2 年）社会科学（心理学）硕士，60 学分（3 门必修 + capstone + 至少 5 门选修）；官网仅要求学士学位、凭面试等综合评定；UPSY 专业对口，可作为留港或读博跳板',
+    'https://psychology.hku.hk/admission-master-of-social-sciences-in-the-field-of-psychology/',
+    country='中国香港')
+add('HKU-CLPSY', HKU, HKU_CN, 'Master of Social Sciences in the field of Clinical Psychology', '社会科学（临床心理学）硕士', '心理健康 / 精神科学', 'psych_prof',
+    '心理学主修学士 + 本科阶段实证研究毕业论文（或一作实证论文）+ 具香港心理学会研究生会员资格；有相关研究/工作经验优先；可能设入学考试',
+    '心理学主修 + 实证毕业论文 + 研究生会员资格', '心理学荣誉学士；英语 IELTS 6.0（各项 5.5）',
+    '港大临床心理学硕士（专业培训 2 年制，每年名额极少）：官网要求心理学主修、实证研究论文、HKPS 研究生会员资格；实际录取以本地生与有经验者为主，内地应届生申临床方向现实选择是 UCL/KCL/爱丁堡等',
+    'https://psychology.hku.hk/admission-master-of-social-sciences-in-the-field-of-clinical-psychology/',
+    country='中国香港')
+add('HKU-APSY', HKU, HKU_CN, 'Master of Social Sciences in the field of Applied Psychology', '社会科学（应用心理学）硕士', '心理学', 'psych_org',
+    '学士学位；2026 年 9 月新开 1 年制项目，官网未限心理学专业',
+    '学士学位；心理学背景对口', '荣誉学士；IELTS 6.0（各项 5.5）',
+    '港大 2026/27 新开设的应用心理学硕士（不授予执业资格）：核心心理科学 + 高级研究方法 + 督导实习，定位医疗、教育、人力资源、公共政策、社区发展等领域；新项目首年招生，信息以官网当年页面为准',
+    'https://psychology.hku.hk/admission-master-of-social-sciences-in-the-field-of-appliedpsychology/',
+    country='中国香港')
+# ---- 南洋理工大学（新加坡）----
+add('NTU-MSCP', NTU, NTU_CN, 'Master of Science in Psychology', '心理学硕士', '心理学', 'psych_res',
+    '心理学或社会科学相关本科，2nd class lower 及以上；无需 GRE',
+    '心理学或社科相关本科', '2nd class lower（约 2:2 以上）；IELTS 6.5 / TOEFL 93',
+    'NTU 心理系 MSc Psychology：设 Thanatology（死亡与哀伤研究，亚洲首个）、Forensic Psychology（司法心理）等特色方向；官网要求心理学或社科相关本科 + 竞争性 GPA；应届生可申',
+    'https://www.ntu.edu.sg/hass/graduate-programme/master-of-science-in-psychology',
+    country='新加坡')
+add('NTU-MAAPP', NTU, NTU_CN, 'Master of Arts (Applied Psychology)', '应用心理学文学硕士', '心理健康 / 精神科学', 'psych_prof',
+    '心理学荣誉学位（优选 2nd Upper 及以上）+ 至少 2 年相关全职工作经验；须完成 12–40 小时基础咨询技能训练（教育心理/咨询心理/临床心理三个方向）',
+    '心理学荣誉学位 + 2 年相关工作经验', '心理学荣誉学位；IELTS 6.5 / TOEFL 93',
+    'NTU 应用心理学 MA（教育心理/咨询心理/临床心理）：官网硬性要求 2 年以上相关全职工作经验 + 基础咨询技能培训，并设群面；应届生不满足，工作 2 年后可再申',
+    'https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-arts-(applied-psychology)',
+    country='新加坡')
+# ---- 美国：人机交互 + 心理学 ----
+add('CMU-MHCI', CMU, CMU_CN, 'Master of Human-Computer Interaction (MHCI)', '人机交互硕士', '人机交互', 'psych_hci',
+    '官方学生手册明确“无规定本科专业”（no required discipline），任何本科专业均可申；12 个月项目',
+    '本科学位（不限专业）+ 交互设计/编程/R 等任一基础', '无最低 GPA；英语按 CMU SCS 研究生院要求',
+    'CMU HCII 旗舰 MHCI（12 个月，以 Capstone 收尾）；官方手册写明不限制本科专业，心理学 + 用户研究是典型生源；UPSY 的 S/R 训练对口，但编程与设计（D=1/2）需通过作品集与先修课程补足',
+    'https://www.hcii.cmu.edu/academics/mhci', country='美国')
+add('UW-MHCID', UW, UW_CN, 'MHCI+D — Master of Human-Computer Interaction + Design', '人机交互与设计硕士', '人机交互', 'psych_hci',
+    '本科学位（不限专业），建议 GPA 3.0+；需作品集/工作样本与 3 封推荐信',
+    '本科学位 + 设计/研究作品集', 'GPA 3.0 建议；IELTS 7.5（口语 8.0）/ TOEFL 106（口语 26）',
+    '华盛顿大学 MHCI+D：人机交互 + 设计，心理学背景可走 UX research 路线；官网语言门槛极高（IELTS 7.5 且口语 8.0），申请需作品集与 3 封推荐信',
+    'https://mhcid.uw.edu/apply/', country='美国')
+add('GT-MS-HCI', GT, GT_CN, 'MS in Human-Computer Interaction', '人机交互硕士', '人机交互', 'psych_hci',
+    '4 年制本科；官网写接受设计、计算、行为研究（心理学）等相关背景；GPA 3.0 建议（整体评审）',
+    '4 年制本科 + 行为研究/设计/计算相关背景', 'GPA 3.0 建议；IELTS 7.5 / TOEFL 100（实际录取 TOEFL 常 108+）',
+    '佐治亚理工 MS-HCI 由交互计算、工业设计、文学媒体、心理学等院系合办；官网 FAQ：GRE 已豁免、须 4 年制本科、语言门槛 IELTS 7.5/TOEFL 100；UPSY 心理+统计背景可走心理系方向',
+    'https://mshci.gatech.edu/about/faqs', country='美国')
+add('NYU-MA-PSY', NYU, NYU_CN, 'MA in Psychology', '心理学文学硕士', '心理学', 'psych_res',
+    '本科平均 B 以上；不要求心理学专业，但须修过心理学导论与统计学且成绩 B 以上',
+    '心理学导论 + 统计学（B 以上）', 'GPA 3.0+（平均 B 以上）；按 NYU GSAS 要求',
+    'NYU GSAS 心理学 MA（terminal master，为读博或强化研究能力设计）；官网明确不要求心理学本科但必须修过心理学导论与统计；UPSY 完全满足先修',
+    'https://nyu-public.courseleaf.com/graduate/arts-science/programs/psychology-ma/', country='美国')
+# ---- 心理学转换型（BPS 认证，面向非心理学背景；UPSY 已修心理学，不建议）----
+add('ED-PMH', ED, ED_CN, 'Psychology of Mental Health (Conversion) MSc', '心理健康心理学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；BPS 认证转换课程',
+    '任何学科 2:1（面向非心理学背景）', '2:1 任何学科；IELTS 7.0（各项 6.5）',
+    '爱大心理健康心理学转换课程（BPS 认证路径）：官网仅要求 2:1 任何学科；面向非心理学背景，UPSY 已修心理学本科，应申更对口的 Psychological Research MSc',
+    'https://study.ed.ac.uk/programmes/postgraduate-taught/883-psychology-of-mental-health-conversion')
+add('NOT-PCONV', NOT, NOT_CN, 'Psychology (Conversion) MSc', '心理学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科 + 等同 GCSE 数学 C 以上的数学资格；BPS 认证',
+    '任何学科 2:1（+ 基础数学）', '2:1 任何学科；IELTS 按诺丁汉标准',
+    '诺丁汉 BPS 认证转换课程（授予 GBC）；面向非心理学背景，UPSY 无需申请',
+    'https://www.nottingham.ac.uk/study/postgraduate-taught/courses/psychology-conversion-msc.html')
+add('LEE-PCONV', LEE, LEE_CN, 'Psychology (Conversion) MSc', '心理学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；BPS 认证（审核中，官网注明预计 2027 年 4 月获批）',
+    '任何学科 2:1', '2:1 任何学科；IELTS 6.5（各项 6.0）',
+    '利兹心理学转换课程：面向非心理学背景，UPSY 无需申请',
+    'https://courses.leeds.ac.uk/k438/psychology-conversion-msc')
+add('BIR-PCONV', BIR, BIR_CN, 'Psychology (Conversion) MSc', '心理学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；BPS 认证转换课程',
+    '任何学科 2:1', '2:1 任何学科；按伯明翰要求',
+    '伯明翰心理学转换课程：面向非心理学背景，UPSY 无需申请',
+    'https://www.birmingham.ac.uk/study/postgraduate/subjects/psychology-courses/psychology-conversion-msc')
+add('GLA-PCONV', GLA, GLA_CN, 'Psychology (Conversion) MSc', '心理学（转换，在线）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；2:2 需另有含论文的硕博学历；BPS 认证要求下不能以工作经验补足',
+    '任何学科 2:1', '2:1 任何学科；IELTS 6.5（各项 6.0）',
+    '格拉斯哥心理学转换课程（该 URL 为在线/远程版本页面）；面向非心理学背景，UPSY 无需申请',
+    'https://www.gla.ac.uk/postgraduate/taught/psychologyconversionmsconline/')
+add('GLA-PSC', GLA, GLA_CN, 'Psychological Science (Conversion) MSc', '心理科学（转换）', '心理学', 'psych_conv',
+    '2:2 理工科学位，或含科学模块的工程学位；社科需有科学模块；BPS 认证',
+    '2:2 理科/工程（面向非心理学）', '2:2 理科；IELTS 6.5（各项 6.5）',
+    '格拉斯哥心理科学转换课程（定量研究见长，可选认知神经或临床心理选修）；面向非心理学背景，UPSY 无需申请',
+    'https://www.gla.ac.uk/postgraduate/taught/psychologicalscienceconversion/')
+add('BRI-PCONV', BRI, BRI_CN, 'MSc Psychology (Conversion)', '心理学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；官网明确“不适合已持有心理学学士学位者”（除认证需要外）；BPS 认证',
+    '任何学科 2:1（不适合心理学本科）', '2:1 任何学科；英语 profile B',
+    '布里斯托 BPS 认证转换课程：官网写明已修心理学学士者不适用，UPSY 应绕过',
+    'https://www.bristol.ac.uk/study/postgraduate/taught/msc-psychology-conversion/')
+
 # ---- 准入名单（按学科边界，避免“只对模板打分”造成虚高）----
 GROUPS = {
     'BIO': ['SHF-MBB', 'SHF-HMG', 'SHF-CBT', 'MAN-CELL', 'MAN-CRMB', 'KCL-BMSR', 'LEE-BBE'],
@@ -562,7 +789,13 @@ GROUPS = {
     'ENV': ['SHF-ESD', 'MAN-ENVMM', 'MAN-EIA', 'LEE-SED'],
     'STAT': ['SHF-STAT', 'SHF-SFM', 'SOT-STAT', 'SOT-ORDS', 'SOT-DS', 'SOT-ACT'],
     'MATH': ['SHF-MATH', 'WAR-MATH'],
-    'PSY': ['SHF-PRM', 'SHF-PEC', 'SOT-PRM'],
+    'PSY': ['SHF-PRM', 'SOT-PRM'],
+    'PSY2': ['UCL-HCI', 'UCL-CMHS', 'UCL-MHSR', 'UCL-CNS', 'KCL-MHS', 'KCL-DPP', 'KCL-OPP', 'KCL-CAMH', 'KCL-CNEURO',
+             'ED-PR', 'ED-COGS', 'ED-HCN', 'MAN-FPMH', 'LSE-OSP', 'LSE-BSC', 'LSE-PPC', 'LSE-SEP', 'LSE-SCP', 'WAR-BES',
+             'OXF-EXPR', 'CAM-PSY', 'SOT-HP', 'HKU-MSPSY', 'HKU-CLPSY', 'HKU-APSY', 'NTU-MSCP', 'NTU-MAAPP',
+             'CMU-MHCI', 'UW-MHCID', 'GT-MS-HCI', 'NYU-MA-PSY'],
+    # 心理学转换型（BPS 认证，面向非心理学背景）：UPSY 已修心理学本科，按 X 处理；页面对 UPSY 给出专门说明
+    'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV'],
     'PHYS': ['SHF-PHYS', 'SHF-ASTRO'],
     'BIOINFO': ['MAN-BSYS', 'KCL-AB'],
     # —— G5 / 新港 / 美国 ——
@@ -585,7 +818,7 @@ ALLOW = {
     'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
     'UCHM': GROUPS['CHEM'] + ['SHF-DDS', 'SHF-MSE', 'SHF-ESD', 'HKU-FSTX', 'HKUST-EVEM'] + GROUPS['CHEM2'] + GROUPS['PHARM2'],
     'UAST': GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['STAT2'] + ['HKU-SPACE'],
-    'UPSY': GROUPS['PSY'],
+    'UPSY': GROUPS['PSY'] + GROUPS['PSY2'],
     'UBIF': GROUPS['BIO'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UBIO': GROUPS['BIO'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UAPH': GROUPS['PHYS'] + ['SHF-MSE'] + GROUPS['PHYS2'] + GROUPS['MAT2'],
