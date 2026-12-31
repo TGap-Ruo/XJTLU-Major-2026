@@ -35,6 +35,10 @@ TPL = {
     'psych_org':     ({'B': 1, 'S': 1, 'D': 1, 'R': 2}, {'B': 35, 'S': 20, 'D': 20, 'R': 25}),
     'psych_behav':   ({'S': 2, 'M': 1, 'D': 1, 'R': 1}, {'S': 40, 'M': 20, 'D': 20, 'R': 20}),
     'psych_hci':     ({'D': 2, 'S': 1, 'B': 1, 'R': 1}, {'D': 50, 'S': 20, 'B': 15, 'R': 15}),
+    # 英国 HCI 设计/人因向：官网不要求编程先修、明确接受心理学；D 仍按 2 档（交互技术/设计课程）低权重计入
+    'psych_hci_design': ({'D': 2, 'S': 1, 'B': 1, 'R': 1}, {'D': 30, 'S': 25, 'B': 20, 'R': 25}),
+    # 爱丁堡 Design Informatics：须编程能力证明 + 数学
+    'psych_di':      ({'D': 2, 'M': 1, 'S': 1, 'R': 1}, {'D': 40, 'M': 15, 'S': 20, 'R': 25}),
     'psych_prof':    ({'B': 2, 'S': 2, 'R': 2}, {'B': 36, 'S': 32, 'R': 32}),
     'cogsci':        ({'D': 2, 'M': 2, 'S': 1}, {'D': 40, 'M': 36, 'S': 24}),
     'physics':       ({'P': 2, 'M': 2}, {'P': 60, 'M': 40}),
@@ -573,11 +577,39 @@ GT, GT_CN = 'Georgia Institute of Technology', '佐治亚理工学院'
 NYU, NYU_CN = 'New York University', '纽约大学'
 
 # ---- UCL（英国·G5）----
-add('UCL-HCI', UCL, UCL_CN, 'Human-Computer Interaction MSc', '人机交互', '人机交互', 'psych_hci',
+add('UCL-HCI', UCL, UCL_CN, 'Human-Computer Interaction MSc', '人机交互', '人机交互', 'psych_hci_design',
     '2:1 计算机、心理学或人因工程（ergonomics）本科，或上述相关领域（界面设计、商业 IT、产品设计）；看重相关实践/工作经历与个人陈述',
-    '心理学或计算机背景 + 人机交互/设计基础（非硬性先修）', '2:1；英语 Level 4（UCL 最高语言档）',
-    'UCL 计算机科学系设的跨学科 HCI 硕士（2 年制），官网明确把 psychology 与 ergonomics 列为接受背景，并写明面向心理学/计算机背景学生；但语言 Level 4 与 2 年学制是实际门槛，编程/交互设计在模型里为 1/2，需补 Python 与作品',
+    '心理学或计算机/人因背景；无硬性编程先修，但需交互设计与研究方法基础',
+    '2:1 计算机/心理学/人因工程；英语 Level 4（IELTS 7.5，各项 7.0）',
+    'UCL 心理与语言科学部（脑科学学部）UCL Interaction Centre（UCLIC）开设的 1 年制 HCI 硕士，官网明确把 psychology 与 ergonomics 列为接受背景，核心模块为 Interaction Science 与 Interaction Design，无硬性编程先修；真正门槛是 2:1 + 英语 Level 4（IELTS 7.5 且各项 7.0）。UPSY 未系统修读 HCI/交互设计课程，模型按 D=1/2 计判 B(85)',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/human-computer-interaction-msc')
+# ---- 英国其他 HCI 项目（2026-12-31 核对官网）----
+STA, STA_CN = 'University of St Andrews', '圣安德鲁斯大学'
+YRK, YRK_CN = 'University of York', '约克大学'
+add('STA-HCI', STA, STA_CN, 'Human Computer Interaction (MSc)', '人机交互', '人机交互', 'psych_hci_design',
+    '任何学科良好 2:1 荣誉学位（官网：A good 2.1 Honours undergraduate degree），官网写明欢迎不同学术与职业背景的学生',
+    '不限本科专业；必修 Programming Principles and Practice 面向零编程基础学生',
+    '2:1（good）；计算机学院英语 Profile 5-D：IELTS 7.0（各项 6.0）',
+    '圣安德鲁斯计算机学院 SACHI 人机交互研究组 1 年制 HCI 硕士：必修 HCI 原理与方法、以用户为中心的交互设计，可选信息可视化 / 交互软硬件；官网明确面向跨学科背景、零编程基础可从必修编程课学起，是对心理学背景最友好的英国 HCI 项目之一；UPSY 缺 HCI/交互设计课程，模型判 B(85)',
+    'https://www.st-andrews.ac.uk/subjects/computer-science/human-computer-interaction-msc/')
+add('NOT-HCI', NOT, NOT_CN, 'Human Computer Interaction MSc', '人机交互', '人机交互', 'psych_hci_design',
+    '2:1（或国际同等）计算机科学、工程、自然科学、社会科学或艺术设计本科（心理学属社会科学，可申）；官网写明欢迎不同学术背景、无需编程经验',
+    '2:1 相关学科；无编程先修要求（非计算机背景会先修计算机基础模块）',
+    '2:1；IELTS 6.5（各项 6.0）',
+    '诺丁汉计算机学院与工程学院合办的 1 年制 HCI 硕士（Mixed Reality Lab / Human Factors Lab 支撑），官网明确“Open to students from a variety of academic backgrounds, with no prior programming experience required”；核心模块含 HCI 与工效学高级方法、设计民族志、人类绩效测量，偏人因 / UX 研究，与 UPSY 的研究方法与统计训练互补；模型判 B(85)',
+    'https://www.nottingham.ac.uk/pgstudy/course/taught/human-computer-interaction-msc')
+add('YORK-HCIT', YRK, YRK_CN, 'MSc Human-Centred Interactive Technologies', '人机交互（以人为中心的交互技术）', '人机交互', 'psych_hci_design',
+    '2:2 或同等，计算机科学或与人机交互相关的学科（官网举例：design、information technology、psychology），或同等行业经验',
+    '2:2 及以上；心理学 / 设计 / IT / 计算机相关背景（或同等行业经验）',
+    '2:2 及以上；IELTS 6.5（各项 6.0）',
+    '约克大学 1 年制 HCI 硕士，官网明确把 psychology 列为可接受的相关学科，门槛 2:2（英国 HCI 项目中较友好）；方向覆盖交互技术、用户体验与可用性；语言 IELTS 6.5（各项 6.0）；UPSY 缺 HCI/设计课程，模型判 B(85)',
+    'https://www.york.ac.uk/study/postgraduate-taught/courses-2026/msc-human-centred-interactive-technologies/')
+add('ED-DI', ED, ED_CN, 'Design Informatics MSc', '设计信息学（交互与数据）', '人机交互', 'psych_di',
+    '2:1 计算机科学、信息学、人工智能、物理、工程、心理学、哲学、语言学或神经科学本科；须证明扎实编程能力（C/C++、Java、Python、R、Matlab 课程或 MOOC 证书）；毕业设计成绩需 B 以上',
+    '2:1 认可学科 + 编程能力证明（HTML/网页设计不计）',
+    '2:1；IELTS 7.0（三项 6.5、一项 6.0）',
+    '爱丁堡信息学院与艺术学院合办的设计信息学硕士（HCI/UX 与数据设计交叉方向），官网认可背景明确含 psychology，但硬性要求编程能力证明（R/Matlab 亦可）且毕业设计需 B 以上；英语 7.0；UPSY 编程类课程仅为行为数据分析，模型判 B(80)，申请前需补一门 Python/R 课程或 MOOC',
+    'https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics')
 add('UCL-CMHS', UCL, UCL_CN, 'Clinical Mental Health Sciences MSc', '临床精神健康科学', '心理健康 / 精神科学', 'psych_clinical',
     '2:1 心理学或相关科学/社会科学本科，或医学/护理/作业治疗/社工等专业健康资格',
     '心理学 2:1（或相关健康专业资格）', '2:1 心理学或相关；英语 Level 2',
@@ -834,6 +866,8 @@ GROUPS = {
              'IMP-TN', 'UCL-LSN', 'OXF-PR', 'UCL-DEP', 'UCL-EDN', 'UCL-PSMH'],
     # 心理学转换型（BPS 认证，面向非心理学背景）：UPSY 已修心理学本科，按 X 处理；页面对 UPSY 给出专门说明
     'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV', 'UCL-PSYSCI'],
+    # 英国 HCI / 交互设计（2026-12-31 新增：圣安德鲁斯、诺丁汉、约克、爱丁堡 Design Informatics）
+    'PSY_HCI_UK': ['STA-HCI', 'NOT-HCI', 'YORK-HCIT', 'ED-DI'],
     'PHYS': ['SHF-PHYS', 'SHF-ASTRO'],
     'BIOINFO': ['MAN-BSYS', 'KCL-AB'],
     # —— G5 / 新港 / 美国 ——
@@ -856,7 +890,7 @@ ALLOW = {
     'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
     'UCHM': GROUPS['CHEM'] + ['SHF-DDS', 'SHF-MSE', 'SHF-ESD', 'HKU-FSTX', 'HKUST-EVEM'] + GROUPS['CHEM2'] + GROUPS['PHARM2'],
     'UAST': GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['STAT2'] + ['HKU-SPACE'],
-    'UPSY': GROUPS['PSY'] + GROUPS['PSY2'],
+    'UPSY': GROUPS['PSY'] + GROUPS['PSY2'] + GROUPS['PSY_HCI_UK'],
     'UBIF': GROUPS['BIO'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UBIO': GROUPS['BIO'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UAPH': GROUPS['PHYS'] + ['SHF-MSE'] + GROUPS['PHYS2'] + GROUPS['MAT2'],
@@ -864,6 +898,12 @@ ALLOW = {
     'UASC': GROUPS['STAT'] + GROUPS['STAT2'],
     'UFMA': GROUPS['STAT'] + ['MAN-MBDD'] + GROUPS['STAT2'],
 }
+# 英国 HCI 项目的跨专业准入（按官网认可背景）
+for _m in ALLOW:
+    ALLOW[_m] += ['STA-HCI', 'NOT-HCI']          # 圣安德鲁斯任何学科 2:1；诺丁汉接受自然科学/社会科学等
+ALLOW['UBIF'] += ['YORK-HCIT', 'ED-DI']
+ALLOW['UAST'] += ['YORK-HCIT']
+ALLOW['UAPH'] += ['ED-DI']
 all_ids = [t['id'] for t in T]
 for t in T:
     t['exclude'] = [m[0] for m in MAJORS if t['id'] not in ALLOW[m[0]]]

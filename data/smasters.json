@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 34 所大学的 115 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
+ "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 36 所大学的 119 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
  "method": "匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70 且重大缺口 ≤1，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。",
  "categories": {
   "B": "生物 / 医学",
@@ -469,6 +469,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -735,10 +759,10 @@
    ],
    "dist": {
     "A": 14,
-    "B": 8,
+    "B": 10,
     "C": 0,
     "D": 0,
-    "X": 93
+    "X": 95
    },
    "evidence": {
     "B": {
@@ -1374,6 +1398,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -1641,9 +1689,9 @@
    "dist": {
     "A": 17,
     "B": 1,
-    "C": 0,
+    "C": 2,
     "D": 0,
-    "X": 97
+    "X": 99
    },
    "evidence": {
     "B": {
@@ -2282,6 +2330,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -2549,9 +2621,9 @@
    "dist": {
     "A": 7,
     "B": 0,
-    "C": 2,
+    "C": 4,
     "D": 0,
-    "X": 106
+    "X": 108
    },
    "evidence": {
     "B": {
@@ -3138,6 +3210,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -3404,10 +3500,10 @@
    ],
    "dist": {
     "A": 7,
-    "B": 1,
+    "B": 3,
     "C": 0,
     "D": 0,
-    "X": 107
+    "X": 109
    },
    "evidence": {
     "B": {
@@ -4107,6 +4203,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -4374,9 +4494,9 @@
    "dist": {
     "A": 18,
     "B": 1,
-    "C": 1,
+    "C": 3,
     "D": 0,
-    "X": 95
+    "X": 97
    },
    "evidence": {
     "B": {
@@ -5003,6 +5123,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -5270,9 +5414,9 @@
    "dist": {
     "A": 13,
     "B": 2,
-    "C": 2,
+    "C": 4,
     "D": 0,
-    "X": 98
+    "X": 100
    },
    "evidence": {
     "B": {
@@ -5889,6 +6033,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -6154,11 +6322,11 @@
     }
    ],
    "dist": {
-    "A": 19,
+    "A": 22,
     "B": 1,
     "C": 0,
     "D": 1,
-    "X": 94
+    "X": 95
    },
    "evidence": {
     "B": {
@@ -6811,7 +6979,31 @@
     },
     {
      "id": "UCL-HCI",
-     "score": 75.0,
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "STA-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "ED-DI",
+     "score": 80.0,
      "level": "B",
      "severe": 1
     },
@@ -7082,7 +7274,7 @@
    ],
    "dist": {
     "A": 21,
-    "B": 17,
+    "B": 21,
     "C": 1,
     "D": 0,
     "X": 76
@@ -7676,6 +7868,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -7941,7 +8157,7 @@
     }
    ],
    "dist": {
-    "A": 17,
+    "A": 21,
     "B": 0,
     "C": 0,
     "D": 0,
@@ -8672,6 +8888,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 85.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -8938,10 +9178,10 @@
    ],
    "dist": {
     "A": 16,
-    "B": 0,
+    "B": 2,
     "C": 0,
     "D": 0,
-    "X": 99
+    "X": 101
    },
    "evidence": {
     "B": {
@@ -9595,6 +9835,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": 80.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -9861,10 +10125,10 @@
    ],
    "dist": {
     "A": 5,
-    "B": 5,
-    "C": 0,
+    "B": 6,
+    "C": 2,
     "D": 0,
-    "X": 105
+    "X": 106
    },
    "evidence": {
     "B": {
@@ -10523,6 +10787,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -10790,9 +11078,9 @@
    "dist": {
     "A": 4,
     "B": 16,
-    "C": 2,
+    "C": 4,
     "D": 1,
-    "X": 92
+    "X": 94
    },
    "evidence": {
     "B": {
@@ -11420,6 +11708,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -11687,9 +11999,9 @@
    "dist": {
     "A": 15,
     "B": 2,
-    "C": 0,
+    "C": 2,
     "D": 0,
-    "X": 98
+    "X": 100
    },
    "evidence": {
     "B": {
@@ -12329,6 +12641,30 @@
      "severe": 0
     },
     {
+     "id": "STA-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "NOT-HCI",
+     "score": 65.0,
+     "level": "C",
+     "severe": 2
+    },
+    {
+     "id": "YORK-HCIT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "ED-DI",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
      "id": "UCL-CMHS",
      "score": null,
      "level": "X",
@@ -12596,9 +12932,9 @@
    "dist": {
     "A": 15,
     "B": 2,
-    "C": 0,
+    "C": 2,
     "D": 1,
-    "X": 97
+    "X": 99
    },
    "evidence": {
     "B": {
@@ -15842,13 +16178,13 @@
    "name": "Human-Computer Interaction MSc",
    "name_cn": "人机交互",
    "field": "人机交互",
-   "tpl": "psych_hci",
+   "tpl": "psych_hci_design",
    "background": "2:1 计算机、心理学或人因工程（ergonomics）本科，或上述相关领域（界面设计、商业 IT、产品设计）；看重相关实践/工作经历与个人陈述",
-   "prereq": "心理学或计算机背景 + 人机交互/设计基础（非硬性先修）",
-   "gpa_lang": "2:1；英语 Level 4（UCL 最高语言档）",
+   "prereq": "心理学或计算机/人因背景；无硬性编程先修，但需交互设计与研究方法基础",
+   "gpa_lang": "2:1 计算机/心理学/人因工程；英语 Level 4（IELTS 7.5，各项 7.0）",
    "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
    "gre_status": "not_required",
-   "note": "UCL 计算机科学系设的跨学科 HCI 硕士（2 年制），官网明确把 psychology 与 ergonomics 列为接受背景，并写明面向心理学/计算机背景学生；但语言 Level 4 与 2 年学制是实际门槛，编程/交互设计在模型里为 1/2，需补 Python 与作品",
+   "note": "UCL 心理与语言科学部（脑科学学部）UCL Interaction Centre（UCLIC）开设的 1 年制 HCI 硕士，官网明确把 psychology 与 ergonomics 列为接受背景，核心模块为 Interaction Science 与 Interaction Design，无硬性编程先修；真正门槛是 2:1 + 英语 Level 4（IELTS 7.5 且各项 7.0）。UPSY 未系统修读 HCI/交互设计课程，模型按 D=1/2 计判 B(85)",
    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/human-computer-interaction-msc",
    "req": {
     "D": 2,
@@ -15857,10 +16193,10 @@
     "R": 1
    },
    "weights": {
-    "D": 50,
-    "S": 20,
-    "B": 15,
-    "R": 15
+    "D": 30,
+    "S": 25,
+    "B": 20,
+    "R": 25
    },
    "exclude": [
     "UBMS",
@@ -15879,7 +16215,172 @@
    ],
    "checked": "2026-12-31",
    "grade": {
-    "cls": "2:1"
+    "cls": "2:1",
+    "ielts": "7.5"
+   }
+  },
+  {
+   "id": "STA-HCI",
+   "uni": "University of St Andrews",
+   "uni_cn": "圣安德鲁斯大学",
+   "country": "英国",
+   "name": "Human Computer Interaction (MSc)",
+   "name_cn": "人机交互",
+   "field": "人机交互",
+   "tpl": "psych_hci_design",
+   "background": "任何学科良好 2:1 荣誉学位（官网：A good 2.1 Honours undergraduate degree），官网写明欢迎不同学术与职业背景的学生",
+   "prereq": "不限本科专业；必修 Programming Principles and Practice 面向零编程基础学生",
+   "gpa_lang": "2:1（good）；计算机学院英语 Profile 5-D：IELTS 7.0（各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "圣安德鲁斯计算机学院 SACHI 人机交互研究组 1 年制 HCI 硕士：必修 HCI 原理与方法、以用户为中心的交互设计，可选信息可视化 / 交互软硬件；官网明确面向跨学科背景、零编程基础可从必修编程课学起，是对心理学背景最友好的英国 HCI 项目之一；UPSY 缺 HCI/交互设计课程，模型判 B(85)",
+   "url": "https://www.st-andrews.ac.uk/subjects/computer-science/human-computer-interaction-msc/",
+   "req": {
+    "D": 2,
+    "S": 1,
+    "B": 1,
+    "R": 1
+   },
+   "weights": {
+    "D": 30,
+    "S": 25,
+    "B": 20,
+    "R": 25
+   },
+   "exclude": [],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "7.0"
+   }
+  },
+  {
+   "id": "NOT-HCI",
+   "uni": "University of Nottingham",
+   "uni_cn": "诺丁汉大学",
+   "country": "英国",
+   "name": "Human Computer Interaction MSc",
+   "name_cn": "人机交互",
+   "field": "人机交互",
+   "tpl": "psych_hci_design",
+   "background": "2:1（或国际同等）计算机科学、工程、自然科学、社会科学或艺术设计本科（心理学属社会科学，可申）；官网写明欢迎不同学术背景、无需编程经验",
+   "prereq": "2:1 相关学科；无编程先修要求（非计算机背景会先修计算机基础模块）",
+   "gpa_lang": "2:1；IELTS 6.5（各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "诺丁汉计算机学院与工程学院合办的 1 年制 HCI 硕士（Mixed Reality Lab / Human Factors Lab 支撑），官网明确“Open to students from a variety of academic backgrounds, with no prior programming experience required”；核心模块含 HCI 与工效学高级方法、设计民族志、人类绩效测量，偏人因 / UX 研究，与 UPSY 的研究方法与统计训练互补；模型判 B(85)",
+   "url": "https://www.nottingham.ac.uk/pgstudy/course/taught/human-computer-interaction-msc",
+   "req": {
+    "D": 2,
+    "S": 1,
+    "B": 1,
+    "R": 1
+   },
+   "weights": {
+    "D": 30,
+    "S": 25,
+    "B": 20,
+    "R": 25
+   },
+   "exclude": [],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "6.5"
+   }
+  },
+  {
+   "id": "YORK-HCIT",
+   "uni": "University of York",
+   "uni_cn": "约克大学",
+   "country": "英国",
+   "name": "MSc Human-Centred Interactive Technologies",
+   "name_cn": "人机交互（以人为中心的交互技术）",
+   "field": "人机交互",
+   "tpl": "psych_hci_design",
+   "background": "2:2 或同等，计算机科学或与人机交互相关的学科（官网举例：design、information technology、psychology），或同等行业经验",
+   "prereq": "2:2 及以上；心理学 / 设计 / IT / 计算机相关背景（或同等行业经验）",
+   "gpa_lang": "2:2 及以上；IELTS 6.5（各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "约克大学 1 年制 HCI 硕士，官网明确把 psychology 列为可接受的相关学科，门槛 2:2（英国 HCI 项目中较友好）；方向覆盖交互技术、用户体验与可用性；语言 IELTS 6.5（各项 6.0）；UPSY 缺 HCI/设计课程，模型判 B(85)",
+   "url": "https://www.york.ac.uk/study/postgraduate-taught/courses-2026/msc-human-centred-interactive-technologies/",
+   "req": {
+    "D": 2,
+    "S": 1,
+    "B": 1,
+    "R": 1
+   },
+   "weights": {
+    "D": 30,
+    "S": 25,
+    "B": 20,
+    "R": 25
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:2",
+    "ielts": "6.5"
+   }
+  },
+  {
+   "id": "ED-DI",
+   "uni": "The University of Edinburgh",
+   "uni_cn": "爱丁堡大学",
+   "country": "英国",
+   "name": "Design Informatics MSc",
+   "name_cn": "设计信息学（交互与数据）",
+   "field": "人机交互",
+   "tpl": "psych_di",
+   "background": "2:1 计算机科学、信息学、人工智能、物理、工程、心理学、哲学、语言学或神经科学本科；须证明扎实编程能力（C/C++、Java、Python、R、Matlab 课程或 MOOC 证书）；毕业设计成绩需 B 以上",
+   "prereq": "2:1 认可学科 + 编程能力证明（HTML/网页设计不计）",
+   "gpa_lang": "2:1；IELTS 7.0（三项 6.5、一项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "爱丁堡信息学院与艺术学院合办的设计信息学硕士（HCI/UX 与数据设计交叉方向），官网认可背景明确含 psychology，但硬性要求编程能力证明（R/Matlab 亦可）且毕业设计需 B 以上；英语 7.0；UPSY 编程类课程仅为行为数据分析，模型判 B(80)，申请前需补一门 Python/R 课程或 MOOC",
+   "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics",
+   "req": {
+    "D": 2,
+    "M": 1,
+    "S": 1,
+    "R": 1
+   },
+   "weights": {
+    "D": 40,
+    "M": 15,
+    "S": 20,
+    "R": 25
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIO",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "7.0"
    }
   },
   {

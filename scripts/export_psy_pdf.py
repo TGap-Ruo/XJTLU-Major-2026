@@ -145,7 +145,7 @@ def pdf_master():
         h.append('<tr><td>%s</td><td><b>%s</b><br><span class="small">%s</span></td><td>%s</td><td>%s</td></tr>'
                  % (e(t['uni_cn']), e(t['name_cn']), e(t['name']), e(t['background']), e(t['gpa_lang'])))
     h.append('</tbody></table>')
-    h.append('<div class="note">转换课程（Conversion）是 BPS 认证的“转心理学”路径，面向非心理学背景；UPSY 已修心理学本科，无需也不建议申请，请优先申请上面的 39 个可申项目。</div>')
+    h.append('<div class="note">转换课程（Conversion）是 BPS 认证的“转心理学”路径，面向非心理学背景；UPSY 已修心理学本科，无需也不建议申请，请优先申请上面的 %d 个可申项目。</div>' % len(rows))
     h.append('<div class="small" style="margin-top:10px">数据来源：西浦 2026–27 Programme Specification（ programmes.json ）与各校官网项目页/入学要求页，核对日期 2026-12-31。完整交互式页面见网站「理科硕士匹配」页。</div>')
     doc = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>心理学（UPSY）硕士申请匹配报告</title><style>%s</style></head><body>%s</body></html>' % (CSS, ''.join(h))
     open(os.path.join(OUT, 'psy_masters.html'), 'w', encoding='utf-8').write(doc)
