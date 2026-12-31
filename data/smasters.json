@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 34 所大学的 108 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
+ "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 34 所大学的 115 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
  "method": "匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70 且重大缺口 ≤1，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。",
  "categories": {
   "B": "生物 / 医学",
@@ -689,6 +689,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -696,7 +738,7 @@
     "B": 8,
     "C": 0,
     "D": 0,
-    "X": 86
+    "X": 93
    },
    "evidence": {
     "B": {
@@ -1552,6 +1594,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -1559,7 +1643,7 @@
     "B": 1,
     "C": 0,
     "D": 0,
-    "X": 90
+    "X": 97
    },
    "evidence": {
     "B": {
@@ -2418,6 +2502,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -2425,7 +2551,7 @@
     "B": 0,
     "C": 2,
     "D": 0,
-    "X": 99
+    "X": 106
    },
    "evidence": {
     "B": {
@@ -3232,6 +3358,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -3239,7 +3407,7 @@
     "B": 1,
     "C": 0,
     "D": 0,
-    "X": 100
+    "X": 107
    },
    "evidence": {
     "B": {
@@ -4159,6 +4327,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -4166,7 +4376,7 @@
     "B": 1,
     "C": 1,
     "D": 0,
-    "X": 88
+    "X": 95
    },
    "evidence": {
     "B": {
@@ -5013,6 +5223,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -5020,7 +5272,7 @@
     "B": 2,
     "C": 2,
     "D": 0,
-    "X": 91
+    "X": 98
    },
    "evidence": {
     "B": {
@@ -5857,6 +6109,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -5864,7 +6158,7 @@
     "B": 1,
     "C": 0,
     "D": 1,
-    "X": 87
+    "X": 94
    },
    "evidence": {
     "B": {
@@ -6742,14 +7036,56 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-LSN",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "OXF-PR",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
-    "A": 18,
-    "B": 14,
+    "A": 21,
+    "B": 17,
     "C": 1,
     "D": 0,
-    "X": 75
+    "X": 76
    },
    "evidence": {
     "B": {
@@ -7560,6 +7896,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -7567,7 +7945,7 @@
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 91
+    "X": 98
    },
    "evidence": {
     "B": {
@@ -8514,6 +8892,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -8521,7 +8941,7 @@
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 92
+    "X": 99
    },
    "evidence": {
     "B": {
@@ -9395,6 +9815,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -9402,7 +9864,7 @@
     "B": 5,
     "C": 0,
     "D": 0,
-    "X": 98
+    "X": 105
    },
    "evidence": {
     "B": {
@@ -10281,6 +10743,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -10288,7 +10792,7 @@
     "B": 16,
     "C": 2,
     "D": 1,
-    "X": 85
+    "X": 92
    },
    "evidence": {
     "B": {
@@ -11136,6 +11640,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -11143,7 +11689,7 @@
     "B": 2,
     "C": 0,
     "D": 0,
-    "X": 91
+    "X": 98
    },
    "evidence": {
     "B": {
@@ -12003,6 +12549,48 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "IMP-TN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-LSN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-PR",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-DEP",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-EDN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSMH",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-PSYSCI",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -12010,7 +12598,7 @@
     "B": 2,
     "C": 0,
     "D": 1,
-    "X": 90
+    "X": 97
    },
    "evidence": {
     "B": {
@@ -17003,6 +17591,330 @@
    "gre_status": "not_required",
    "note": "布里斯托 BPS 认证转换课程：官网写明已修心理学学士者不适用，UPSY 应绕过",
    "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-psychology-conversion/",
+   "req": {
+    "B": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 50,
+    "R": 50
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UPSY",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "IMP-TN",
+   "uni": "Imperial College London",
+   "uni_cn": "帝国理工学院",
+   "country": "英国",
+   "name": "Translational Neuroscience MSc",
+   "name_cn": "转化神经科学",
+   "field": "认知神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "2:1 任何科学或医学学科——官网把 Psychology 明确列入相关学科清单（含 Biology、Neuroscience、Physiology、Statistics 等）；英语 Higher 档",
+   "prereq": "心理学/神经科学等科学学科 2:1",
+   "gpa_lang": "2:1 科学或医学学科；英语 Higher 档",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "帝国理工医学院转化神经科学硕士：帝国理工没有独立心理学系，这是 UPSY 在帝国理工最对口的神经科学方向（官网接受学科明列 Psychology）；课程偏神经科学与转化医学，生物/神经深度需补（B=1/2），英语为 Higher 档",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/translational-neuroscience/",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "UCL-LSN",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Language Sciences: Neuroscience of Language and Speech MSc",
+   "name_cn": "语言科学（语言与言语神经科学）",
+   "field": "认知神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "2:1 语言科学相关学科（官网列 linguistics、speech sciences、English language、psychology、cognitive science 或相近领域）",
+   "prereq": "心理学/语言学/认知科学 2:1",
+   "gpa_lang": "2:1 相关学科；英语 Level 4（最高档）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 心理与语言科学部语言科学硕士的神经科学路线：官网明确接受 psychology 背景，但模块假设语言/言语先修知识；英语 Level 4 是硬门槛，UPSY 的方法学对口、神经与语言学深度需补",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/language-sciences-neuroscience-language-and-speech-msc",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "OXF-PR",
+   "uni": "University of Oxford",
+   "uni_cn": "牛津大学",
+   "country": "英国",
+   "name": "MSc in Psychological Research",
+   "name_cn": "心理学研究",
+   "field": "心理学",
+   "tpl": "psych_res",
+   "background": "心理学一等或强 2:1 荣誉学位；非心理学但含大量心理学成分的学位会被考虑但处于劣势；无需 GRE/GMAT",
+   "prereq": "心理学一等/强 2:1 + 研究经历",
+   "gpa_lang": "一等或强 2:1；英语 Higher 档；无需 GRE",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "牛津实验心理学系 MSc in Psychological Research（授课+研究型，与 MSc by Research 并行的另一个项目）：官网要求心理学一等/强 2:1、Higher 英语；申请含 1000 词 PS、CV 与 3 封推荐信，截止约 1 月初（信息来源：心理系 graduate entry requirements 页）",
+   "url": "https://www.psy.ox.ac.uk/study/Graduate-training/entryrequirements",
+   "req": {
+    "B": 1,
+    "S": 2,
+    "R": 2
+   },
+   "weights": {
+    "B": 35,
+    "S": 35,
+    "R": 30
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "UCL-DEP",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Developmental and Educational Psychology MSc",
+   "name_cn": "发展与教育心理学",
+   "field": "心理学",
+   "tpl": "psych_res",
+   "background": "2:1 心理学（BPS 认证）学位，或至少 60 学分（不含大一）心理学五大核心领域（生物/认知/发展/人格与个体差异/社会心理学）；或海外同等学历",
+   "prereq": "心理学 2:1（覆盖五大核心领域）",
+   "gpa_lang": "2:1 心理学；英语 Level 4（最高档）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 教育学院（IOE）发展与教育心理学硕士：ESRC 认可的博士级研究训练课程；官网要求 BPS 认证心理学学位或 ≥60 学分五大核心领域——UPSY 心理学全分支课程正好覆盖，Level 4 英语是硬门槛",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/developmental-and-educational-psychology-msc",
+   "req": {
+    "B": 1,
+    "S": 2,
+    "R": 2
+   },
+   "weights": {
+    "B": 35,
+    "S": 35,
+    "R": 30
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "UCL-EDN",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Educational Neuroscience MSc",
+   "name_cn": "教育神经科学",
+   "field": "认知神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "2:2 及以上心理学、社会科学、认知科学、言语/沟通科学、神经科学或相关学科；需较强研究方法与统计基础；教育+认知神经双背景更佳",
+   "prereq": "心理学等相关 2:2 以上 + 研究方法与统计",
+   "gpa_lang": "2:2 以上（心理学等相关）；IELTS 7.0（各项 6.5，写作 7.0）特别要求",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL IOE 与 Birkbeck 合办的教育神经科学（可选 MA/MSc 路线）：官网接受心理学背景并要求研究方法与统计基础——UPSY 的 S=2/R=2 对口；神经科学深度为 1/2 需补",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/educational-neuroscience-msc",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:2",
+    "ielts": "7.0"
+   }
+  },
+  {
+   "id": "UCL-PSMH",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Psychological Science of Mental Health and Wellbeing in Education MSc",
+   "name_cn": "教育中的心理健康与福祉心理科学",
+   "field": "心理健康 / 精神科学",
+   "tpl": "psych_org",
+   "background": "2:2 及以上心理学或相关学科；或含 ≥60 学分心理学并有研究设计/方法训练的学位；需具备概率、假设检验、ANOVA、相关与线性回归的基础",
+   "prereq": "心理学 2:2 以上 + 定量基础",
+   "gpa_lang": "2:2 以上；英语 Level 4（最高档）；2 封推荐信",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL IOE 项目：官网称适合心理学背景（含非 BPS 认证心理学学位）申请；明确要求概率、假设检验、ANOVA、相关与线性回归的理解——UPSY 心理统计/高级统计/行为数据分析恰好覆盖；英语 Level 4 + 申请费 £90",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/psychological-science-mental-health-and-wellbeing-education-msc",
+   "req": {
+    "B": 1,
+    "S": 1,
+    "D": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 35,
+    "S": 20,
+    "D": 20,
+    "R": 25
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2026-12-31",
+   "grade": {
+    "cls": "2:2"
+   }
+  },
+  {
+   "id": "UCL-PSYSCI",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Psychological Sciences MSc",
+   "name_cn": "心理科学（转换）",
+   "field": "心理学",
+   "tpl": "psych_conv",
+   "background": "2:1 任何学科本科；BPS 认证心理学转换课程（2 年制）",
+   "prereq": "任何学科 2:1（面向非心理学背景）",
+   "gpa_lang": "2:1 任何学科；英语 Level 2",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 心理与语言科学部 BPS 认证心理学转换硕士（2 年制）：面向非心理学背景，UPSY 已修心理学本科无需申请",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/psychological-sciences-msc",
    "req": {
     "B": 1,
     "R": 1

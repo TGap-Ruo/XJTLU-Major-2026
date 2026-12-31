@@ -780,6 +780,43 @@ add('BRI-PCONV', BRI, BRI_CN, 'MSc Psychology (Conversion)', '心理学（转换
     '布里斯托 BPS 认证转换课程：官网写明已修心理学学士者不适用，UPSY 应绕过',
     'https://www.bristol.ac.uk/study/postgraduate/taught/msc-psychology-conversion/')
 
+# ---- G5 补充（2026-12-31）：帝国理工 / UCL IOE / 牛津 ----
+add('IMP-TN', IMP, IMP_CN, 'Translational Neuroscience MSc', '转化神经科学', '认知神经科学', 'psych_cogneuro',
+    '2:1 任何科学或医学学科——官网把 Psychology 明确列入相关学科清单（含 Biology、Neuroscience、Physiology、Statistics 等）；英语 Higher 档',
+    '心理学/神经科学等科学学科 2:1', '2:1 科学或医学学科；英语 Higher 档',
+    '帝国理工医学院转化神经科学硕士：帝国理工没有独立心理学系，这是 UPSY 在帝国理工最对口的神经科学方向（官网接受学科明列 Psychology）；课程偏神经科学与转化医学，生物/神经深度需补（B=1/2），英语为 Higher 档',
+    'https://www.imperial.ac.uk/study/courses/postgraduate-taught/translational-neuroscience/')
+add('UCL-LSN', UCL, UCL_CN, 'Language Sciences: Neuroscience of Language and Speech MSc', '语言科学（语言与言语神经科学）', '认知神经科学', 'psych_cogneuro',
+    '2:1 语言科学相关学科（官网列 linguistics、speech sciences、English language、psychology、cognitive science 或相近领域）',
+    '心理学/语言学/认知科学 2:1', '2:1 相关学科；英语 Level 4（最高档）',
+    'UCL 心理与语言科学部语言科学硕士的神经科学路线：官网明确接受 psychology 背景，但模块假设语言/言语先修知识；英语 Level 4 是硬门槛，UPSY 的方法学对口、神经与语言学深度需补',
+    'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/language-sciences-neuroscience-language-and-speech-msc')
+add('OXF-PR', OXF, OXF_CN, 'MSc in Psychological Research', '心理学研究', '心理学', 'psych_res',
+    '心理学一等或强 2:1 荣誉学位；非心理学但含大量心理学成分的学位会被考虑但处于劣势；无需 GRE/GMAT',
+    '心理学一等/强 2:1 + 研究经历', '一等或强 2:1；英语 Higher 档；无需 GRE',
+    '牛津实验心理学系 MSc in Psychological Research（授课+研究型，与 MSc by Research 并行的另一个项目）：官网要求心理学一等/强 2:1、Higher 英语；申请含 1000 词 PS、CV 与 3 封推荐信，截止约 1 月初（信息来源：心理系 graduate entry requirements 页）',
+    'https://www.psy.ox.ac.uk/study/Graduate-training/entryrequirements')
+add('UCL-DEP', UCL, UCL_CN, 'Developmental and Educational Psychology MSc', '发展与教育心理学', '心理学', 'psych_res',
+    '2:1 心理学（BPS 认证）学位，或至少 60 学分（不含大一）心理学五大核心领域（生物/认知/发展/人格与个体差异/社会心理学）；或海外同等学历',
+    '心理学 2:1（覆盖五大核心领域）', '2:1 心理学；英语 Level 4（最高档）',
+    'UCL 教育学院（IOE）发展与教育心理学硕士：ESRC 认可的博士级研究训练课程；官网要求 BPS 认证心理学学位或 ≥60 学分五大核心领域——UPSY 心理学全分支课程正好覆盖，Level 4 英语是硬门槛',
+    'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/developmental-and-educational-psychology-msc')
+add('UCL-EDN', UCL, UCL_CN, 'Educational Neuroscience MSc', '教育神经科学', '认知神经科学', 'psych_cogneuro',
+    '2:2 及以上心理学、社会科学、认知科学、言语/沟通科学、神经科学或相关学科；需较强研究方法与统计基础；教育+认知神经双背景更佳',
+    '心理学等相关 2:2 以上 + 研究方法与统计', '2:2 以上（心理学等相关）；IELTS 7.0（各项 6.5，写作 7.0）特别要求',
+    'UCL IOE 与 Birkbeck 合办的教育神经科学（可选 MA/MSc 路线）：官网接受心理学背景并要求研究方法与统计基础——UPSY 的 S=2/R=2 对口；神经科学深度为 1/2 需补',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/educational-neuroscience-msc')
+add('UCL-PSMH', UCL, UCL_CN, 'Psychological Science of Mental Health and Wellbeing in Education MSc', '教育中的心理健康与福祉心理科学', '心理健康 / 精神科学', 'psych_org',
+    '2:2 及以上心理学或相关学科；或含 ≥60 学分心理学并有研究设计/方法训练的学位；需具备概率、假设检验、ANOVA、相关与线性回归的基础',
+    '心理学 2:2 以上 + 定量基础', '2:2 以上；英语 Level 4（最高档）；2 封推荐信',
+    'UCL IOE 项目：官网称适合心理学背景（含非 BPS 认证心理学学位）申请；明确要求概率、假设检验、ANOVA、相关与线性回归的理解——UPSY 心理统计/高级统计/行为数据分析恰好覆盖；英语 Level 4 + 申请费 £90',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/psychological-science-mental-health-and-wellbeing-education-msc')
+add('UCL-PSYSCI', UCL, UCL_CN, 'Psychological Sciences MSc', '心理科学（转换）', '心理学', 'psych_conv',
+    '2:1 任何学科本科；BPS 认证心理学转换课程（2 年制）',
+    '任何学科 2:1（面向非心理学背景）', '2:1 任何学科；英语 Level 2',
+    'UCL 心理与语言科学部 BPS 认证心理学转换硕士（2 年制）：面向非心理学背景，UPSY 已修心理学本科无需申请',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/psychological-sciences-msc')
+
 # ---- 准入名单（按学科边界，避免“只对模板打分”造成虚高）----
 GROUPS = {
     'BIO': ['SHF-MBB', 'SHF-HMG', 'SHF-CBT', 'MAN-CELL', 'MAN-CRMB', 'KCL-BMSR', 'LEE-BBE'],
@@ -793,9 +830,10 @@ GROUPS = {
     'PSY2': ['UCL-HCI', 'UCL-CMHS', 'UCL-MHSR', 'UCL-CNS', 'KCL-MHS', 'KCL-DPP', 'KCL-OPP', 'KCL-CAMH', 'KCL-CNEURO',
              'ED-PR', 'ED-COGS', 'ED-HCN', 'MAN-FPMH', 'LSE-OSP', 'LSE-BSC', 'LSE-PPC', 'LSE-SEP', 'LSE-SCP', 'WAR-BES',
              'OXF-EXPR', 'CAM-PSY', 'SOT-HP', 'HKU-MSPSY', 'HKU-CLPSY', 'HKU-APSY', 'NTU-MSCP', 'NTU-MAAPP',
-             'CMU-MHCI', 'UW-MHCID', 'GT-MS-HCI', 'NYU-MA-PSY'],
+             'CMU-MHCI', 'UW-MHCID', 'GT-MS-HCI', 'NYU-MA-PSY',
+             'IMP-TN', 'UCL-LSN', 'OXF-PR', 'UCL-DEP', 'UCL-EDN', 'UCL-PSMH'],
     # 心理学转换型（BPS 认证，面向非心理学背景）：UPSY 已修心理学本科，按 X 处理；页面对 UPSY 给出专门说明
-    'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV'],
+    'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV', 'UCL-PSYSCI'],
     'PHYS': ['SHF-PHYS', 'SHF-ASTRO'],
     'BIOINFO': ['MAN-BSYS', 'KCL-AB'],
     # —— G5 / 新港 / 美国 ——
