@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>专业详情 · 西浦本科专业图鉴</title>
 <meta id="metaDesc" name="description" content="专业培养目标、课程结构、Stage 1 要求与官方源文件。">
-<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
+<link rel="stylesheet" href="assets/css/style.css?v=20270101a">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -71,6 +71,7 @@
 </footer>
 
 <script src="data/programmes.js?v=20261218c"></script>
+<script src="data/guide.js?v=20270101a"></script>
 <script src="assets/js/app.js?v=20261218c"></script>
 <script>
 (function () {
@@ -250,6 +251,77 @@
       '</div>' + srcHtml;
   }
 
+  var GUIDE = (window.GUIDE_DATA && window.GUIDE_DATA.programmes) || {};
+  var G = GUIDE[p.code] || null;
+
+  function scoreChips(sc) {
+    if (!sc) return '';
+    var labels = ['25-26', '24-25', '23-24', '22-23'];
+    var vals = labels.map(function (k) { return { k: k, v: sc[k] }; }).filter(function (x) { return x.v != null; });
+    if (!vals.length) return '<span class="muted">导览图本项空白（暂无往年数据）</span>';
+    return vals.map(function (x) {
+      return '<span class="chip" style="margin:0 6px 4px 0">' + x.k + ' 学年 <b>' + x.v + '</b></span>';
+    }).join('');
+  }
+
+  function guideCardHtml() {
+    if (!G) return '';
+    var has = G.prereq || G.extra || G.liverpool || (G.scores && Object.keys(G.scores).some(function (k) { return G.scores[k] != null; }));
+    if (!has) return '';
+    return '<div class="gd-block">' +
+      '<div class="gd-h">导览图 · 报考速览<small>26-27 全专业导览图</small></div>' +
+      '<div class="grid grid--2">' +
+        '<div class="s1-item"><span class="k">先修课（Stage 1 先修要求）</span><span class="v" style="font-weight:400">' + esc(G.prereq || '无') + '</span></div>' +
+        '<div class="s1-item"><span class="k">额外录取要求</span><span class="v" style="font-weight:400">' + esc(G.extra || '无') + '</span></div>' +
+        '<div class="s1-item"><span class="k">利物浦可选专业（2+2 / 2+1+1）</span><span class="v" style="font-weight:400">' + esc(G.liverpool || '无') + '</span></div>' +
+        '<div class="s1-item"><span class="k">往年专业录取分数（大一入学均分参考）</span><span class="v" style="font-weight:400;margin-top:4px">' + scoreChips(G.scores) + '</span></div>' +
+      '</div>' +
+      '<p class="small muted" style="margin-top:8px">来源：《26-27 全专业导览图》各专业卡片「先修课 / 额外录取要求 / 2+利物浦可选专业 / 往年专业录取分数」栏。25-26 学年一列原文多为空白；分数为往年录取参考，不是当年分数线。</p>' +
+    '</div>';
+  }
+
+  var MM_LABELS = [
+    ['knowledge', '掌握什么知识'],
+    ['industry', '对应行业'],
+    ['career', '常见职业'],
+    ['postgrad', '申研方向'],
+    ['traits', '所需特质']
+  ];
+  function mmHtml() {
+    if (!G || !G.mm || !Object.keys(G.mm).length) {
+      return '<div class="note-box">《26-27 全专业导览图》没有收录该专业的思维导图卡片（该图覆盖 54 个专业，5 个新设 / 未收录专业暂无此数据）。</div>';
+    }
+    var cards = MM_LABELS.filter(function (x) { return G.mm[x[0]]; }).map(function (x) {
+      return '<div class="gd-card"><div class="gd-k">' + x[1] + '</div><div class="gd-v">' + esc(G.mm[x[0]]) + '</div></div>';
+    }).join('');
+    return '<div class="gd-mind">' + cards + '</div>' +
+      '<p class="small muted" style="margin-top:10px">以上 5 个字段取自《26-27 全专业导览图》第 2 页「西浦本科专业思维导图」该专业块；原图个别专业块未列「申研方向」或「常见职业」，此处按原图如实呈现，未作补写。</p>';
+  }
+
+  function statsHtml() {
+    if (!G || !G.stats || !G.stats.length) {
+      return '<div class="note-box">《26-27 全专业导览图》未收录该专业的「25-26 学年均分情况」统计表。</div>';
+    }
+    var rows = G.stats.map(function (r) {
+      var b = r.bands || [];
+      var n = r.n || 0;
+      function pc(x) { return n ? (Math.round(x / n * 1000) / 10) + '%' : '—'; }
+      return '<tr>' +
+        '<td class="n"><b>' + esc(r.year) + '</b></td>' +
+        '<td class="n">' + (r.avg != null ? r.avg : '—') + '</td>' +
+        '<td class="n">' + (r.n != null ? r.n : '—') + '</td>' +
+        '<td class="n">' + pc(b[0]) + '</td><td class="n">' + pc(b[1]) + '</td><td class="n">' + pc(b[2]) + '</td><td class="n">' + pc(b[3]) + '</td><td class="n">' + pc(b[4]) + '</td>' +
+        '<td class="n"><b>' + (r.fail != null ? r.fail + '%' : '—') + '</b></td>' +
+      '</tr>';
+    }).join('');
+    var latest = G.stats[G.stats.length - 1];
+    return '<div class="table-wrap"><table class="mod gd-tbl"><thead><tr>' +
+        '<th>年级（25-26 学年）</th><th>学生均分</th><th>在读人数</th><th>0–39%</th><th>40–49%</th><th>50–59%</th><th>60–69%</th><th>70–100%</th><th>挂科率</th>' +
+      '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<div class="prog-sub">口径说明</div>' +
+      '<p class="small muted" style="line-height:1.7">数据取自《26-27 全专业导览图》各专业卡片「25-26 学年均分情况」表：行为当前在读年级（大一至大四，新专业仅列已开年级），「学生均分」为该年级该学年均分，「在读人数」为该年级人数，分数段列与挂科率为原表标注值。各分数段占比由各段人数 ÷ 在读人数换算，合计因四舍五入可能存在 ±0.1% 误差。最高在读年级为 ' + esc(latest.year) + '，说明该专业目前最高读到' + esc(latest.year) + '。</p>';
+  }
+
   var sameSchool = A.programmes.filter(function (x) { return x.school === p.school && x.code !== p.code; });
 
   app.innerHTML =
@@ -295,23 +367,32 @@
             '<div class="s1-item"><span class="k">典型发展方向</span><span class="v" style="font-weight:400">' + esc(p.careers) + '</span></div>' +
             '<div class="s1-item"><span class="k">关键词</span><span class="v kw-list" style="margin-top:4px">' + p.keywords.map(function (k) { return '<span class="chip">' + esc(k) + '</span>'; }).join('') + '</span></div>' +
           '</div>' +
+          guideCardHtml() +
         '</section>' +
 
-        '<section id="progression"><h2><span class="num">02</span>升学情况 · 2025 届</h2>' +
+        '<section id="guideinfo"><h2><span class="num">02</span>专业解读 · 26-27 全专业导览图</h2>' +
+          mmHtml() +
+        '</section>' +
+
+        '<section id="cohort"><h2><span class="num">03</span>在读学生数据 · 25-26 学年均分情况</h2>' +
+          statsHtml() +
+        '</section>' +
+
+        '<section id="progression"><h2><span class="num">04</span>升学情况 · 2025 届</h2>' +
           progHtml(p) +
         '</section>' +
 
-        '<section id="structure"><h2><span class="num">03</span>课程结构 · Stage 2–4</h2>' +
+        '<section id="structure"><h2><span class="num">05</span>课程结构 · Stage 2–4</h2>' +
           '<p class="body" style="margin-bottom:16px">下表来自培养方案 Modular Structure 一节。每行是一门模块，含模块代码、中英文课程名、学分、开课学期与先修要求；<span class="tagline tag-comp">专业必修</span> / <span class="tagline tag-elec">专业选修</span> 为该课程在本专业培养方案中的归属，<b>D1 / D2 / D3</b> 为学位要求模块（D1 对应中国学位、D2 对应利物浦学位、D3 为中英双学位均须通过）。培养方案中 Stage 2–4 的标注总量为 50 / 40 / 40 学分，实际修读以必修 + 选修规则为准；选修组标题中的文字即培养方案原文的选课规则。</p>' +
           stagesHtml +
         '</section>' +
 
-        '<section id="stage1"><h2><span class="num">04</span>Stage 1（大一）选课要求</h2>' +
+        '<section id="stage1"><h2><span class="num">06</span>Stage 1（大一）选课要求</h2>' +
           s1Html +
           '<p class="small muted" style="margin-top:12px">来源：<a href="files/Stage%201%20Curriculum%20AY2627.pdf" target="_blank" rel="noopener">Stage 1 Curriculum AY2026-2027</a> 附表。</p>' +
         '</section>' +
 
-        '<section id="source"><h2><span class="num">05</span>源文件</h2>' +
+        '<section id="source"><h2><span class="num">07</span>源文件</h2>' +
           '<div class="side-card" style="padding:18px 20px">' +
             '<div class="file-row" style="border-bottom:1px solid var(--line-soft)"><span>' + ic('file') + '</span><span><b>' + esc(p.pdf) + '</b><small>Undergraduate Programme Specification · Cut-off ' + esc(p.cutoff || '2026-12-17') + '</small></span></div>' +
             '<div class="detail-actions" style="margin-top:14px">' +
@@ -323,9 +404,17 @@
               '<iframe title="' + esc(p.pdf) + ' 预览" style="width:100%;height:560px;border:0;display:block"></iframe>' +
             '</div>' +
           '</div>' +
+          '<div class="side-card" style="padding:18px 20px;margin-top:14px">' +
+            '<div class="file-row" style="border-bottom:1px solid var(--line-soft)"><span>' + ic('file') + '</span><span><b>26-27 全专业导览图.pdf</b><small>专业卡片（先修课 / 额外录取 / 2+2 利物浦 / 往年录取分数）+ 思维导图 + 25-26 学年均分情况 · 全 59 个专业海报</small></span></div>' +
+            '<div class="detail-actions" style="margin-top:14px">' +
+              '<a class="btn btn--sm btn--ghost" href="files/' + encodeURIComponent('26-27全专业导览图.pdf') + '" target="_blank" rel="noopener">新窗口打开导览图 ' + ic('external') + '</a>' +
+              '<a class="btn btn--sm btn--ghost" href="files/' + encodeURIComponent('26-27全专业导览图.pdf') + '" download>下载原件 ' + ic('download') + '</a>' +
+            '</div>' +
+            '<p class="small muted" style="margin-top:10px">本页「导览图 · 报考速览」「专业解读」「在读学生数据」三个区块的数据均由该海报提取（统计表取自 PDF 文本层，卡片与思维导图为 OCR 后人工校对）。</p>' +
+          '</div>' +
         '</section>' +
 
-        '<section id="aims"><h2><span class="num">06</span>培养目标（原文）</h2>' +
+        '<section id="aims"><h2><span class="num">08</span>培养目标（原文）</h2>' +
           '<details class="side-card" style="padding:0;overflow:hidden"><summary style="cursor:pointer;padding:14px 20px;font-weight:600;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:48px">展开 Programme Aims 英文原文 <span class="small muted">Section A</span></summary>' +
           '<div style="padding:0 20px 18px;border-top:1px solid var(--line-soft)"><p class="small" style="white-space:pre-line;color:#334155;line-height:1.75;margin-top:14px">' + esc(p.aims_en) + '</p></div></details>' +
         '</section>' +

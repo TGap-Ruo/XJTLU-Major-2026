@@ -618,3 +618,19 @@ table.prog-tbl th,table.prog-tbl td{padding:6px 8px;border-bottom:1px solid var(
 table.prog-tbl th{background:#F1F5F9;font-size:11px;color:var(--soft);font-weight:600}
 table.prog-tbl td.n,table.prog-tbl th.n{text-align:right;font-family:var(--mono)}
 @media (max-width:760px){.prog-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.prog-track{grid-template-columns:1fr}.prog-uni-row{grid-template-columns:minmax(0,1fr) auto}.prog-uni-row .tr{display:none}}
+
+
+/* ===== 26-27 全专业导览图：报考速览 / 专业解读 / 25-26 在读数据 ===== */
+.gd-block{margin-top:20px}
+.gd-h{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:14px;color:var(--navy);margin:0 0 10px}
+.gd-h small{font-weight:500;font-size:11.5px;color:var(--soft);letter-spacing:.03em}
+.gd-mind{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gd-card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:14px 16px;border-top:3px solid var(--navy)}
+.gd-card:nth-child(3n+2){border-top-color:var(--accent)}
+.gd-card:nth-child(3n+0){border-top-color:#2E7D5B}
+.gd-k{font-size:11px;letter-spacing:.08em;color:var(--soft);font-weight:700;margin-bottom:6px}
+.gd-v{font-size:13.5px;line-height:1.75;color:var(--ink);overflow-wrap:anywhere}
+.gd-tbl td.n,.gd-tbl th.n{text-align:right;font-variant-numeric:tabular-nums}
+.gd-tbl .bar-mini{height:6px;background:var(--muted-bg);border-radius:3px;overflow:hidden}
+.gd-tbl .bar-mini i{display:block;height:100%;background:var(--navy)}
+@media (max-width:760px){.gd-mind{grid-template-columns:1fr}}
