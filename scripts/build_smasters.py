@@ -4,7 +4,7 @@ import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-UPDATED = '2026-12-31'
+UPDATED = '2027-01-01'
 
 CATS = {'B': '生物 / 医学', 'C': '化学', 'P': '物理', 'M': '数学', 'S': '统计 / 数据', 'D': '编程 / 计算', 'E': '环境 / 地球', 'R': '研究 / 实验'}
 CAT_ORDER = ['B', 'C', 'P', 'M', 'S', 'D', 'E', 'R']
@@ -45,6 +45,10 @@ TPL = {
     'math':          ({'M': 2}, {'M': 100}),
     'actuarial':     ({'M': 2, 'S': 2}, {'M': 55, 'S': 45}),
     'biotech_biz':   ({'B': 2, 'R': 1}, {'B': 65, 'R': 35}),
+    # 脑科学 / 神经科学方向（2027-01-01 新增，面向 UPSY）
+    'neuro_bio':       ({'B': 2, 'S': 1, 'R': 2}, {'B': 48, 'S': 16, 'R': 36}),   # 神经科学/临床神经，要求神经生物学深度
+    'neuro_bio_chem':  ({'B': 2, 'C': 1, 'S': 1, 'R': 2}, {'B': 42, 'C': 14, 'S': 14, 'R': 30}),  # 另需化学/生化先修（如 JHU）
+    'neuro_open':      ({'B': 1, 'S': 1, 'R': 1}, {'B': 34, 'S': 30, 'R': 36}),   # 官网不限本科背景、不设神经科学先修
 }
 
 AOLNS = '生命与自然科学学院（AoLNS）'
@@ -80,8 +84,8 @@ MAJORS = [
      '统计与数据双主线：数理统计全课程+生物统计/临床试验+机器学习与大数据。'),
     ('UPSY', '心理学', SMP, '苏州', 'BSc',
      {'B': 1, 'C': 0, 'P': 0, 'M': 1, 'S': 2, 'D': 1, 'E': 0, 'R': 2},
-     '心理学全分支（认知、发展、社会、临床、变态、组织、文化、学习、批判、神经心理）加方法论系列：心理学方法论、研究方法、心理统计、心理测试、行为数据分析、高级统计、质性方法、行为数据分析、脑与行为；研究项目 + 毕业论文（10）+ 20 学分 FYP + 科研伦理。方法学与统计训练强（S=2, R=2），量化编程 D=1（行为数据分析）。',
-     '心理学+研究方法学双主线：全分支课程+高级统计/行为数据分析+两段研究训练。'),
+     '2026-27 培养方案：Stage 2 大脑与认知、发展心理、社会心理与个体差异、生物心理学 + 研究方法与统计 I/II + 面向科学的人工智能导论；Stage 3 认知与认知神经科学、心理生物学与动机、临床与司法心理、毕生发展与健康 + 研究方法与统计 III/IV；Stage 4 毕业论文（10 学分）+ 科学研究中的批判性思维与应用技能，选修含食欲调控与肥胖（神经科学视角）、疼痛心理生物学、精神病性障碍心理学、老年心理、网络心理学与人机交互。统计与方法学连续四学期（S=2, R=2），神经科学停留在心理/行为层面（B=1）；无细胞/分子神经科学、神经解剖、药理，无化学与湿实验课程（C=0）。',
+     '心理学全分支 + 四学期研究方法与统计；神经科学偏认知/生物心理层面，缺细胞分子神经与化学。'),
     ('UBIF', '生物信息学', AOLNS, '苏州', 'BSc',
      {'B': 2, 'C': 1, 'P': 0, 'M': 1, 'S': 2, 'D': 2, 'E': 0, 'R': 2},
      '生物基础很厚（生化、细胞分子、遗传、微生物、基因组、蛋白结构、分子遗传、细胞信号与癌症、免疫、组学分析、计算生物学、系统生物学、基因编辑、生物制品、生物分析、蛋白质组、药物设计、癌症生物学、流行病学、结构生物学、基因治疗、微生物组、代谢通量、转录组、智能工业、生物信息工具、基因组学、生物影像）+ 编程、数据库（D=2）。数学为 1（M=1），统计偏组学分析（S=2）。生物信息、计算生物学、基因组学方向最对口。',
@@ -849,6 +853,89 @@ add('UCL-PSYSCI', UCL, UCL_CN, 'Psychological Sciences MSc', '心理科学（转
     'UCL 心理与语言科学部 BPS 认证心理学转换硕士（2 年制）：面向非心理学背景，UPSY 已修心理学本科无需申请',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/psychological-sciences-msc')
 
+
+# ---- 脑科学 / 神经科学方向扩充（2027-01-01 逐校核对官网 2027 入学页）----
+# 英国 G5 + KCL + 帝国理工
+add('UCL-BMS', UCL, UCL_CN, 'Brain and Mind Sciences MSc', '脑与心智科学', '脑科学 / 神经科学', 'neuro_bio',
+    '2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、biochemistry）或医学学位；未修过 basic cellular neuroscience 者须在第一年补修 UCL 入门模块；2 年制（第一年 UCL，第二年巴黎）',
+    '2:1 神经科学/生物科学/心理学等 + 基础细胞神经科学（否则须补修）', '2:1 相关学科；英语 Level 1；2 年制',
+    '官网把 psychology 明确列入认可背景；但注明若本科未修基础细胞神经科学，须在第一年补修 UCL 入门模块——UPSY 的生物心理/认知神经属行为层面，B=1/2 的缺口正对应这一条；2 年制约第 2 年在巴黎，需确认学制与费用',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/brain-and-mind-sciences-msc')
+add('UCL-CLIN', UCL, UCL_CN, 'Clinical Neuroscience MSc', '临床神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
+    '2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、pharmacology、biochemistry）或医学学位；或医学相关专业（护理、理疗等）',
+    '2:1 神经科学/心理学/生理/药理/生化等', '2:1 相关学科；英语 Level 1',
+    'UCL 临床神经科学硕士：官网认可背景明列 psychology；课程偏神经/精神疾病的机制与临床研究，UPSY 的临床/司法心理、变态心理（精神病性障碍选修）可作衔接，但神经生物学深度不足（B=1/2），属基本匹配而非直接匹配',
+    'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/clinical-neuroscience-msc-2026')
+add('OXF-NEU', OXF, OXF_CN, 'MSc in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
+    '一等或强 2:1 荣誉学位（任何 scientific discipline）；官网明确鼓励物理科学背景，也欢迎心理学、生化、神经科学等生物类背景；无需 GRE；须有研究经历（加分项）',
+    '一等/强 2:1 科学学科 + 两段实验室研究经历（竞争项）', '一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE',
+    '牛津跨系神经科学硕士：12 个月，必修神经解剖、突触与信号转导、神经元细胞与分子生物学、系统神经科学，两段 16 周实验室轮转，面试含 10 分钟研究汇报；近三年均 c.16 个名额 / 234 人申请，竞争极强。UPSY 官网认可但其分子细胞与解剖先修缺口明显（B=1/2），属冲刺',
+    'https://www.ox.ac.uk/admissions/graduate/courses/msc-neuroscience')
+add('OXF-CTN', OXF, OXF_CN, 'MSc in Clinical and Therapeutic Neuroscience', '临床与治疗神经科学', '脑科学 / 神经科学', 'neuro_bio',
+    '一等或强 2:1 荣誉学位（任何 science discipline）；卫生服务或健康相关领域专业培训/工作经历亦可计入；无需 GRE',
+    '一等/强 2:1 科学学科（心理学属科学学科）', '一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE',
+    '牛津精神病学系 12 个月项目：神经精神/神经疾病、治疗研发、脑成像与行为研究；官网写 any science discipline——心理学可申但需在 PS 中补足神经科学与精神疾病研究的动机与经历；两个 12 周研究项目',
+    'https://www.ox.ac.uk/admissions/graduate/courses/msc-clinical-and-therapeutic-neuroscience')
+add('CAM-BTN', CAM, CAM_CN, 'MPhil in Biological Sciences (Basic & Translational Neuroscience) by advanced study', '生物科学（基础与转化神经科学）', '脑科学 / 神经科学', 'neuro_bio',
+    'High II.i 荣誉学位；官网明确列出认可背景含 psychology、neuroscience、physiology、pharmacology、biochemistry、molecular biology、genetics、medicine、statistics 等',
+    'High 2:1 + 神经/心理/生物等认可学科', 'High 2:1；IELTS 7.0（听力/写作/口语 7.0，阅读 6.5）',
+    '剑桥基础与转化神经科学 MPhil（advanced study，授课型）：官网认可学科明列 psychology；课程含神经科学基础与研究方法，要求 High 2:1（西浦约 65%+ 视对应档），UPSY 神经生物学深度为 1/2，属基本匹配',
+    'https://www.postgraduate.study.cam.ac.uk/courses/directory/blpdmpbtn/requirements')
+add('CAM-BHD', CAM, CAM_CN, 'MPhil in Brain Health and Disease: Clinical Neurosciences', '脑健康与疾病：临床神经科学', '脑科学 / 神经科学', 'neuro_open',
+    'Good II.i 荣誉学位（英国 2:1 或同等）；官网明确欢迎不同学科背景、不要求神经科学先修（"regardless of their undergraduate discipline"）',
+    '2:1 任何学科（无需神经科学先修）', 'Good 2:1；英语：剑桥 standard 档（以官网为准）',
+    '剑桥临床神经科学系 1 年制 MPhil：以授课 + 研究项目为主，官网写明欢迎各学科背景、not only those with prior training in neuroscience——UPSY 可申且无先修缺口（A）；但剑桥标准 2:1 与名额竞争仍需高均分，且需在 PS 证明对脑健康/临床研究的兴趣',
+    'https://www.clinical-neuroscience.cam.ac.uk/education/mphil-brain-health-and-disease-clinical-neurosciences')
+add('CAM-CGNEU', CAM, CAM_CN, 'MPhil in Cognitive Neurosciences', '认知神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
+    '最低 2:1 学位（或国际同等）即可申请，不限本科专业；须提交 300 词 PS 说明对认知神经科学的兴趣；项目以 10 个月为主，含 9 个月实验室研究 + 神经营养/脑成像方法训练（MRI、EEG、MEG、计算建模）',
+    '2:1 任何学科 + 研究兴趣陈述', '2:1；英语：剑桥 standard 档；2027 入学申请已关闭（截止 2026-12-02），下一轮预计 2027-09 开放',
+    '剑桥 Mind and Brain Institute / MRC CBU 的 10 个月 MPhil（授课型）：官网仅要求 2:1，不限专业，心理学是典型来源；但核心是 9 个月独立研究 + 神经影像方法，需编程/统计基础——UPSY 统计与方法学（S=2, R=2）对口，但影像/计算无课程，D=1/2；且 2027 入学已截止',
+    'https://www.postgraduate.study.cam.ac.uk/courses/directory/cvcmmpcns/study')
+add('KCL-NEURO', KCL, KCL_CN, 'Neuroscience MSc', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
+    '2:1 生物学科（biological discipline）荣誉学位或医学学位（MBBS）；官网注明非生物学位或较低学位者会被考虑（case-by-case）',
+    '2:1 生物学科（非生物学位个案考虑）', '2:1 生物学科；英语 Band D（IELTS 6.5，各项 6.0）',
+    'KCL IoPPN 神经科学硕士：偏精神病学、心理学与神经病学交叉，官网面向 diverse backgrounds，但常规门槛是生物学科 2:1，心理学属非生物学位需个案评估——UPSY 需用生物心理学/心理生物学/认知神经课程与成绩论证；B=1/2，基本匹配偏保守',
+    'https://www.kcl.ac.uk/study/postgraduate-taught/courses/neuroscience-msc')
+add('IMP-EXN', IMP, IMP_CN, 'MRes Experimental Neuroscience', '实验神经科学（研究硕士）', '脑科学 / 神经科学', 'neuro_bio',
+    '2:1 合适学科（appropriate subject）；官网未单列 psychology，属 Department of Brain Sciences 的实验室研究型 MRes；2 个 18 周实验室项目 + 口头/海报汇报',
+    '2:1 合适科学学科 + 实验室研究经历', '2:1；英语 standard 档（IELTS 6.5，各项 6.0）',
+    '帝国理工脑科学系 MRes：以细胞/分子/环路/影像实验室研究为主，官网只写 appropriate subject，未像 Translational Neuroscience 那样明列 psychology——UPSY 可申但需补湿实验/实验室经历，保守看属冲刺项目',
+    'https://www.imperial.ac.uk/study/courses/postgraduate-taught/experimental-neuroscience/')
+
+# 美国（2027-01-01 新增）
+add('GU-NEURO', 'Georgetown University', '乔治城大学', 'MS in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
+    '本科 GPA ≥3.0；本科须修过以下至少一个学科：生物化学、生物信息、细胞/分子生物学、认知科学、计算机、神经科学、物理或 psychology；不需 GRE/MCAT；WES/NACES 认证',
+    'GPA 3.0 + 至少一门 psychology/cognitive science/neuroscience 等课程', 'GPA 3.0；无 GRE；国际生需 TOEFL/IELTS',
+    '美国少数明确把 psychology 列作合格先修学科之一的 MS in Neuroscience（乔治城神经科学系）；UPSY 的心理学 + 认知/生物心理 + 统计符合条件，但课程含细胞分子与系统神经科学，神经生物学深度仍是缺口（B=1/2）',
+    'https://neuro.georgetown.edu/academic-programs/ms_neuroscience/ms_admissions/', country='美国')
+add('JHU-NEURO', 'Johns Hopkins University', '约翰斯·霍普金斯大学', 'MS in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio_chem',
+    '本科学位（不限专业），但官网建议修过 biology、inorganic chemistry、organic chemistry、physics、calculus，并推荐 cell biology 与 biochemistry；无须 GRE；9 个月课程 + 12 个月实验室研究 + 论文',
+    '建议生物+无机/有机化学+物理+微积分+细胞生物学/生化', '本科（不限专业）；无 GRE；建议上述科学先修',
+    'JHU 神经科学系研究型 MS：录取者多为生物/化学/物理背景，官网列出的推荐课程中 UPSY 仅数学（MTH030）接近，缺化学、物理、细胞生物与生化（C=0）——按课程匹配判 C，需补修先修课或选偏认知/系统方向后再申',
+    'https://neuroscience.jhu.edu/graduate/51', country='美国')
+add('TC-NEUROED', 'Columbia University', '哥伦比亚大学', 'MS in Neuroscience and Education', '神经科学与教育', '脑科学 / 神经科学', 'psych_res',
+    '学士学位（Teachers College 研究生院）；无特定本科专业或神经科学先修要求；需提交 PS、CV、成绩单、2 封推荐信；32 学分 + 硕士论文；TOEFL 100 / IELTS 7.0',
+    '学士学位（无先修课程要求）', '本科；IELTS 7.0 / TOEFL 100；无 GRE（多数 TC 项目不要求）',
+    '哥大 Teachers College 生物行为科学系 MS：神经科学与教育交叉，课程围绕脑-行为关系、认知发展与学习，对心理学/教育背景天然友好；无神经科学先修要求，UPSY 的认知/发展/生物心理与统计方法可直接对接（A）',
+    'http://www.tc.columbia.edu/biobehavioral-sciences/neuroscience-and-education/degrees--requirements/neuroscience-and-education-ms/', country='美国')
+add('BU-ANAT', 'Boston University', '波士顿大学', 'MS in Anatomy & Neurobiology (Vesalius Program)', '解剖学与神经生物学', '脑科学 / 神经科学', 'neuro_bio',
+    '本科学位；科学类 GPA ≥3.0；至少两门本科理科课程（Biology、Chemistry、Psychology、Physiology、Physics、Engineering 均可）；不要求 GRE；学制 2 年，含解剖/神经生物学课程与教学训练',
+    'GPA 3.0 + 2 门理科课程（心理学可计入）', 'GPA 3.0；无 GRE；TOEFL/IELTS 按 BU GMS 要求',
+    'BU 医学院解剖与神经生物学 MS（Vesalius）：官网把 Psychology 列入可计入的理科课程，2 年制、含人体解剖与神经生物学；但偏解剖教学与医学预科，研究型神经科学训练有限，UPSY 课程匹配为基本匹配（B）',
+    'https://www.bumc.bu.edu/anatneuro/apply-now/', country='美国')
+
+# 中国香港 / 新加坡（2027-01-01 新增）
+add('CITYU-NEURO', 'City University of Hong Kong', '香港城市大学', 'MSc in Neuroscience', '神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
+    '认可的本科学位：Life Science / Bioengineering / Psychology / Medicine / Dentistry / Veterinary Medicine / Biostatistics 或相关；偏好修过统计、神经科学、心理学、生理学、病理、药理等综合背景；健康科学背景薄弱者会被额外关注',
+    '心理学等认可学位 + 统计/神经/生理背景（偏好项）', '心理学等认可学位；IELTS 6.5（或 CET-6 450）；1 年制',
+    '港城大神经科学系 MSc（2027 入学 1 年制）：官网把 Psychology 明确列为认可学位，且优先考虑修过统计、神经科学、心理、生理的学生——UPSY 的心理学全分支 + 四学期统计正好对口；但分子/细胞神经科学课程深度不足，按模型判基本匹配（B）',
+    'https://www.cityu.edu.hk/neuro/edu/msn.htm', country='中国香港')
+add('NUS-HPP', 'National University of Singapore', '新加坡国立大学', 'MSc in Human Potential and Performance (Applied Neuroscience specialisation)', '人类潜能与表现（应用神经科学方向）', '脑科学 / 神经科学', 'psych_cogneuro',
+    '相关荣誉学士（4 年制）学位，学科需涉及 psychology、physiology 或 neuroscience；3 年制学士须有至少 1 年工作经验；须通过项目面试；IELTS 6.0 / TOEFL 85',
+    '心理学/生理学/神经科学等相关学士 + 入学面试', '相关学士（3 年制需 1 年工作）；IELTS 6.0；1 年制',
+    'NUS 医学院 MSc HPP（应用神经科学方向）：官网写明面向 psychology / physiology / neuroscience 背景，UPSY 可直接申；含应用神经科学、表现心理与生理三方向，需面试；课程偏表现与应用神经科学，分子神经深度有限（B=1/2），但比 UK 神经科学 MSc 更友好',
+    'https://medicine.nus.edu.sg/graduatestudies/education/msc-in-human-potential-and-performance/', country='新加坡')
+
 # ---- 准入名单（按学科边界，避免“只对模板打分”造成虚高）----
 GROUPS = {
     'BIO': ['SHF-MBB', 'SHF-HMG', 'SHF-CBT', 'MAN-CELL', 'MAN-CRMB', 'KCL-BMSR', 'LEE-BBE'],
@@ -866,6 +953,9 @@ GROUPS = {
              'IMP-TN', 'UCL-LSN', 'OXF-PR', 'UCL-DEP', 'UCL-EDN', 'UCL-PSMH'],
     # 心理学转换型（BPS 认证，面向非心理学背景）：UPSY 已修心理学本科，按 X 处理；页面对 UPSY 给出专门说明
     'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV', 'UCL-PSYSCI'],
+    # 脑科学 / 神经科学（2027-01-01 新增 15 个；仅 UPSY 可申）
+    'PSY_NEURO': ['UCL-BMS', 'UCL-CLIN', 'OXF-NEU', 'OXF-CTN', 'CAM-BTN', 'CAM-BHD', 'CAM-CGNEU', 'KCL-NEURO', 'IMP-EXN',
+                  'GU-NEURO', 'JHU-NEURO', 'TC-NEUROED', 'BU-ANAT', 'CITYU-NEURO', 'NUS-HPP'],
     # 英国 HCI / 交互设计（2026-12-31 新增：圣安德鲁斯、诺丁汉、约克、爱丁堡 Design Informatics）
     'PSY_HCI_UK': ['STA-HCI', 'NOT-HCI', 'YORK-HCIT', 'ED-DI'],
     'PHYS': ['SHF-PHYS', 'SHF-ASTRO'],
@@ -890,7 +980,7 @@ ALLOW = {
     'UBIP': GROUPS['BIO'] + ['SHF-DDS', 'MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'] + GROUPS['PHARM2'],
     'UCHM': GROUPS['CHEM'] + ['SHF-DDS', 'SHF-MSE', 'SHF-ESD', 'HKU-FSTX', 'HKUST-EVEM'] + GROUPS['CHEM2'] + GROUPS['PHARM2'],
     'UAST': GROUPS['STAT'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['STAT2'] + ['HKU-SPACE'],
-    'UPSY': GROUPS['PSY'] + GROUPS['PSY2'] + GROUPS['PSY_HCI_UK'],
+    'UPSY': GROUPS['PSY'] + GROUPS['PSY2'] + GROUPS['PSY_HCI_UK'] + GROUPS['PSY_NEURO'],
     'UBIF': GROUPS['BIO'] + GROUPS['BIOINFO'] + ['MAN-MBDD'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UBIO': GROUPS['BIO'] + GROUPS['BIOINFO'] + GROUPS['BIO_SCI'] + GROUPS['BIO_BIOT2'] + GROUPS['BIOINFO2'],
     'UAPH': GROUPS['PHYS'] + ['SHF-MSE'] + GROUPS['PHYS2'] + GROUPS['MAT2'],

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 36 所大学的 119 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
+ "updated": "2027-01-01",
+ "scope": "覆盖英国（谢菲尔德、曼彻斯特、南安普顿、国王学院、利兹、华威 + G5 五校：牛津、剑桥、帝国理工、LSE、UCL）、美国、中国香港、新加坡共 39 所大学的 134 个理科硕士项目，面向生命与自然科学学院（AoLNS）10 个专业与数学与物理学院（SMP）4 个专业。",
  "method": "匹配度 = Σ(权重 × min(本科等级 / 要求等级, 1)) / Σ权重 × 100；A ≥85 且无重大缺口，B ≥70 且重大缺口 ≤1，C ≥55，其余 D。等级 0-2 仅表示本科课程覆盖，不代表录取概率。",
  "categories": {
   "B": "生物 / 医学",
@@ -755,6 +755,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -762,7 +852,7 @@
     "B": 10,
     "C": 0,
     "D": 0,
-    "X": 95
+    "X": 110
    },
    "evidence": {
     "B": {
@@ -1684,6 +1774,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -1691,7 +1871,7 @@
     "B": 1,
     "C": 2,
     "D": 0,
-    "X": 99
+    "X": 114
    },
    "evidence": {
     "B": {
@@ -2616,6 +2796,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -2623,7 +2893,7 @@
     "B": 0,
     "C": 4,
     "D": 0,
-    "X": 108
+    "X": 123
    },
    "evidence": {
     "B": {
@@ -3496,6 +3766,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -3503,7 +3863,7 @@
     "B": 3,
     "C": 0,
     "D": 0,
-    "X": 109
+    "X": 124
    },
    "evidence": {
     "B": {
@@ -4489,6 +4849,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -4496,7 +4946,7 @@
     "B": 1,
     "C": 3,
     "D": 0,
-    "X": 97
+    "X": 112
    },
    "evidence": {
     "B": {
@@ -5409,6 +5859,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -5416,7 +5956,7 @@
     "B": 2,
     "C": 4,
     "D": 0,
-    "X": 100
+    "X": 115
    },
    "evidence": {
     "B": {
@@ -6319,6 +6859,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -6326,7 +6956,7 @@
     "B": 1,
     "C": 0,
     "D": 1,
-    "X": 95
+    "X": 110
    },
    "evidence": {
     "B": {
@@ -6554,8 +7184,8 @@
     "E": 0,
     "R": 2
    },
-   "note": "心理学全分支（认知、发展、社会、临床、变态、组织、文化、学习、批判、神经心理）加方法论系列：心理学方法论、研究方法、心理统计、心理测试、行为数据分析、高级统计、质性方法、行为数据分析、脑与行为；研究项目 + 毕业论文（10）+ 20 学分 FYP + 科研伦理。方法学与统计训练强（S=2, R=2），量化编程 D=1（行为数据分析）。",
-   "summary": "心理学+研究方法学双主线：全分支课程+高级统计/行为数据分析+两段研究训练。",
+   "note": "2026-27 培养方案：Stage 2 大脑与认知、发展心理、社会心理与个体差异、生物心理学 + 研究方法与统计 I/II + 面向科学的人工智能导论；Stage 3 认知与认知神经科学、心理生物学与动机、临床与司法心理、毕生发展与健康 + 研究方法与统计 III/IV；Stage 4 毕业论文（10 学分）+ 科学研究中的批判性思维与应用技能，选修含食欲调控与肥胖（神经科学视角）、疼痛心理生物学、精神病性障碍心理学、老年心理、网络心理学与人机交互。统计与方法学连续四学期（S=2, R=2），神经科学停留在心理/行为层面（B=1）；无细胞/分子神经科学、神经解剖、药理，无化学与湿实验课程（C=0）。",
+   "summary": "心理学全分支 + 四学期研究方法与统计；神经科学偏认知/生物心理层面，缺细胞分子神经与化学。",
    "matches": [
     {
      "id": "SHF-MBB",
@@ -7270,12 +7900,102 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "OXF-NEU",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "OXF-CTN",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "CAM-BTN",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "CAM-BHD",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "IMP-EXN",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "GU-NEURO",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": 100.0,
+     "level": "A",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
+    },
+    {
+     "id": "NUS-HPP",
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     }
    ],
    "dist": {
-    "A": 21,
-    "B": 21,
-    "C": 1,
+    "A": 23,
+    "B": 33,
+    "C": 2,
     "D": 0,
     "X": 76
    },
@@ -8154,6 +8874,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -8161,7 +8971,7 @@
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 98
+    "X": 113
    },
    "evidence": {
     "B": {
@@ -9174,6 +9984,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -9181,7 +10081,7 @@
     "B": 2,
     "C": 0,
     "D": 0,
-    "X": 101
+    "X": 116
    },
    "evidence": {
     "B": {
@@ -10121,6 +11021,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -10128,7 +11118,7 @@
     "B": 6,
     "C": 2,
     "D": 0,
-    "X": 106
+    "X": 121
    },
    "evidence": {
     "B": {
@@ -11073,6 +12063,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -11080,7 +12160,7 @@
     "B": 16,
     "C": 4,
     "D": 1,
-    "X": 94
+    "X": 109
    },
    "evidence": {
     "B": {
@@ -11994,6 +13074,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -12001,7 +13171,7 @@
     "B": 2,
     "C": 2,
     "D": 0,
-    "X": 100
+    "X": 115
    },
    "evidence": {
     "B": {
@@ -12927,6 +14097,96 @@
      "score": null,
      "level": "X",
      "severe": 0
+    },
+    {
+     "id": "UCL-BMS",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "UCL-CLIN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-NEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "OXF-CTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BTN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-BHD",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CAM-CGNEU",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "KCL-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "IMP-EXN",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "GU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "JHU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "TC-NEUROED",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "BU-ANAT",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "CITYU-NEURO",
+     "score": null,
+     "level": "X",
+     "severe": 0
+    },
+    {
+     "id": "NUS-HPP",
+     "score": null,
+     "level": "X",
+     "severe": 0
     }
    ],
    "dist": {
@@ -12934,7 +14194,7 @@
     "B": 2,
     "C": 2,
     "D": 1,
-    "X": 99
+    "X": 114
    },
    "evidence": {
     "B": {
@@ -13148,7 +14408,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13190,7 +14450,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13231,7 +14491,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -13275,7 +14535,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13322,7 +14582,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13369,7 +14629,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13411,7 +14671,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13453,7 +14713,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13498,7 +14758,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13545,7 +14805,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13591,7 +14851,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13636,7 +14896,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13681,7 +14941,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13724,7 +14984,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13769,7 +15029,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.0"
@@ -13810,7 +15070,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13853,7 +15113,7 @@
     "UAPH",
     "UASC"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "7.0"
@@ -13894,7 +15154,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13938,7 +15198,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -13985,7 +15245,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14030,7 +15290,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14077,7 +15337,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "6.5"
@@ -14119,7 +15379,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14162,7 +15422,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14206,7 +15466,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14248,7 +15508,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14295,7 +15555,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14340,7 +15600,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -14380,7 +15640,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -14420,7 +15680,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14465,7 +15725,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -14508,7 +15768,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "First",
     "ielts": "6.5"
@@ -14550,7 +15810,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "一等",
     "ielts": "7.5"
@@ -14593,7 +15853,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "一等",
     "ielts": "7.5"
@@ -14640,7 +15900,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "Good II.i",
     "ielts": "7.0",
@@ -14690,7 +15950,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14733,7 +15993,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14779,7 +16039,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14823,7 +16083,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14865,7 +16125,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14907,7 +16167,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -14951,7 +16211,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2 等",
     "ielts": "6.5"
@@ -14995,7 +16255,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2 等",
     "ielts": "7.0"
@@ -15039,7 +16299,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2 等",
     "ielts": "7.0"
@@ -15083,7 +16343,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2 等",
     "ielts": "7.0"
@@ -15125,7 +16385,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "85"
@@ -15172,7 +16432,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "85"
@@ -15217,7 +16477,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "85"
@@ -15262,7 +16522,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "85"
@@ -15303,7 +16563,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "80"
@@ -15348,7 +16608,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0"
    }
@@ -15393,7 +16653,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0"
    }
@@ -15436,7 +16696,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0"
    }
@@ -15482,7 +16742,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5",
     "toefl": "80"
@@ -15526,7 +16786,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5"
    }
@@ -15566,7 +16826,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5",
     "toefl": "79"
@@ -15609,7 +16869,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5",
     "toefl": "79"
@@ -15654,7 +16914,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5",
     "toefl": "79"
@@ -15696,7 +16956,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   {
    "id": "BERK-MA",
@@ -15734,7 +16994,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "7.0",
     "toefl": "90"
@@ -15776,7 +17036,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   {
    "id": "JHU-SCM",
@@ -15814,7 +17074,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "7.0",
     "toefl": "100"
@@ -15856,7 +17116,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "toefl": "100",
     "gpa": "3.0"
@@ -15898,7 +17158,7 @@
     "UBIO",
     "UAPH"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "gpa": "3.0"
    }
@@ -15940,7 +17200,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "toefl": "100",
     "gpa": "3.0"
@@ -15981,7 +17241,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "gpa": "3.0"
    }
@@ -16028,7 +17288,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   {
    "id": "UIUC-MSE",
@@ -16072,7 +17332,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "7.5",
     "toefl": "103",
@@ -16121,7 +17381,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   {
    "id": "UCLA-MSE",
@@ -16165,7 +17425,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "gpa": "3.0"
    }
@@ -16213,7 +17473,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.5"
@@ -16248,7 +17508,7 @@
     "R": 25
    },
    "exclude": [],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16283,7 +17543,7 @@
     "R": 25
    },
    "exclude": [],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -16330,7 +17590,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "6.5"
@@ -16377,7 +17637,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16424,7 +17684,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16470,7 +17730,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16516,7 +17776,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16562,7 +17822,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16611,7 +17871,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16659,7 +17919,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16705,7 +17965,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16751,7 +18011,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -16797,7 +18057,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16844,7 +18104,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16891,7 +18151,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "一等",
     "ielts": "7.0"
@@ -16938,7 +18198,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -16987,7 +18247,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17035,7 +18295,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17083,7 +18343,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17131,7 +18391,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17179,7 +18439,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17227,7 +18487,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -17274,7 +18534,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17320,7 +18580,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -17369,7 +18629,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -17416,7 +18676,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0",
     "toefl": "80"
@@ -17463,7 +18723,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0"
    }
@@ -17511,7 +18771,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.0"
    }
@@ -17557,7 +18817,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "6.5",
@@ -17605,7 +18865,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "6.5",
     "toefl": "93"
@@ -17654,7 +18914,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   {
    "id": "UW-MHCID",
@@ -17699,7 +18959,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "7.5",
     "toefl": "106",
@@ -17749,7 +19009,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "ielts": "7.5",
     "toefl": "100",
@@ -17797,7 +19057,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "gpa": "3.0"
    }
@@ -17842,7 +19102,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "7.0"
@@ -17888,7 +19148,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -17933,7 +19193,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -17979,7 +19239,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18024,7 +19284,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
     "ielts": "6.5"
@@ -18070,7 +19330,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "6.5"
@@ -18116,7 +19376,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18162,7 +19422,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18208,7 +19468,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18254,7 +19514,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18300,7 +19560,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
    }
@@ -18346,7 +19606,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2",
     "ielts": "7.0"
@@ -18395,7 +19655,7 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:2"
    }
@@ -18440,9 +19700,704 @@
     "UASC",
     "UFMA"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
+   }
+  },
+  {
+   "id": "UCL-BMS",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Brain and Mind Sciences MSc",
+   "name_cn": "脑与心智科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、biochemistry）或医学学位；未修过 basic cellular neuroscience 者须在第一年补修 UCL 入门模块；2 年制（第一年 UCL，第二年巴黎）",
+   "prereq": "2:1 神经科学/生物科学/心理学等 + 基础细胞神经科学（否则须补修）",
+   "gpa_lang": "2:1 相关学科；英语 Level 1；2 年制",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "官网把 psychology 明确列入认可背景；但注明若本科未修基础细胞神经科学，须在第一年补修 UCL 入门模块——UPSY 的生物心理/认知神经属行为层面，B=1/2 的缺口正对应这一条；2 年制约第 2 年在巴黎，需确认学制与费用",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/brain-and-mind-sciences-msc",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "UCL-CLIN",
+   "uni": "University College London",
+   "uni_cn": "伦敦大学学院",
+   "country": "英国",
+   "name": "Clinical Neuroscience MSc",
+   "name_cn": "临床神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、pharmacology、biochemistry）或医学学位；或医学相关专业（护理、理疗等）",
+   "prereq": "2:1 神经科学/心理学/生理/药理/生化等",
+   "gpa_lang": "2:1 相关学科；英语 Level 1",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "UCL 临床神经科学硕士：官网认可背景明列 psychology；课程偏神经/精神疾病的机制与临床研究，UPSY 的临床/司法心理、变态心理（精神病性障碍选修）可作衔接，但神经生物学深度不足（B=1/2），属基本匹配而非直接匹配",
+   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/clinical-neuroscience-msc-2026",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "OXF-NEU",
+   "uni": "University of Oxford",
+   "uni_cn": "牛津大学",
+   "country": "英国",
+   "name": "MSc in Neuroscience",
+   "name_cn": "神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "一等或强 2:1 荣誉学位（任何 scientific discipline）；官网明确鼓励物理科学背景，也欢迎心理学、生化、神经科学等生物类背景；无需 GRE；须有研究经历（加分项）",
+   "prereq": "一等/强 2:1 科学学科 + 两段实验室研究经历（竞争项）",
+   "gpa_lang": "一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "牛津跨系神经科学硕士：12 个月，必修神经解剖、突触与信号转导、神经元细胞与分子生物学、系统神经科学，两段 16 周实验室轮转，面试含 10 分钟研究汇报；近三年均 c.16 个名额 / 234 人申请，竞争极强。UPSY 官网认可但其分子细胞与解剖先修缺口明显（B=1/2），属冲刺",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-neuroscience",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "7.5"
+   }
+  },
+  {
+   "id": "OXF-CTN",
+   "uni": "University of Oxford",
+   "uni_cn": "牛津大学",
+   "country": "英国",
+   "name": "MSc in Clinical and Therapeutic Neuroscience",
+   "name_cn": "临床与治疗神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "一等或强 2:1 荣誉学位（任何 science discipline）；卫生服务或健康相关领域专业培训/工作经历亦可计入；无需 GRE",
+   "prereq": "一等/强 2:1 科学学科（心理学属科学学科）",
+   "gpa_lang": "一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "牛津精神病学系 12 个月项目：神经精神/神经疾病、治疗研发、脑成像与行为研究；官网写 any science discipline——心理学可申但需在 PS 中补足神经科学与精神疾病研究的动机与经历；两个 12 周研究项目",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-clinical-and-therapeutic-neuroscience",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "7.5"
+   }
+  },
+  {
+   "id": "CAM-BTN",
+   "uni": "University of Cambridge",
+   "uni_cn": "剑桥大学",
+   "country": "英国",
+   "name": "MPhil in Biological Sciences (Basic & Translational Neuroscience) by advanced study",
+   "name_cn": "生物科学（基础与转化神经科学）",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "High II.i 荣誉学位；官网明确列出认可背景含 psychology、neuroscience、physiology、pharmacology、biochemistry、molecular biology、genetics、medicine、statistics 等",
+   "prereq": "High 2:1 + 神经/心理/生物等认可学科",
+   "gpa_lang": "High 2:1；IELTS 7.0（听力/写作/口语 7.0，阅读 6.5）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "剑桥基础与转化神经科学 MPhil（advanced study，授课型）：官网认可学科明列 psychology；课程含神经科学基础与研究方法，要求 High 2:1（西浦约 65%+ 视对应档），UPSY 神经生物学深度为 1/2，属基本匹配",
+   "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/blpdmpbtn/requirements",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "High 2:1",
+    "ielts": "7.0"
+   }
+  },
+  {
+   "id": "CAM-BHD",
+   "uni": "University of Cambridge",
+   "uni_cn": "剑桥大学",
+   "country": "英国",
+   "name": "MPhil in Brain Health and Disease: Clinical Neurosciences",
+   "name_cn": "脑健康与疾病：临床神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_open",
+   "background": "Good II.i 荣誉学位（英国 2:1 或同等）；官网明确欢迎不同学科背景、不要求神经科学先修（\"regardless of their undergraduate discipline\"）",
+   "prereq": "2:1 任何学科（无需神经科学先修）",
+   "gpa_lang": "Good 2:1；英语：剑桥 standard 档（以官网为准）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "剑桥临床神经科学系 1 年制 MPhil：以授课 + 研究项目为主，官网写明欢迎各学科背景、not only those with prior training in neuroscience——UPSY 可申且无先修缺口（A）；但剑桥标准 2:1 与名额竞争仍需高均分，且需在 PS 证明对脑健康/临床研究的兴趣",
+   "url": "https://www.clinical-neuroscience.cam.ac.uk/education/mphil-brain-health-and-disease-clinical-neurosciences",
+   "req": {
+    "B": 1,
+    "S": 1,
+    "R": 1
+   },
+   "weights": {
+    "B": 34,
+    "S": 30,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "CAM-CGNEU",
+   "uni": "University of Cambridge",
+   "uni_cn": "剑桥大学",
+   "country": "英国",
+   "name": "MPhil in Cognitive Neurosciences",
+   "name_cn": "认知神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "最低 2:1 学位（或国际同等）即可申请，不限本科专业；须提交 300 词 PS 说明对认知神经科学的兴趣；项目以 10 个月为主，含 9 个月实验室研究 + 神经营养/脑成像方法训练（MRI、EEG、MEG、计算建模）",
+   "prereq": "2:1 任何学科 + 研究兴趣陈述",
+   "gpa_lang": "2:1；英语：剑桥 standard 档；2027 入学申请已关闭（截止 2026-12-02），下一轮预计 2027-09 开放",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "剑桥 Mind and Brain Institute / MRC CBU 的 10 个月 MPhil（授课型）：官网仅要求 2:1，不限专业，心理学是典型来源；但核心是 9 个月独立研究 + 神经影像方法，需编程/统计基础——UPSY 统计与方法学（S=2, R=2）对口，但影像/计算无课程，D=1/2；且 2027 入学已截止",
+   "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cvcmmpcns/study",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1"
+   }
+  },
+  {
+   "id": "KCL-NEURO",
+   "uni": "King's College London",
+   "uni_cn": "伦敦国王学院",
+   "country": "英国",
+   "name": "Neuroscience MSc",
+   "name_cn": "神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "2:1 生物学科（biological discipline）荣誉学位或医学学位（MBBS）；官网注明非生物学位或较低学位者会被考虑（case-by-case）",
+   "prereq": "2:1 生物学科（非生物学位个案考虑）",
+   "gpa_lang": "2:1 生物学科；英语 Band D（IELTS 6.5，各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "KCL IoPPN 神经科学硕士：偏精神病学、心理学与神经病学交叉，官网面向 diverse backgrounds，但常规门槛是生物学科 2:1，心理学属非生物学位需个案评估——UPSY 需用生物心理学/心理生物学/认知神经课程与成绩论证；B=1/2，基本匹配偏保守",
+   "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/neuroscience-msc",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "6.5"
+   }
+  },
+  {
+   "id": "IMP-EXN",
+   "uni": "Imperial College London",
+   "uni_cn": "帝国理工学院",
+   "country": "英国",
+   "name": "MRes Experimental Neuroscience",
+   "name_cn": "实验神经科学（研究硕士）",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "2:1 合适学科（appropriate subject）；官网未单列 psychology，属 Department of Brain Sciences 的实验室研究型 MRes；2 个 18 周实验室项目 + 口头/海报汇报",
+   "prereq": "2:1 合适科学学科 + 实验室研究经历",
+   "gpa_lang": "2:1；英语 standard 档（IELTS 6.5，各项 6.0）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "帝国理工脑科学系 MRes：以细胞/分子/环路/影像实验室研究为主，官网只写 appropriate subject，未像 Translational Neuroscience 那样明列 psychology——UPSY 可申但需补湿实验/实验室经历，保守看属冲刺项目",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/experimental-neuroscience/",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "cls": "2:1",
+    "ielts": "6.5"
+   }
+  },
+  {
+   "id": "GU-NEURO",
+   "uni": "Georgetown University",
+   "uni_cn": "乔治城大学",
+   "country": "美国",
+   "name": "MS in Neuroscience",
+   "name_cn": "神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "本科 GPA ≥3.0；本科须修过以下至少一个学科：生物化学、生物信息、细胞/分子生物学、认知科学、计算机、神经科学、物理或 psychology；不需 GRE/MCAT；WES/NACES 认证",
+   "prereq": "GPA 3.0 + 至少一门 psychology/cognitive science/neuroscience 等课程",
+   "gpa_lang": "GPA 3.0；无 GRE；国际生需 TOEFL/IELTS",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "美国少数明确把 psychology 列作合格先修学科之一的 MS in Neuroscience（乔治城神经科学系）；UPSY 的心理学 + 认知/生物心理 + 统计符合条件，但课程含细胞分子与系统神经科学，神经生物学深度仍是缺口（B=1/2）",
+   "url": "https://neuro.georgetown.edu/academic-programs/ms_neuroscience/ms_admissions/",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "gpa": "3.0"
+   }
+  },
+  {
+   "id": "JHU-NEURO",
+   "uni": "Johns Hopkins University",
+   "uni_cn": "约翰斯·霍普金斯大学",
+   "country": "美国",
+   "name": "MS in Neuroscience",
+   "name_cn": "神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio_chem",
+   "background": "本科学位（不限专业），但官网建议修过 biology、inorganic chemistry、organic chemistry、physics、calculus，并推荐 cell biology 与 biochemistry；无须 GRE；9 个月课程 + 12 个月实验室研究 + 论文",
+   "prereq": "建议生物+无机/有机化学+物理+微积分+细胞生物学/生化",
+   "gpa_lang": "本科（不限专业）；无 GRE；建议上述科学先修",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "JHU 神经科学系研究型 MS：录取者多为生物/化学/物理背景，官网列出的推荐课程中 UPSY 仅数学（MTH030）接近，缺化学、物理、细胞生物与生化（C=0）——按课程匹配判 C，需补修先修课或选偏认知/系统方向后再申",
+   "url": "https://neuroscience.jhu.edu/graduate/51",
+   "req": {
+    "B": 2,
+    "C": 1,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 42,
+    "C": 14,
+    "S": 14,
+    "R": 30
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "TC-NEUROED",
+   "uni": "Columbia University",
+   "uni_cn": "哥伦比亚大学",
+   "country": "美国",
+   "name": "MS in Neuroscience and Education",
+   "name_cn": "神经科学与教育",
+   "field": "脑科学 / 神经科学",
+   "tpl": "psych_res",
+   "background": "学士学位（Teachers College 研究生院）；无特定本科专业或神经科学先修要求；需提交 PS、CV、成绩单、2 封推荐信；32 学分 + 硕士论文；TOEFL 100 / IELTS 7.0",
+   "prereq": "学士学位（无先修课程要求）",
+   "gpa_lang": "本科；IELTS 7.0 / TOEFL 100；无 GRE（多数 TC 项目不要求）",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "哥大 Teachers College 生物行为科学系 MS：神经科学与教育交叉，课程围绕脑-行为关系、认知发展与学习，对心理学/教育背景天然友好；无神经科学先修要求，UPSY 的认知/发展/生物心理与统计方法可直接对接（A）",
+   "url": "http://www.tc.columbia.edu/biobehavioral-sciences/neuroscience-and-education/degrees--requirements/neuroscience-and-education-ms/",
+   "req": {
+    "B": 1,
+    "S": 2,
+    "R": 2
+   },
+   "weights": {
+    "B": 35,
+    "S": 35,
+    "R": 30
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "ielts": "7.0",
+    "toefl": "100"
+   }
+  },
+  {
+   "id": "BU-ANAT",
+   "uni": "Boston University",
+   "uni_cn": "波士顿大学",
+   "country": "美国",
+   "name": "MS in Anatomy & Neurobiology (Vesalius Program)",
+   "name_cn": "解剖学与神经生物学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "neuro_bio",
+   "background": "本科学位；科学类 GPA ≥3.0；至少两门本科理科课程（Biology、Chemistry、Psychology、Physiology、Physics、Engineering 均可）；不要求 GRE；学制 2 年，含解剖/神经生物学课程与教学训练",
+   "prereq": "GPA 3.0 + 2 门理科课程（心理学可计入）",
+   "gpa_lang": "GPA 3.0；无 GRE；TOEFL/IELTS 按 BU GMS 要求",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "BU 医学院解剖与神经生物学 MS（Vesalius）：官网把 Psychology 列入可计入的理科课程，2 年制、含人体解剖与神经生物学；但偏解剖教学与医学预科，研究型神经科学训练有限，UPSY 课程匹配为基本匹配（B）",
+   "url": "https://www.bumc.bu.edu/anatneuro/apply-now/",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 48,
+    "S": 16,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "gpa": "3.0"
+   }
+  },
+  {
+   "id": "CITYU-NEURO",
+   "uni": "City University of Hong Kong",
+   "uni_cn": "香港城市大学",
+   "country": "中国香港",
+   "name": "MSc in Neuroscience",
+   "name_cn": "神经科学",
+   "field": "脑科学 / 神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "认可的本科学位：Life Science / Bioengineering / Psychology / Medicine / Dentistry / Veterinary Medicine / Biostatistics 或相关；偏好修过统计、神经科学、心理学、生理学、病理、药理等综合背景；健康科学背景薄弱者会被额外关注",
+   "prereq": "心理学等认可学位 + 统计/神经/生理背景（偏好项）",
+   "gpa_lang": "心理学等认可学位；IELTS 6.5（或 CET-6 450）；1 年制",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "港城大神经科学系 MSc（2027 入学 1 年制）：官网把 Psychology 明确列为认可学位，且优先考虑修过统计、神经科学、心理、生理的学生——UPSY 的心理学全分支 + 四学期统计正好对口；但分子/细胞神经科学课程深度不足，按模型判基本匹配（B）",
+   "url": "https://www.cityu.edu.hk/neuro/edu/msn.htm",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "ielts": "6.5"
+   }
+  },
+  {
+   "id": "NUS-HPP",
+   "uni": "National University of Singapore",
+   "uni_cn": "新加坡国立大学",
+   "country": "新加坡",
+   "name": "MSc in Human Potential and Performance (Applied Neuroscience specialisation)",
+   "name_cn": "人类潜能与表现（应用神经科学方向）",
+   "field": "脑科学 / 神经科学",
+   "tpl": "psych_cogneuro",
+   "background": "相关荣誉学士（4 年制）学位，学科需涉及 psychology、physiology 或 neuroscience；3 年制学士须有至少 1 年工作经验；须通过项目面试；IELTS 6.0 / TOEFL 85",
+   "prereq": "心理学/生理学/神经科学等相关学士 + 入学面试",
+   "gpa_lang": "相关学士（3 年制需 1 年工作）；IELTS 6.0；1 年制",
+   "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
+   "gre_status": "not_required",
+   "note": "NUS 医学院 MSc HPP（应用神经科学方向）：官网写明面向 psychology / physiology / neuroscience 背景，UPSY 可直接申；含应用神经科学、表现心理与生理三方向，需面试；课程偏表现与应用神经科学，分子神经深度有限（B=1/2），但比 UK 神经科学 MSc 更友好",
+   "url": "https://medicine.nus.edu.sg/graduatestudies/education/msc-in-human-potential-and-performance/",
+   "req": {
+    "B": 2,
+    "S": 1,
+    "R": 2
+   },
+   "weights": {
+    "B": 46,
+    "S": 18,
+    "R": 36
+   },
+   "exclude": [
+    "UBMS",
+    "UPHS",
+    "UMTS",
+    "UENV",
+    "UBIP",
+    "UCHM",
+    "UAST",
+    "UBIF",
+    "UBIO",
+    "UAPH",
+    "UAMA",
+    "UASC",
+    "UFMA"
+   ],
+   "checked": "2027-01-01",
+   "grade": {
+    "ielts": "6.0"
    }
   }
  ]

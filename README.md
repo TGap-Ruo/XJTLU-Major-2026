@@ -4,7 +4,7 @@
 
 - **线上站点**：<http://114.55.102.209:8000/>
 - **技术形态**：纯静态 HTML + CSS + 原生 JavaScript，无需后端或数据库
-- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；140 个工科硕士目标项目覆盖 40 所高校；11 个商科专业 × 30 所商学院 302 个商科硕士项目（2026-12-30 新增美国 11 所商学院 25 个项目）；14 个理科专业（AoLNS 10 + SMP 4）× 36 所大学 119 个理科硕士项目（英国含 G5、美国、中国香港、新加坡）；2026-12-31 为心理学（UPSY）扩充 41 个可申项目（心理学/心理健康·临床精神科学/认知神经/组织社会/行为科学/人机交互，含 G5 17 个，英国 HCI 新增圣安德鲁斯、诺丁汉、约克、爱丁堡 Design Informatics），UPSY 可申 43 个（A 21 / B 21 / C 1），另有 9 个 BPS 转换课程对 UPSY 标 X
+- **当前数据规模**：59 个本科专业；14 个 AIAT / 太仓工科专业的课程画像；140 个工科硕士目标项目覆盖 40 所高校；11 个商科专业 × 30 所商学院 302 个商科硕士项目（2026-12-30 新增美国 11 所商学院 25 个项目）；14 个理科专业（AoLNS 10 + SMP 4）× 39 所大学 134 个理科硕士项目（英国含 G5、美国、中国香港、新加坡）；2026-12-31 为心理学（UPSY）扩充心理学/心理健康·临床精神科学/认知神经/组织社会/行为科学/人机交互项目；2027-01-01 新增 15 个脑科学 / 神经科学项目（UCL 脑与心智科学、UCL 临床神经科学、牛津神经科学、牛津临床与治疗神经科学、剑桥基础与转化神经科学、剑桥脑健康与疾病、剑桥认知神经科学、KCL 神经科学、帝国理工实验神经科学 MRes、乔治城 MS Neuroscience、JHU MS Neuroscience、哥大 TC 神经科学与教育、BU 解剖与神经生物学、港城大神经科学、NUS 人类潜能与表现·应用神经科学），UPSY 可申 58 个（A 23 / B 33 / C 2），其中 G5 25 个，另有 9 个 BPS 转换课程对 UPSY 标 X
 
 ## 页面与功能
 
@@ -16,7 +16,7 @@
 | `compare.html` | 工科课程对比：在 14 个工科专业之间并排比较课程覆盖与差异 |
 | `masters.html` | 工科硕士匹配：面向 14 个工科专业，按本科专业查看硕士项目匹配度、先修缺口、GRE 口径、项目总结与差距建议 |
 | `bmasters.html` | 商科硕士匹配：IBSS 10 个商科专业 + 太仓智能供应链，覆盖 30 所商学院 302 个硕士项目（会计、金融、经济、管理、营销、商业分析、供应链、精算、金融科技、房地产、ESG、人力资源），按学校分组展示，支持地区 / 学校 / 方向 / 关键词筛选 |
-| `smasters.html` | 理科硕士匹配：AoLNS 10 个 + SMP 4 个理科专业，覆盖英国（12 校 + G5）、美国、中国香港、新加坡 36 所大学 119 个理科硕士项目（生物医学、生物信息、化学、材料、环境、统计、数据科学、精算、心理学/心理健康/认知神经/人机交互、物理、数学）；心理学 UPSY 可申 43 个（G5 17 个） |
+| `smasters.html` | 理科硕士匹配：AoLNS 10 个 + SMP 4 个理科专业，覆盖英国（18 校，含 G5）、美国、中国香港、新加坡 39 所大学 134 个理科硕士项目（生物医学、生物信息、化学、材料、环境、统计、数据科学、精算、心理学/心理健康/认知神经/人机交互、脑科学/神经科学、物理、数学）；心理学 UPSY 可申 58 个（G5 25 个） |
 | `about.html` | 关于与源文件：数据来源、培养方案 PDF、免责声明与使用说明 |
 
 ### 工科硕士匹配页说明
@@ -42,7 +42,8 @@
 ### 理科硕士匹配页说明
 
 - 覆盖 14 个理科专业：生命与自然科学学院（AoLNS）10 个（生物医学科学、药学、材料科学与工程、环境科学、生物制药、应用化学、应用统计、心理学、生物信息学、生物科学）与数学与物理学院（SMP）4 个（应用物理、数学与应用数学、精算学、金融数学）。
-- 119 个目标项目来自 36 所大学：英国 85 个（谢菲尔德 14、曼彻斯特 8、南安普顿 7、KCL 7、利兹 3、华威 2、UCL 13、帝国理工 4、LSE 8、牛津 4、剑桥 2、爱丁堡 5、诺丁汉 2、伯明翰 1、格拉斯哥 2、布里斯托 1、圣安德鲁斯 1、约克 1）；美国 16 个（卡内基梅隆、佐治亚理工、纽约大学 + 斯坦福 2、JHU 2、华盛顿大学 2、UC Berkeley、杜克、埃默里、乔治城、UIUC、UCSD、UCLA 各 1）；中国香港 12 个（港大 7、港科大 2、港中文 3）；新加坡 6 个（NUS 3、NTU 3）。全部要求依据 2026-12-30 至 2026-12-31 可访问的官网项目页 / 入学要求页整理。
+- 134 个目标项目来自 39 所大学：英国 94 个（谢菲尔德 14、曼彻斯特 8、南安普顿 7、KCL 8、利兹 3、华威 2、UCL 15、帝国理工 5、LSE 8、牛津 6、剑桥 5、爱丁堡 5、诺丁汉 2、伯明翰 1、格拉斯哥 2、布里斯托 1、圣安德鲁斯 1、约克 1）；美国 20 个（卡内基梅隆、佐治亚理工、纽约大学、哥伦比亚大学（TC）、波士顿大学各 1 + 斯坦福 2、JHU 3、华盛顿大学 2、UC Berkeley、杜克、埃默里、乔治城 2、UIUC、UCSD、UCLA 各 1）；中国香港 13 个（港大 7、港科大 2、港中文 3、香港城市大学 1）；新加坡 7 个（NUS 4、NTU 3）。全部要求依据 2026-12-30 至 2027-01-01 可访问的官网项目页 / 入学要求页整理。
+- 2027-01-01 新增 15 个脑科学 / 神经科学项目（仅 UPSY 可申）：UCL 脑与心智科学（2 年制，官网列 psychology，未修细胞神经须补入门模块）、UCL 临床神经科学、牛津 MSc Neuroscience（c.16 名额 / 234 申请）、牛津临床与治疗神经科学、剑桥基础与转化神经科学（认可学科明列 psychology）、剑桥脑健康与疾病（不限本科背景）、剑桥认知神经科学（2:1 不限专业，2027 入学已截止）、KCL 神经科学（生物学科 2:1，非生物学位个案考虑）、帝国理工实验神经科学 MRes、乔治城 MS Neuroscience、JHU MS Neuroscience（建议生物+化学+物理+微积分，判 C）、哥大 TC 神经科学与教育、BU 解剖与神经生物学（Vesalius）、港城大神经科学（Psychology 明列认可）、NUS 人类潜能与表现（应用神经科学方向）。新增模板 `neuro_bio`（B2/S1/R2，UPSY 76→B，单缺口为神经生物学深度）、`neuro_bio_chem`（+C1，UPSY 65→C）、`neuro_open`（不限背景，B1/S1/R1，UPSY 100→A）。UPSY 画像按 2026–27 培养方案重写（四学期研究方法与统计 S=2、心理/行为层面神经科学 B=1、无化学 C=0）。
   - 心理学（UPSY）扩充（2026-12-31）：新增 41 个可申项目 + 9 个转换型（共 50 个新目标，含 G5 补充 7 个：帝国理工 Translational Neuroscience MSc、UCL Language Sciences (Neuroscience of Language and Speech)、UCL Developmental and Educational Psychology、UCL Educational Neuroscience、UCL Psychological Science of Mental Health and Wellbeing in Education、牛津 MSc in Psychological Research、UCL Psychological Sciences 转换课程）——UCL（HCI 硕士接受心理学本科、临床精神健康科学、精神健康科学研究、认知神经科学）、KCL（精神健康研究、发展心理学与精神病理学、组织精神病学与心理学、儿童与青少年精神健康、临床神经科学）、爱丁堡（心理学研究、认知科学、人类认知神经心理学）、曼彻斯特（司法心理学与精神健康）、LSE 5 个心理与行为科学系项目、华威行为与经济科学（科学方向）、牛津实验心理学（研究型）、剑桥 MPhil Psychology、南安健康心理学、港大 3 个（心理学/临床心理学/应用心理学）、NTU 2 个（MSc Psychology、MA Applied Psychology）、CMU MHCI、UW MHCI+D、佐治亚理工 MS-HCI、NYU MA Psychology；英国 HCI 新增 4 个（圣安德鲁斯 Human Computer Interaction MSc、诺丁汉 Human Computer Interaction MSc、约克 MSc Human-Centred Interactive Technologies、爱丁堡 Design Informatics MSc），并把 UCL HCI 更正为 UCLIC 1 年制、英语 Level 4（IELTS 7.5/7.0）；新增模板 psych_clinical / psych_cogneuro / psych_org / psych_behav / psych_hci / psych_hci_design / psych_di / psych_prof / cogsci；BPS 转换课程（谢菲尔德、爱丁堡、诺丁汉、利兹、伯明翰、格拉斯哥 ×2、布里斯托）面向非心理学背景，对 UPSY 在页面上显示 X「不需申请」。
 - GRE 政策按项目官网逐条写入「成绩/语言门槛提示」：斯坦福统计要求 General GRE、杜克统计 GRE 推荐不强制（不接受 GMAT）、JHU 生统/Emory 生统/JHU 生技不要求 GRE、斯坦福 MSE/MRes 不接受 GRE、UIUC/UCSD/UCLA MSE GRE 可选。
 - 用 8 类理科能力（生物/医学 B、化学 C、物理 P、数学 M、统计/数据 S、编程/计算 D、环境/地球 E、研究/实验 R）做 0–2 级课程覆盖匹配；先按官网列出的「认可本科背景」划定可申范围（不在范围内判 X），再在可申范围内打分。
@@ -62,7 +63,7 @@
 │   ├── programmes.js        # programmes.json 的 window 导出，供页面直接加载
 │   ├── masters.json         # 14 个工科专业 + 146 个硕士项目匹配数据
 │   ├── bmasters.json        # 11 个商科专业 + 302 个商科硕士项目匹配数据
-│   ├── smasters.json        # 14 个理科专业 + 119 个理科硕士项目匹配数据
+│   ├── smasters.json        # 14 个理科专业 + 134 个理科硕士项目匹配数据
 │   ├── masters.js           # masters.json 的 window.MASTERS_DATA 导出
 │   ├── bmasters.js          # bmasters.json 的 window.BMASTERS_DATA 导出
 │   ├── smasters.js          # smasters.json 的 window.SMASTERS_DATA 导出
