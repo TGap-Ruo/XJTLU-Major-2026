@@ -4,7 +4,7 @@ import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-UPDATED = '2027-01-01'
+UPDATED = '2027-01-02'
 
 CATS = {'B': '生物 / 医学', 'C': '化学', 'P': '物理', 'M': '数学', 'S': '统计 / 数据', 'D': '编程 / 计算', 'E': '环境 / 地球', 'R': '研究 / 实验'}
 CAT_ORDER = ['B', 'C', 'P', 'M', 'S', 'D', 'E', 'R']
@@ -594,25 +594,25 @@ add('STA-HCI', STA, STA_CN, 'Human Computer Interaction (MSc)', '人机交互', 
     '任何学科良好 2:1 荣誉学位（官网：A good 2.1 Honours undergraduate degree），官网写明欢迎不同学术与职业背景的学生',
     '不限本科专业；必修 Programming Principles and Practice 面向零编程基础学生',
     '2:1（good）；计算机学院英语 Profile 5-D：IELTS 7.0（各项 6.0）',
-    '圣安德鲁斯计算机学院 SACHI 人机交互研究组 1 年制 HCI 硕士：必修 HCI 原理与方法、以用户为中心的交互设计，可选信息可视化 / 交互软硬件；官网明确面向跨学科背景、零编程基础可从必修编程课学起，是对心理学背景最友好的英国 HCI 项目之一；UPSY 缺 HCI/交互设计课程，模型判 B(85)',
+    '圣安德鲁斯计算机学院 SACHI 人机交互研究组 1 年制 HCI 硕士：必修 HCI 原理与方法、以用户为中心的交互设计，可选信息可视化 / 交互软硬件；官网不限本科专业（任何学科 good 2:1），零编程基础可从必修编程课学起——是否匹配取决于交互设计/编程（D）与统计（S）基础：计算背景强在 D 但缺人因研究，心理/社科强在 S/R 但缺 D。',
     'https://www.st-andrews.ac.uk/subjects/computer-science/human-computer-interaction-msc/')
 add('NOT-HCI', NOT, NOT_CN, 'Human Computer Interaction MSc', '人机交互', '人机交互', 'psych_hci_design',
     '2:1（或国际同等）计算机科学、工程、自然科学、社会科学或艺术设计本科（心理学属社会科学，可申）；官网写明欢迎不同学术背景、无需编程经验',
     '2:1 相关学科；无编程先修要求（非计算机背景会先修计算机基础模块）',
     '2:1；IELTS 6.5（各项 6.0）',
-    '诺丁汉计算机学院与工程学院合办的 1 年制 HCI 硕士（Mixed Reality Lab / Human Factors Lab 支撑），官网明确“Open to students from a variety of academic backgrounds, with no prior programming experience required”；核心模块含 HCI 与工效学高级方法、设计民族志、人类绩效测量，偏人因 / UX 研究，与 UPSY 的研究方法与统计训练互补；模型判 B(85)',
+    '诺丁汉计算机学院与工程学院合办 1 年制 HCI 硕士（Mixed Reality Lab / Human Factors Lab 支撑），官网明确 “Open to students from a variety of academic backgrounds, with no prior programming experience required”；核心模块含 HCI 与工效学高级方法、设计民族志、人类绩效测量，偏人因 / UX 研究——对心理/社科背景较友好，但任何背景都仍需补交互设计与编程（D）。',
     'https://www.nottingham.ac.uk/pgstudy/course/taught/human-computer-interaction-msc')
 add('YORK-HCIT', YRK, YRK_CN, 'MSc Human-Centred Interactive Technologies', '人机交互（以人为中心的交互技术）', '人机交互', 'psych_hci_design',
     '2:2 或同等，计算机科学或与人机交互相关的学科（官网举例：design、information technology、psychology），或同等行业经验',
     '2:2 及以上；心理学 / 设计 / IT / 计算机相关背景（或同等行业经验）',
     '2:2 及以上；IELTS 6.5（各项 6.0）',
-    '约克大学 1 年制 HCI 硕士，官网明确把 psychology 列为可接受的相关学科，门槛 2:2（英国 HCI 项目中较友好）；方向覆盖交互技术、用户体验与可用性；语言 IELTS 6.5（各项 6.0）；UPSY 缺 HCI/设计课程，模型判 B(85)',
+    '约克大学 1 年制 HCI 硕士，官网把 psychology、design、IT、计算机列为可接受的相关学科，门槛 2:2（英国 HCI 项目中较友好）；方向覆盖交互技术、用户体验与可用性；IELTS 6.5（各项 6.0）——门槛宽松但限定相关背景，非相关专业需在成绩单/经历中体现 HCI 或 IT 训练。',
     'https://www.york.ac.uk/study/postgraduate-taught/courses-2026/msc-human-centred-interactive-technologies/')
 add('ED-DI', ED, ED_CN, 'Design Informatics MSc', '设计信息学（交互与数据）', '人机交互', 'psych_di',
     '2:1 计算机科学、信息学、人工智能、物理、工程、心理学、哲学、语言学或神经科学本科；须证明扎实编程能力（C/C++、Java、Python、R、Matlab 课程或 MOOC 证书）；毕业设计成绩需 B 以上',
     '2:1 认可学科 + 编程能力证明（HTML/网页设计不计）',
     '2:1；IELTS 7.0（三项 6.5、一项 6.0）',
-    '爱丁堡信息学院与艺术学院合办的设计信息学硕士（HCI/UX 与数据设计交叉方向），官网认可背景明确含 psychology，但硬性要求编程能力证明（R/Matlab 亦可）且毕业设计需 B 以上；英语 7.0；UPSY 编程类课程仅为行为数据分析，模型判 B(80)，申请前需补一门 Python/R 课程或 MOOC',
+    '爱丁堡信息学院与艺术学院合办的设计信息学硕士（HCI/UX 与数据设计交叉）：官网认可学科为计算机、信息学、AI、物理、工程、心理、哲学、语言学、神经科学；硬性要求扎实编程能力证明（C/C++/Java/Python/R/Matlab 课程或 MOOC，HTML 不算）且毕业设计 B 以上；IELTS 7.0（三项 6.5、一项 6.0）——编程（D=2）是决定性门槛，无编程课程或 FYP 偏低者需先补。',
     'https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics')
 add('UCL-CMHS', UCL, UCL_CN, 'Clinical Mental Health Sciences MSc', '临床精神健康科学', '心理健康 / 精神科学', 'psych_clinical',
     '2:1 心理学或相关科学/社会科学本科，或医学/护理/作业治疗/社工等专业健康资格',
@@ -627,7 +627,7 @@ add('UCL-MHSR', UCL, UCL_CN, 'Mental Health Sciences Research MSc', '精神健�
 add('UCL-CNS', UCL, UCL_CN, 'Cognitive Neuroscience MSc', '认知神经科学', '认知神经科学', 'psych_cogneuro',
     '2:1 相关学科，官网欢迎 psychology、neuroscience、medicine、linguistics、biomedical science、philosophy、cognitive science 等背景',
     '心理学/神经科学相关 + 统计与实验设计基础', '2:1 相关学科；英语 Level 2',
-    'UCL 认知神经科学研究所（ICN）招牌项目；官网写明适合 psychology、neuroscience、linguistics、biomedical science 等背景（生物医学科学、生物科学等生命科学专业同样可申）；核心看统计、实验设计与神经科学基础——UPSY 方法学强但神经科学 B=1/2，生物医学各专业生物深度 B=2 但统计/编程相对浅，两边都各有短板',
+    'UCL 认知神经科学研究所（ICN）招牌项目；官网写明适合 psychology、neuroscience、linguistics、biomedical science 等背景（生物医学科学、生物科学等生命科学专业同样可申）；核心看统计、实验设计与神经科学基础——统计与研究训练（S/R）强的专业占优，生命科学背景生物深度够但统计/编程相对浅，心理学背景方法学强但神经科学深度 B=1/2，各专业均需在 PS 中补足另一半。',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/cognitive-neuroscience-msc/2025')
 # ---- KCL（英国）----
 add('KCL-MHS', KCL, KCL_CN, 'Mental Health Studies MSc', '精神健康研究', '心理健康 / 精神科学', 'psych_clinical',
@@ -707,7 +707,7 @@ add('LSE-SCP', LSE, LSE_CN, 'MSc Social and Cultural Psychology', '社会与文�
 add('WAR-BES', WAR, WAR_CN, 'Behavioural and Economic Science (Science Track) MSc', '行为与经济科学（科学方向）', '行为科学', 'psych_behav',
     '2:1 定量取向学科——官网明列 Psychology、Sociology、Mathematics、Engineering、Physics 等，不要求心理或经济先修；英语 Band B',
     '2:1 定量相关学科（心理学可）', '2:1 相关学科；英语 Band B（IELTS 7.0，小分 6.0/6.5）',
-    '华威心理系与经济学系合办，分 Economics Track 与 Science Track：Science Track 专门面向心理学等非经济学定量背景；课程含统计（回归/ANOVA）与 R 编程、数学建模——UPSY 心理统计/高级统计对口，但官网提示需对数学方法不畏惧',
+    '华威心理系与经济学系合办，分 Economics Track 与 Science Track；Science Track 面向心理学、社会学、数学、工程、物理等定量取向学科，也欢迎其他 2:1 申请者但要求不畏惧数学；课程含统计（回归/ANOVA）、R 编程与数学建模，Band B（IELTS 7.0，小分 6.0/6.5）——匹配看统计/数学（S/M）与编程（D）基础，纯化学/生物/环境背景需补数学与编程。',
     'https://warwick.ac.uk/fac/sci/psych/bes/admissions/')
 # ---- 牛津 / 剑桥（英国·G5）----
 add('OXF-EXPR', OXF, OXF_CN, 'MSc by Research in Experimental Psychology', '实验心理学（研究型）', '心理学', 'psych_res',
@@ -762,17 +762,17 @@ add('NTU-MAAPP', NTU, NTU_CN, 'Master of Arts (Applied Psychology)', '应用心�
 add('CMU-MHCI', CMU, CMU_CN, 'Master of Human-Computer Interaction (MHCI)', '人机交互硕士', '人机交互', 'psych_hci',
     '官方学生手册明确“无规定本科专业”（no required discipline），任何本科专业均可申；12 个月项目',
     '本科学位（不限专业）+ 交互设计/编程/R 等任一基础', '无最低 GPA；英语按 CMU SCS 研究生院要求',
-    'CMU HCII 旗舰 MHCI（12 个月，以 Capstone 收尾）；官方手册写明不限制本科专业，心理学 + 用户研究是典型生源；UPSY 的 S/R 训练对口，但编程与设计（D=1/2）需通过作品集与先修课程补足',
+    'CMU HCII 旗舰 MHCI（12 个月，Capstone 收尾；另有 4 学期 Advanced Study）：官网明确 “We do not require specific degrees or backgrounds”，学生来自设计、社科、商科、计算机等；无最低 GPA，GRE 可选，英语按 SCS 要求——任何专业均可申，但匹配看编程、设计与统计基础（D/S），需用作品集/先修课证明对交互方向的投入。',
     'https://www.hcii.cmu.edu/academics/mhci', country='美国')
 add('UW-MHCID', UW, UW_CN, 'MHCI+D — Master of Human-Computer Interaction + Design', '人机交互与设计硕士', '人机交互', 'psych_hci',
     '本科学位（不限专业），建议 GPA 3.0+；需作品集/工作样本与 3 封推荐信',
     '本科学位 + 设计/研究作品集', 'GPA 3.0 建议；IELTS 7.5（口语 8.0）/ TOEFL 106（口语 26）',
-    '华盛顿大学 MHCI+D：人机交互 + 设计，心理学背景可走 UX research 路线；官网语言门槛极高（IELTS 7.5 且口语 8.0），申请需作品集与 3 封推荐信',
+    '华盛顿大学 MHCI+D（人机交互 + 设计）：研究生院最低要求仅本科学位 + GPA 3.0，不限专业；需作品集/工作样本与 3 封推荐信，英语门槛极高（官网：TOEFL 106 且口语 26；旧版页面写明不接受 IELTS，以当年官网为准）——任何专业可申，匹配看设计/研究/编程证据。',
     'https://mhcid.uw.edu/apply/', country='美国')
 add('GT-MS-HCI', GT, GT_CN, 'MS in Human-Computer Interaction', '人机交互硕士', '人机交互', 'psych_hci',
     '4 年制本科；官网写接受设计、计算、行为研究（心理学）等相关背景；GPA 3.0 建议（整体评审）',
     '4 年制本科 + 行为研究/设计/计算相关背景', 'GPA 3.0 建议；IELTS 7.5 / TOEFL 100（实际录取 TOEFL 常 108+）',
-    '佐治亚理工 MS-HCI 由交互计算、工业设计、文学媒体、心理学等院系合办；官网 FAQ：GRE 已豁免、须 4 年制本科、语言门槛 IELTS 7.5/TOEFL 100；UPSY 心理+统计背景可走心理系方向',
+    '佐治亚理工 MS-HCI 由交互计算、工业设计、文学媒体、心理学等院系合办：官网要求 4 年制本科，背景与以人为本设计、计算、行为研究（心理学）、交互系统相关；GPA 3.0 建议，GRE 已豁免，语言 IELTS 7.5 / TOEFL 100（实际录取 TOEFL 常 108+）——心理与计算/信息类背景最对口，其他工科需在文书中证明 HCI/设计经历。',
     'https://mshci.gatech.edu/about/faqs', country='美国')
 add('NYU-MA-PSY', NYU, NYU_CN, 'MA in Psychology', '心理学文学硕士', '心理学', 'psych_res',
     '本科平均 B 以上；不要求心理学专业，但须修过心理学导论与统计学且成绩 B 以上',
@@ -859,81 +859,81 @@ add('UCL-PSYSCI', UCL, UCL_CN, 'Psychological Sciences MSc', '心理科学（转
 add('UCL-BMS', UCL, UCL_CN, 'Brain and Mind Sciences MSc', '脑与心智科学', '脑科学 / 神经科学', 'neuro_bio',
     '2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、biochemistry）或医学学位；未修过 basic cellular neuroscience 者须在第一年补修 UCL 入门模块；2 年制（第一年 UCL，第二年巴黎）',
     '2:1 神经科学/生物科学/心理学等 + 基础细胞神经科学（否则须补修）', '2:1 相关学科；英语 Level 1；2 年制',
-    '官网把 psychology 明确列入认可背景；但注明若本科未修基础细胞神经科学，须在第一年补修 UCL 入门模块——UPSY 的生物心理/认知神经属行为层面，B=1/2 的缺口正对应这一条；2 年制约第 2 年在巴黎，需确认学制与费用',
+    'UCL 脑与心智科学 MSc（2 年制，第一年 UCL、第二年巴黎）：官网认可“神经科学或相关生物科学（示例含 physiology、psychology、biochemistry）或医学学位”，并注明未修基础细胞神经科学者须在第一年补修 UCL 入门模块；匹配看神经/生物深度（B）——生物医学/生物等生命科学先修更齐（A），心理学行为层面强但需补细胞神经（B），化学/物理/数学等不在认可背景内。',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/brain-and-mind-sciences-msc')
 add('UCL-CLIN', UCL, UCL_CN, 'Clinical Neuroscience MSc', '临床神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
     '2:1 神经科学或相关生物科学（官网示例含 physiology、psychology、pharmacology、biochemistry）或医学学位；或医学相关专业（护理、理疗等）',
     '2:1 神经科学/心理学/生理/药理/生化等', '2:1 相关学科；英语 Level 1',
-    'UCL 临床神经科学硕士：官网认可背景明列 psychology；课程偏神经/精神疾病的机制与临床研究，UPSY 的临床/司法心理、变态心理（精神病性障碍选修）可作衔接，但神经生物学深度不足（B=1/2），属基本匹配而非直接匹配',
+    'UCL 临床神经科学 MSc（1 年制）：官网认可背景明列 psychology、physiology、pharmacology、biochemistry 等，也接受医学及护理/理疗等健康相关专业；课程偏神经/精神疾病的机制与临床研究；匹配看神经生物学深度（B）与研究/统计（R/S）——生命科学背景较对口，心理学需补神经生物学深度，化学/物理/数学等背景不在官网认可学科范围内。',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/clinical-neuroscience-msc-2026')
 add('OXF-NEU', OXF, OXF_CN, 'MSc in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
     '一等或强 2:1 荣誉学位（任何 scientific discipline）；官网明确鼓励物理科学背景，也欢迎心理学、生化、神经科学等生物类背景；无需 GRE；须有研究经历（加分项）',
     '一等/强 2:1 科学学科 + 两段实验室研究经历（竞争项）', '一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE',
-    '牛津跨系神经科学硕士：12 个月，必修神经解剖、突触与信号转导、神经元细胞与分子生物学、系统神经科学，两段 16 周实验室轮转，面试含 10 分钟研究汇报；近三年均 c.16 个名额 / 234 人申请，竞争极强。UPSY 官网认可但其分子细胞与解剖先修缺口明显（B=1/2），属冲刺',
+    '牛津跨系神经科学 MSc（12 个月）：必修神经解剖、突触与信号转导、神经元细胞与分子生物学、系统神经科学，两段 16 周实验室轮转 + 面试 10 分钟研究汇报；官网接受任何 scientific discipline（含心理学），近三年约 16 个名额 / 234 人申请，竞争极强；英语 Higher（IELTS 7.5，各项 7.0），无需 GRE——生命科学/生物医学先修最齐（A），心理/化学/物理/数学等需补神经生物学与实验经历（B/C）。',
     'https://www.ox.ac.uk/admissions/graduate/courses/msc-neuroscience')
 add('OXF-CTN', OXF, OXF_CN, 'MSc in Clinical and Therapeutic Neuroscience', '临床与治疗神经科学', '脑科学 / 神经科学', 'neuro_bio',
     '一等或强 2:1 荣誉学位（任何 science discipline）；卫生服务或健康相关领域专业培训/工作经历亦可计入；无需 GRE',
     '一等/强 2:1 科学学科（心理学属科学学科）', '一等或强 2:1；英语 Higher 档（IELTS 7.5，各项 7.0）；无需 GRE',
-    '牛津精神病学系 12 个月项目：神经精神/神经疾病、治疗研发、脑成像与行为研究；官网写 any science discipline——心理学可申但需在 PS 中补足神经科学与精神疾病研究的动机与经历；两个 12 周研究项目',
+    '牛津精神病学系 MSc（12 个月）：神经精神/神经疾病、治疗研发、脑成像与行为研究，两个 12 周研究项目；官网 any science discipline、一等或强 2:1、英语 Higher（7.5/7.0），无需 GRE——心理学可申但需在 PS 中体现神经科学与疾病研究动机，非生命科学背景课程匹配多为 C。',
     'https://www.ox.ac.uk/admissions/graduate/courses/msc-clinical-and-therapeutic-neuroscience')
 add('CAM-BTN', CAM, CAM_CN, 'MPhil in Biological Sciences (Basic & Translational Neuroscience) by advanced study', '生物科学（基础与转化神经科学）', '脑科学 / 神经科学', 'neuro_bio',
     'High II.i 荣誉学位；官网明确列出认可背景含 psychology、neuroscience、physiology、pharmacology、biochemistry、molecular biology、genetics、medicine、statistics 等',
     'High 2:1 + 神经/心理/生物等认可学科', 'High 2:1；IELTS 7.0（听力/写作/口语 7.0，阅读 6.5）',
-    '剑桥基础与转化神经科学 MPhil（advanced study，授课型）：官网认可学科明列 psychology；课程含神经科学基础与研究方法，要求 High 2:1（西浦约 65%+ 视对应档），UPSY 神经生物学深度为 1/2，属基本匹配',
+    '剑桥基础与转化神经科学 MPhil（advanced study，授课型）：官网认可学科明列 psychology、neuroscience、physiology、pharmacology、biochemistry、molecular biology、genetics、medicine、statistics 等；要求 High 2:1，IELTS 7.0（听/写/说 7.0，读 6.5）——生命科学/生物医学先修最齐（A），心理学与统计学需补神经生物学深度（B）。',
     'https://www.postgraduate.study.cam.ac.uk/courses/directory/blpdmpbtn/requirements')
 add('CAM-BHD', CAM, CAM_CN, 'MPhil in Brain Health and Disease: Clinical Neurosciences', '脑健康与疾病：临床神经科学', '脑科学 / 神经科学', 'neuro_open',
     'Good II.i 荣誉学位（英国 2:1 或同等）；官网明确欢迎不同学科背景、不要求神经科学先修（"regardless of their undergraduate discipline"）',
     '2:1 任何学科（无需神经科学先修）', 'Good 2:1；英语：剑桥 standard 档（以官网为准）',
-    '剑桥临床神经科学系 1 年制 MPhil：以授课 + 研究项目为主，官网写明欢迎各学科背景、not only those with prior training in neuroscience——UPSY 可申且无先修缺口（A）；但剑桥标准 2:1 与名额竞争仍需高均分，且需在 PS 证明对脑健康/临床研究的兴趣',
+    '剑桥临床神经科学系 1 年制 MPhil：以授课 + 研究项目为主，官网写明欢迎各学科背景、not only those with prior training in neuroscience，Good 2:1——不设神经科学先修门槛（不限背景模板）；但剑桥 2:1 与名额竞争仍需高均分，且需在 PS 体现对脑健康/临床研究的兴趣。',
     'https://www.clinical-neuroscience.cam.ac.uk/education/mphil-brain-health-and-disease-clinical-neurosciences')
 add('CAM-CGNEU', CAM, CAM_CN, 'MPhil in Cognitive Neurosciences', '认知神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
     '最低 2:1 学位（或国际同等）即可申请，不限本科专业；须提交 300 词 PS 说明对认知神经科学的兴趣；项目以 10 个月为主，含 9 个月实验室研究 + 神经营养/脑成像方法训练（MRI、EEG、MEG、计算建模）',
     '2:1 任何学科 + 研究兴趣陈述', '2:1；英语：剑桥 standard 档；2027 入学申请已关闭（截止 2026-12-02），下一轮预计 2027-09 开放',
-    '剑桥 Mind and Brain Institute / MRC CBU 的 10 个月 MPhil（授课型）：官网仅要求 2:1，不限专业，心理学是典型来源；但核心是 9 个月独立研究 + 神经影像方法，需编程/统计基础——UPSY 统计与方法学（S=2, R=2）对口，但影像/计算无课程，D=1/2；且 2027 入学已截止',
+    '剑桥 Mind and Brain Institute / MRC CBU 的 10 个月 MPhil（授课型）：官网最低 2:1 不限专业 + 300 词 PS；核心是 9 个月独立研究 + 神经影像方法（MRI/EEG/MEG/计算建模），需统计与编程基础——生命科学/生物信息/统计背景课程覆盖较好（A），心理学统计强但影像/计算无课（B），化学/物理/数学等缺生物心理基础（C）；2027 入学已截止（2026-12-02），下轮预计 2027-09 开放。',
     'https://www.postgraduate.study.cam.ac.uk/courses/directory/cvcmmpcns/study')
 add('KCL-NEURO', KCL, KCL_CN, 'Neuroscience MSc', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
     '2:1 生物学科（biological discipline）荣誉学位或医学学位（MBBS）；官网注明非生物学位或较低学位者会被考虑（case-by-case）',
     '2:1 生物学科（非生物学位个案考虑）', '2:1 生物学科；英语 Band D（IELTS 6.5，各项 6.0）',
-    'KCL IoPPN 神经科学硕士：偏精神病学、心理学与神经病学交叉，官网面向 diverse backgrounds，但常规门槛是生物学科 2:1，心理学属非生物学位需个案评估——UPSY 需用生物心理学/心理生物学/认知神经课程与成绩论证；B=1/2，基本匹配偏保守',
+    'KCL IoPPN 神经科学 MSc（1 年制）：常规门槛生物学科 2:1 或 MBBS，官网注明非生物学位或较低学位个案考虑（需相关经历）；偏精神病学、心理学与神经病学交叉；英语 Band D（IELTS 6.5，各项 6.0），首轮截止 2027-03-09——生物医学/生物/生物制药/生物信息等生物学科更对口（A/B），心理学属非生物学位需用生物心理/认知神经课程与成绩论证（B）。',
     'https://www.kcl.ac.uk/study/postgraduate-taught/courses/neuroscience-msc')
 add('IMP-EXN', IMP, IMP_CN, 'MRes Experimental Neuroscience', '实验神经科学（研究硕士）', '脑科学 / 神经科学', 'neuro_bio',
     '2:1 合适学科（appropriate subject）；官网未单列 psychology，属 Department of Brain Sciences 的实验室研究型 MRes；2 个 18 周实验室项目 + 口头/海报汇报',
     '2:1 合适科学学科 + 实验室研究经历', '2:1；英语 standard 档（IELTS 6.5，各项 6.0）',
-    '帝国理工脑科学系 MRes：以细胞/分子/环路/影像实验室研究为主，官网只写 appropriate subject，未像 Translational Neuroscience 那样明列 psychology——UPSY 可申但需补湿实验/实验室经历，保守看属冲刺项目',
+    '帝国理工脑科学系 MRes（实验神经科学）：2:1 合适学科，官网未像 Translational Neuroscience 那样单列 psychology；以细胞/分子/环路/影像实验室研究为主（2 个 18 周项目 + 汇报），英语 standard 档（IELTS 6.5，各项 6.0）——生物医学/生物等湿实验背景对口（A/B），心理学缺湿实验与细胞神经训练，属冲刺（B）。',
     'https://www.imperial.ac.uk/study/courses/postgraduate-taught/experimental-neuroscience/')
 
 # 美国（2027-01-01 新增）
 add('GU-NEURO', 'Georgetown University', '乔治城大学', 'MS in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio',
     '本科 GPA ≥3.0；本科须修过以下至少一个学科：生物化学、生物信息、细胞/分子生物学、认知科学、计算机、神经科学、物理或 psychology；不需 GRE/MCAT；WES/NACES 认证',
     'GPA 3.0 + 至少一门 psychology/cognitive science/neuroscience 等课程', 'GPA 3.0；无 GRE；国际生需 TOEFL/IELTS',
-    '美国少数明确把 psychology 列作合格先修学科之一的 MS in Neuroscience（乔治城神经科学系）；UPSY 的心理学 + 认知/生物心理 + 统计符合条件，但课程含细胞分子与系统神经科学，神经生物学深度仍是缺口（B=1/2）',
+    '乔治城 MS Neuroscience：GPA 3.0，先修可从 biochemistry、bioinformatics、cell & molecular biology、cognitive science、计算机、神经科学、physics、psychology 中任选其一，无 GRE/MCAT；课程含细胞分子与系统神经科学——生命科学与心理学均可申（生命科学先修更齐 A，心理学 B 需补神经生物学），应用化学/物理仅满足先修门槛（C）。',
     'https://neuro.georgetown.edu/academic-programs/ms_neuroscience/ms_admissions/', country='美国')
 add('JHU-NEURO', 'Johns Hopkins University', '约翰斯·霍普金斯大学', 'MS in Neuroscience', '神经科学', '脑科学 / 神经科学', 'neuro_bio_chem',
     '本科学位（不限专业），但官网建议修过 biology、inorganic chemistry、organic chemistry、physics、calculus，并推荐 cell biology 与 biochemistry；无须 GRE；9 个月课程 + 12 个月实验室研究 + 论文',
     '建议生物+无机/有机化学+物理+微积分+细胞生物学/生化', '本科（不限专业）；无 GRE；建议上述科学先修',
-    'JHU 神经科学系研究型 MS：录取者多为生物/化学/物理背景，官网列出的推荐课程中 UPSY 仅数学（MTH030）接近，缺化学、物理、细胞生物与生化（C=0）——按课程匹配判 C，需补修先修课或选偏认知/系统方向后再申',
+    'JHU 神经科学系研究型 MS（9 个月课程 + 12 个月实验室研究 + 论文）：官网不设专业限制，但建议修过 biology、无机/有机化学、physics、calculus，并推荐 cell biology 与 biochemistry，无 GRE——生物医学/生物/生物信息覆盖先修（A），药学/生物制药统计或化学/物理序列不全（B/C），心理学仅数学接近、缺化学物理细胞生物（C），数学/物理/金融数学等先修缺口大，匹配最低。',
     'https://neuroscience.jhu.edu/graduate/51', country='美国')
 add('TC-NEUROED', 'Columbia University', '哥伦比亚大学', 'MS in Neuroscience and Education', '神经科学与教育', '脑科学 / 神经科学', 'psych_res',
     '学士学位（Teachers College 研究生院）；无特定本科专业或神经科学先修要求；需提交 PS、CV、成绩单、2 封推荐信；32 学分 + 硕士论文；TOEFL 100 / IELTS 7.0',
     '学士学位（无先修课程要求）', '本科；IELTS 7.0 / TOEFL 100；无 GRE（多数 TC 项目不要求）',
-    '哥大 Teachers College 生物行为科学系 MS：神经科学与教育交叉，课程围绕脑-行为关系、认知发展与学习，对心理学/教育背景天然友好；无神经科学先修要求，UPSY 的认知/发展/生物心理与统计方法可直接对接（A）',
+    '哥大 Teachers College 生物行为科学系 MS（神经科学与教育）：不限本科专业、无神经科学先修，32 学分 + 硕士论文；TOEFL 100 / IELTS 7.0，无 GRE——对心理学/教育/生命科学背景天然友好，匹配看统计与方法学（S=2）及研究训练：统计与研究强且生物类 B≥1 的专业匹配高（A/B），化学/工程等缺行为与统计训练（C/D）。',
     'http://www.tc.columbia.edu/biobehavioral-sciences/neuroscience-and-education/degrees--requirements/neuroscience-and-education-ms/', country='美国')
 add('BU-ANAT', 'Boston University', '波士顿大学', 'MS in Anatomy & Neurobiology (Vesalius Program)', '解剖学与神经生物学', '脑科学 / 神经科学', 'neuro_bio',
     '本科学位；科学类 GPA ≥3.0；至少两门本科理科课程（Biology、Chemistry、Psychology、Physiology、Physics、Engineering 均可）；不要求 GRE；学制 2 年，含解剖/神经生物学课程与教学训练',
     'GPA 3.0 + 2 门理科课程（心理学可计入）', 'GPA 3.0；无 GRE；TOEFL/IELTS 按 BU GMS 要求',
-    'BU 医学院解剖与神经生物学 MS（Vesalius）：官网把 Psychology 列入可计入的理科课程，2 年制、含人体解剖与神经生物学；但偏解剖教学与医学预科，研究型神经科学训练有限，UPSY 课程匹配为基本匹配（B）',
+    'BU 医学院解剖与神经生物学 MS（Vesalius）：GPA 3.0 + 至少两门本科理科课程（Biology、Chemistry、Psychology、Physiology、Physics、Engineering 均可），无 GRE，2 年制，含人体解剖与神经生物学；偏解剖教学与医学预科——生命科学背景覆盖最完整（A），生物制药/药学/心理（统计 S=1）为 B，化学/物理/数学等需补生物核心课（C）。',
     'https://www.bumc.bu.edu/anatneuro/apply-now/', country='美国')
 
 # 中国香港 / 新加坡（2027-01-01 新增）
 add('CITYU-NEURO', 'City University of Hong Kong', '香港城市大学', 'MSc in Neuroscience', '神经科学', '脑科学 / 神经科学', 'psych_cogneuro',
     '认可的本科学位：Life Science / Bioengineering / Psychology / Medicine / Dentistry / Veterinary Medicine / Biostatistics 或相关；偏好修过统计、神经科学、心理学、生理学、病理、药理等综合背景；健康科学背景薄弱者会被额外关注',
     '心理学等认可学位 + 统计/神经/生理背景（偏好项）', '心理学等认可学位；IELTS 6.5（或 CET-6 450）；1 年制',
-    '港城大神经科学系 MSc（2027 入学 1 年制）：官网把 Psychology 明确列为认可学位，且优先考虑修过统计、神经科学、心理、生理的学生——UPSY 的心理学全分支 + 四学期统计正好对口；但分子/细胞神经科学课程深度不足，按模型判基本匹配（B）',
+    '港城大神经科学系 MSc（2027 入学 1 年制）：认可学位明列 Life Science / Bioengineering / Psychology / Medicine / Dentistry / Veterinary / Biostatistics，偏好修过统计、神经科学、心理、生理者；IELTS 6.5 或 CET-6 450——生命科学、生物信息、应用统计（生物统计）与心理可直接申（A/B），化学/工程/物理等缺生物心理基础、不在偏好范围。',
     'https://www.cityu.edu.hk/neuro/edu/msn.htm', country='中国香港')
 add('NUS-HPP', 'National University of Singapore', '新加坡国立大学', 'MSc in Human Potential and Performance (Applied Neuroscience specialisation)', '人类潜能与表现（应用神经科学方向）', '脑科学 / 神经科学', 'psych_cogneuro',
     '相关荣誉学士（4 年制）学位，学科需涉及 psychology、physiology 或 neuroscience；3 年制学士须有至少 1 年工作经验；须通过项目面试；IELTS 6.0 / TOEFL 85',
     '心理学/生理学/神经科学等相关学士 + 入学面试', '相关学士（3 年制需 1 年工作）；IELTS 6.0；1 年制',
-    'NUS 医学院 MSc HPP（应用神经科学方向）：官网写明面向 psychology / physiology / neuroscience 背景，UPSY 可直接申；含应用神经科学、表现心理与生理三方向，需面试；课程偏表现与应用神经科学，分子神经深度有限（B=1/2），但比 UK 神经科学 MSc 更友好',
+    'NUS 医学院 MSc HPP（应用神经科学方向）：面向 psychology / physiology / neuroscience 相关学士，须面试，IELTS 6.0 / TOEFL 85，3 年制学士需 1 年工作；含应用神经、表现心理与生理三方向——生物医学、生物科学、药学（生理）与心理均可申；课程偏表现与应用神经科学，分子神经深度有限。',
     'https://medicine.nus.edu.sg/graduatestudies/education/msc-in-human-potential-and-performance/', country='新加坡')
 
 # ---- 准入名单（按学科边界，避免“只对模板打分”造成虚高）----
@@ -1028,6 +1028,23 @@ for _tid, _ms in NEURO_ALLOW.items():
     for _m in _ms:
         if _tid not in ALLOW[_m]:
             ALLOW[_m].append(_tid)
+
+# ---- HCI / 行为科学项目的跨专业准入（2027-01-02 复核官网）----
+# CMU MHCI：官网 “We do not require specific degrees or backgrounds … design, social sciences, business, CS and more” → 不限专业
+# UW MHCID：研究生院最低要求仅本科学位 + GPA 3.0，不限专业
+# Warwick BES (Science Track)：面向定量取向学科（Psychology、Sociology、Mathematics、Engineering、Physics 等），欢迎任何 2:1（但需数学不畏惧）
+# Edinburgh Design Informatics：认可学科含 computer science, informatics, AI, physics, engineering, psychology, philosophy, linguistics, neuroscience
+for _m in ALLOW:
+    for _tid in ['CMU-MHCI', 'UW-MHCID']:
+        if _tid not in ALLOW[_m]:
+            ALLOW[_m].append(_tid)
+for _m in ['UAST', 'UAMA', 'UASC', 'UFMA', 'UMTS', 'UAPH', 'UPSY']:
+    if 'WAR-BES' not in ALLOW[_m]:
+        ALLOW[_m].append('WAR-BES')
+if 'ED-DI' not in ALLOW['UMTS']:
+    ALLOW['UMTS'].append('ED-DI')
+if 'GT-MS-HCI' not in ALLOW['UBIF']:
+    ALLOW['UBIF'].append('GT-MS-HCI')   # GT MS-HCI 官网：设计/计算/行为研究（心理）等相关背景；生物信息含编程与数据方向
 all_ids = [t['id'] for t in T]
 for t in T:
     t['exclude'] = [m[0] for m in MAJORS if t['id'] not in ALLOW[m[0]]]
