@@ -92,8 +92,8 @@ MAJORS = [
      '生物信息学主线：生物+组学实验 + 编程/数据库/组学分析，计算与生物双强。'),
     ('UBIO', '生物科学', AOLNS, '苏州', 'BSc',
      {'B': 2, 'C': 1, 'P': 0, 'M': 1, 'S': 1, 'D': 1, 'E': 1, 'R': 2},
-     '生物学通才：细胞分子、生化、遗传、实验设计、人体解剖、微生物、发育、生态、组学、免疫、基因组、蛋白、分子遗传、药理、动物生理、微生物组、生物信息、计算生物、生态演化、系统生物、生物多样性、生物地球、神经生物学、生物技术、生物制剂、生物伦理；研究项目 + FYP。适合生物科学、分子生物、生物技术、生态方向，纯化学/化学工程方向不适配。',
-     '生物科学通才：分子-细胞-遗传-生态-神经全覆盖，计算与统计为工具级。'),
+     '生物学通才：细胞分子、生化、遗传、实验设计、人体解剖、微生物、发育、生态、组学、免疫、基因组、蛋白、分子遗传、药理、动物生理、微生物组、生物信息、计算生物、生态演化、系统生物、生物多样性、生物地球、生物技术、生物制剂、生物伦理；研究项目 + FYP。适合生物科学、分子生物、生物技术、生态方向，纯化学/化学工程方向不适配。',
+     '生物科学通才：分子-细胞-遗传-生态全覆盖（无独立神经生物学模块），计算与统计为工具级。'),
     ('UAPH', '应用物理', SMP, '苏州', 'BSc',
      {'B': 0, 'C': 0, 'P': 2, 'M': 2, 'S': 1, 'D': 1, 'E': 0, 'R': 2},
      '物理全课程：力学、电磁学、数学物理、热物理、光学、量子物理、固体物理 I/II、原子核、粒子、天体、统计与场论、凝聚态、材料物理、量子力学、电动力学、理论力学、统计力学、计算物理、相对论、光谱学、激光物理、纳米物理、低维物理、高等物理实验、课题组与研究项目；数学物理方法齐备（M=2, P=2）。适合物理、理论物理、凝聚态、材料物理、量子科技方向。',
@@ -627,7 +627,7 @@ add('UCL-MHSR', UCL, UCL_CN, 'Mental Health Sciences Research MSc', '精神健�
 add('UCL-CNS', UCL, UCL_CN, 'Cognitive Neuroscience MSc', '认知神经科学', '认知神经科学', 'psych_cogneuro',
     '2:1 相关学科，官网欢迎 psychology、neuroscience、medicine、linguistics、biomedical science、philosophy、cognitive science 等背景',
     '心理学/神经科学相关 + 统计与实验设计基础', '2:1 相关学科；英语 Level 2',
-    'UCL 认知神经科学研究所（ICN）招牌项目；官网 FAQ 明确欢迎心理学背景，并强调需统计、实验设计能力（UPSY 方法学训练正对口）；但神经科学/生物深度官网更看重，模型里生物类仅 1/2 需补神经科学模块',
+    'UCL 认知神经科学研究所（ICN）招牌项目；官网写明适合 psychology、neuroscience、linguistics、biomedical science 等背景（生物医学科学、生物科学等生命科学专业同样可申）；核心看统计、实验设计与神经科学基础——UPSY 方法学强但神经科学 B=1/2，生物医学各专业生物深度 B=2 但统计/编程相对浅，两边都各有短板',
     'https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/cognitive-neuroscience-msc/2025')
 # ---- KCL（英国）----
 add('KCL-MHS', KCL, KCL_CN, 'Mental Health Studies MSc', '精神健康研究', '心理健康 / 精神科学', 'psych_clinical',
@@ -820,7 +820,7 @@ add('BRI-PCONV', BRI, BRI_CN, 'MSc Psychology (Conversion)', '心理学（转换
 add('IMP-TN', IMP, IMP_CN, 'Translational Neuroscience MSc', '转化神经科学', '认知神经科学', 'psych_cogneuro',
     '2:1 任何科学或医学学科——官网把 Psychology 明确列入相关学科清单（含 Biology、Neuroscience、Physiology、Statistics 等）；英语 Higher 档',
     '心理学/神经科学等科学学科 2:1', '2:1 科学或医学学科；英语 Higher 档',
-    '帝国理工医学院转化神经科学硕士：帝国理工没有独立心理学系，这是 UPSY 在帝国理工最对口的神经科学方向（官网接受学科明列 Psychology）；课程偏神经科学与转化医学，生物/神经深度需补（B=1/2），英语为 Higher 档',
+    '帝国理工医学院转化神经科学硕士：官网写明 2:1 in any scientific or medical disciplines，相关学科明列 Biology、Biochemistry、Biomedical Sciences、Chemistry、Engineering、Genetics、Life Sciences、Mathematics、Medicine、Neuroscience、Pharmacology、Physics、Physiology、Psychology、Statistics——按官网 2:1 科学/医学学科口径，心理学、生物医学科学及其他理科专业均可申；生物医学等生命科学覆盖其生物与实验先修，心理学需补神经科学深度，化学/物理/数学等仅满足学科门槛、课程匹配偏弱；英语 Higher 档，实验项目占比高',
     'https://www.imperial.ac.uk/study/courses/postgraduate-taught/translational-neuroscience/')
 add('UCL-LSN', UCL, UCL_CN, 'Language Sciences: Neuroscience of Language and Speech MSc', '语言科学（语言与言语神经科学）', '认知神经科学', 'psych_cogneuro',
     '2:1 语言科学相关学科（官网列 linguistics、speech sciences、English language、psychology、cognitive science 或相近领域）',
@@ -953,7 +953,7 @@ GROUPS = {
              'IMP-TN', 'UCL-LSN', 'OXF-PR', 'UCL-DEP', 'UCL-EDN', 'UCL-PSMH'],
     # 心理学转换型（BPS 认证，面向非心理学背景）：UPSY 已修心理学本科，按 X 处理；页面对 UPSY 给出专门说明
     'PSY_CONV': ['SHF-PEC', 'ED-PMH', 'NOT-PCONV', 'LEE-PCONV', 'BIR-PCONV', 'GLA-PCONV', 'GLA-PSC', 'BRI-PCONV', 'UCL-PSYSCI'],
-    # 脑科学 / 神经科学（2027-01-01 新增 15 个；仅 UPSY 可申）
+    # 脑科学 / 神经科学（2027-01-01 新增 15 个；准入见下方 NEURO_ALLOW，按官网认可背景开放给生命科学/心理等专业）
     'PSY_NEURO': ['UCL-BMS', 'UCL-CLIN', 'OXF-NEU', 'OXF-CTN', 'CAM-BTN', 'CAM-BHD', 'CAM-CGNEU', 'KCL-NEURO', 'IMP-EXN',
                   'GU-NEURO', 'JHU-NEURO', 'TC-NEUROED', 'BU-ANAT', 'CITYU-NEURO', 'NUS-HPP'],
     # 英国 HCI / 交互设计（2026-12-31 新增：圣安德鲁斯、诺丁汉、约克、爱丁堡 Design Informatics）
@@ -994,6 +994,40 @@ for _m in ALLOW:
 ALLOW['UBIF'] += ['YORK-HCIT', 'ED-DI']
 ALLOW['UAST'] += ['YORK-HCIT']
 ALLOW['UAPH'] += ['ED-DI']
+
+# ---- 脑科学 / 神经科学项目的跨专业准入（2027-01-02 复核官网「认可的本科背景」后修正）----
+# 之前把 2027-01-01 新增的 15 个神经科学项目及 UCL-CNS / IMP-TN 只放进 UPSY 白名单，
+# 导致生物医学科学（UBMS）、生物科学（UBIO）、生物信息（UBIF）、生物制药（UBIP）、药学（UPHS）、
+# 应用化学（UCHM）、应用统计/数学/物理/材料/环境等 USB 理科专业全被判 X（不适用），与官网原文不符。
+# 现按各项目官网原文逐个写明可申专业：
+#   life_med = 生物/医学/生命科学类（生物医学、生物科学、生物制药、生物信息、药学、心理学）
+#   science  = 官网写 any scientific/medical discipline 或 any subject（全部理科专业可申，课程缺口交由模板打分）
+_LIFE6 = ['UBMS', 'UBIO', 'UBIP', 'UBIF', 'UPHS', 'UPSY']
+_SCI_ALL = ['UBMS', 'UPHS', 'UMTS', 'UENV', 'UBIP', 'UCHM', 'UAST', 'UPSY', 'UBIF', 'UBIO', 'UAPH', 'UAMA', 'UASC', 'UFMA']
+NEURO_ALLOW = {
+    # 官网：neuroscience or related biological science（示例含 physiology/psychology/pharmacology/biochemistry）
+    'UCL-BMS': _LIFE6, 'UCL-CLIN': _LIFE6, 'KCL-NEURO': _LIFE6,
+    # 官网：any scientific discipline（Oxford 两个 MSc 均写 any science discipline）
+    'OXF-NEU': _SCI_ALL, 'OXF-CTN': _SCI_ALL, 'IMP-TN': _SCI_ALL,
+    # 官网认可学科明列 psychology、neuroscience、physiology、pharmacology、biochemistry、genetics、medicine、statistics 等
+    'CAM-BTN': ['UBMS', 'UBIO', 'UBIP', 'UBIF', 'UPHS', 'UPSY', 'UAST'],
+    # 官网：regardless of undergraduate discipline / any subject（不限本科背景）
+    'CAM-BHD': _SCI_ALL, 'CAM-CGNEU': _SCI_ALL, 'JHU-NEURO': _SCI_ALL, 'TC-NEUROED': _SCI_ALL, 'BU-ANAT': _SCI_ALL,
+    # 官网：2:1 in an appropriate subject（未单列，按生命科学/神经科学相关放行）
+    'IMP-EXN': _LIFE6,
+    # UCL 认知神经：官网 Welcome psychology, neuroscience, medicine, linguistics, biomedical science 等
+    'UCL-CNS': _LIFE6,
+    # Georgetown：先修可从 biochemistry/bioinformatics/cell & molecular biology/cognitive science/CS/neuroscience/physics/psychology 中任选
+    'GU-NEURO': ['UBMS', 'UBIO', 'UBIP', 'UBIF', 'UPHS', 'UCHM', 'UPSY', 'UAPH'],
+    # 港城大：Life Science / Bioengineering / Psychology / Medicine / Dentistry / Veterinary / Biostatistics or related
+    'CITYU-NEURO': ['UBMS', 'UBIO', 'UBIP', 'UBIF', 'UPHS', 'UPSY', 'UAST'],
+    # NUS HPP：psychology / physiology / neuroscience 相关学士
+    'NUS-HPP': ['UBMS', 'UBIO', 'UPHS', 'UPSY'],
+}
+for _tid, _ms in NEURO_ALLOW.items():
+    for _m in _ms:
+        if _tid not in ALLOW[_m]:
+            ALLOW[_m].append(_tid)
 all_ids = [t['id'] for t in T]
 for t in T:
     t['exclude'] = [m[0] for m in MAJORS if t['id'] not in ALLOW[m[0]]]

@@ -506,8 +506,8 @@
     },
     {
      "id": "UCL-CNS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -716,8 +716,8 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -758,101 +758,101 @@
     },
     {
      "id": "UCL-BMS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "UCL-CLIN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "KCL-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "IMP-EXN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.5,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "NUS-HPP",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     }
    ],
    "dist": {
-    "A": 14,
-    "B": 10,
+    "A": 30,
+    "B": 11,
     "C": 0,
     "D": 0,
-    "X": 110
+    "X": 93
    },
    "evidence": {
     "B": {
@@ -1525,9 +1525,9 @@
     },
     {
      "id": "UCL-CNS",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-MHS",
@@ -1735,9 +1735,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -1777,101 +1777,101 @@
     },
     {
      "id": "UCL-BMS",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-CLIN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "IMP-EXN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 86.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "NUS-HPP",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     }
    ],
    "dist": {
-    "A": 17,
-    "B": 1,
-    "C": 2,
+    "A": 18,
+    "B": 16,
+    "C": 3,
     "D": 0,
-    "X": 114
+    "X": 97
    },
    "evidence": {
     "B": {
@@ -2757,9 +2757,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -2811,15 +2811,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -2829,15 +2829,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 66.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -2859,21 +2859,21 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 58.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 47.5,
+     "level": "D",
+     "severe": 2
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -2891,9 +2891,9 @@
    "dist": {
     "A": 7,
     "B": 0,
-    "C": 4,
-    "D": 0,
-    "X": 123
+    "C": 6,
+    "D": 6,
+    "X": 115
    },
    "evidence": {
     "B": {
@@ -3727,9 +3727,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -3781,15 +3781,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -3799,15 +3799,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -3829,21 +3829,21 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 79.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -3859,11 +3859,11 @@
     }
    ],
    "dist": {
-    "A": 7,
-    "B": 3,
+    "A": 9,
+    "B": 9,
     "C": 0,
     "D": 0,
-    "X": 124
+    "X": 116
    },
    "evidence": {
     "B": {
@@ -4600,9 +4600,9 @@
     },
     {
      "id": "UCL-CNS",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-MHS",
@@ -4810,9 +4810,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -4852,87 +4852,87 @@
     },
     {
      "id": "UCL-BMS",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-CLIN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "IMP-EXN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 86.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 84.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "NUS-HPP",
@@ -4942,11 +4942,11 @@
     }
    ],
    "dist": {
-    "A": 18,
-    "B": 1,
-    "C": 3,
+    "A": 19,
+    "B": 15,
+    "C": 4,
     "D": 0,
-    "X": 112
+    "X": 96
    },
    "evidence": {
     "B": {
@@ -5820,9 +5820,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 59.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "UCL-LSN",
@@ -5874,15 +5874,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "CAM-BTN",
@@ -5892,15 +5892,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 70.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 59.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "KCL-NEURO",
@@ -5916,27 +5916,27 @@
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 60.0,
+     "level": "C",
+     "severe": 2
     },
     {
      "id": "CITYU-NEURO",
@@ -5953,10 +5953,10 @@
    ],
    "dist": {
     "A": 13,
-    "B": 2,
-    "C": 4,
+    "B": 3,
+    "C": 12,
     "D": 0,
-    "X": 115
+    "X": 106
    },
    "evidence": {
     "B": {
@@ -6820,9 +6820,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -6874,33 +6874,33 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -6922,27 +6922,27 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 76.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 77.0,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "NUS-HPP",
@@ -6952,11 +6952,11 @@
     }
    ],
    "dist": {
-    "A": 22,
-    "B": 1,
-    "C": 0,
+    "A": 24,
+    "B": 8,
+    "C": 1,
     "D": 1,
-    "X": 110
+    "X": 100
    },
    "evidence": {
     "B": {
@@ -8625,8 +8625,8 @@
     },
     {
      "id": "UCL-CNS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -8835,8 +8835,8 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -8877,86 +8877,86 @@
     },
     {
      "id": "UCL-BMS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "UCL-CLIN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "KCL-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "IMP-EXN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -8967,11 +8967,11 @@
     }
    ],
    "dist": {
-    "A": 21,
+    "A": 37,
     "B": 0,
     "C": 0,
     "D": 0,
-    "X": 113
+    "X": 97
    },
    "evidence": {
     "B": {
@@ -9268,8 +9268,8 @@
     "E": 1,
     "R": 2
    },
-   "note": "生物学通才：细胞分子、生化、遗传、实验设计、人体解剖、微生物、发育、生态、组学、免疫、基因组、蛋白、分子遗传、药理、动物生理、微生物组、生物信息、计算生物、生态演化、系统生物、生物多样性、生物地球、神经生物学、生物技术、生物制剂、生物伦理；研究项目 + FYP。适合生物科学、分子生物、生物技术、生态方向，纯化学/化学工程方向不适配。",
-   "summary": "生物科学通才：分子-细胞-遗传-生态-神经全覆盖，计算与统计为工具级。",
+   "note": "生物学通才：细胞分子、生化、遗传、实验设计、人体解剖、微生物、发育、生态、组学、免疫、基因组、蛋白、分子遗传、药理、动物生理、微生物组、生物信息、计算生物、生态演化、系统生物、生物多样性、生物地球、生物技术、生物制剂、生物伦理；研究项目 + FYP。适合生物科学、分子生物、生物技术、生态方向，纯化学/化学工程方向不适配。",
+   "summary": "生物科学通才：分子-细胞-遗传-生态全覆盖（无独立神经生物学模块），计算与统计为工具级。",
    "matches": [
     {
      "id": "SHF-MBB",
@@ -9735,8 +9735,8 @@
     },
     {
      "id": "UCL-CNS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -9945,8 +9945,8 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
@@ -9987,101 +9987,101 @@
     },
     {
      "id": "UCL-BMS",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "UCL-CLIN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BTN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "KCL-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "IMP-EXN",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 82.5,
+     "level": "B",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "CITYU-NEURO",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     },
     {
      "id": "NUS-HPP",
-     "score": null,
-     "level": "X",
+     "score": 100.0,
+     "level": "A",
      "severe": 0
     }
    ],
    "dist": {
-    "A": 16,
-    "B": 2,
+    "A": 32,
+    "B": 3,
     "C": 0,
     "D": 0,
-    "X": 116
+    "X": 99
    },
    "evidence": {
     "B": {
@@ -10982,9 +10982,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -11036,15 +11036,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -11054,15 +11054,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 66.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -11078,27 +11078,27 @@
     },
     {
      "id": "GU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 44.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 47.5,
+     "level": "D",
+     "severe": 2
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -11116,9 +11116,9 @@
    "dist": {
     "A": 5,
     "B": 6,
-    "C": 2,
-    "D": 0,
-    "X": 121
+    "C": 3,
+    "D": 8,
+    "X": 112
    },
    "evidence": {
     "B": {
@@ -12024,9 +12024,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -12078,15 +12078,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -12096,15 +12096,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 66.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -12126,21 +12126,21 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 44.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 47.5,
+     "level": "D",
+     "severe": 2
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -12158,9 +12158,9 @@
    "dist": {
     "A": 4,
     "B": 16,
-    "C": 4,
-    "D": 1,
-    "X": 109
+    "C": 5,
+    "D": 8,
+    "X": 101
    },
    "evidence": {
     "B": {
@@ -13035,9 +13035,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -13089,15 +13089,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -13107,15 +13107,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 66.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -13137,21 +13137,21 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 44.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -13169,9 +13169,9 @@
    "dist": {
     "A": 15,
     "B": 2,
-    "C": 2,
-    "D": 0,
-    "X": 115
+    "C": 4,
+    "D": 6,
+    "X": 107
    },
    "evidence": {
     "B": {
@@ -14058,9 +14058,9 @@
     },
     {
      "id": "IMP-TN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "UCL-LSN",
@@ -14112,15 +14112,15 @@
     },
     {
      "id": "OXF-NEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "OXF-CTN",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CAM-BTN",
@@ -14130,15 +14130,15 @@
     },
     {
      "id": "CAM-BHD",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 66.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "CAM-CGNEU",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 54.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "KCL-NEURO",
@@ -14160,21 +14160,21 @@
     },
     {
      "id": "JHU-NEURO",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 44.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "TC-NEUROED",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 65.0,
+     "level": "C",
+     "severe": 1
     },
     {
      "id": "BU-ANAT",
-     "score": null,
-     "level": "X",
-     "severe": 0
+     "score": 52.0,
+     "level": "D",
+     "severe": 1
     },
     {
      "id": "CITYU-NEURO",
@@ -14192,9 +14192,9 @@
    "dist": {
     "A": 15,
     "B": 2,
-    "C": 2,
-    "D": 1,
-    "X": 114
+    "C": 4,
+    "D": 7,
+    "X": 106
    },
    "evidence": {
     "B": {
@@ -17749,7 +17749,7 @@
    "gpa_lang": "2:1 相关学科；英语 Level 2",
    "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
    "gre_status": "not_required",
-   "note": "UCL 认知神经科学研究所（ICN）招牌项目；官网 FAQ 明确欢迎心理学背景，并强调需统计、实验设计能力（UPSY 方法学训练正对口）；但神经科学/生物深度官网更看重，模型里生物类仅 1/2 需补神经科学模块",
+   "note": "UCL 认知神经科学研究所（ICN）招牌项目；官网写明适合 psychology、neuroscience、linguistics、biomedical science 等背景（生物医学科学、生物科学等生命科学专业同样可申）；核心看统计、实验设计与神经科学基础——UPSY 方法学强但神经科学 B=1/2，生物医学各专业生物深度 B=2 但统计/编程相对浅，两边都各有短板",
    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/cognitive-neuroscience-msc/2025",
    "req": {
     "B": 2,
@@ -17762,15 +17762,10 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -19395,7 +19390,7 @@
    "gpa_lang": "2:1 科学或医学学科；英语 Higher 档",
    "gre": "理科项目不设 GMAT/GRE 类笔试，按官网成绩与语言要求审核",
    "gre_status": "not_required",
-   "note": "帝国理工医学院转化神经科学硕士：帝国理工没有独立心理学系，这是 UPSY 在帝国理工最对口的神经科学方向（官网接受学科明列 Psychology）；课程偏神经科学与转化医学，生物/神经深度需补（B=1/2），英语为 Higher 档",
+   "note": "帝国理工医学院转化神经科学硕士：官网写明 2:1 in any scientific or medical disciplines，相关学科明列 Biology、Biochemistry、Biomedical Sciences、Chemistry、Engineering、Genetics、Life Sciences、Mathematics、Medicine、Neuroscience、Pharmacology、Physics、Physiology、Psychology、Statistics——按官网 2:1 科学/医学学科口径，心理学、生物医学科学及其他理科专业均可申；生物医学等生命科学覆盖其生物与实验先修，心理学需补神经科学深度，化学/物理/数学等仅满足学科门槛、课程匹配偏弱；英语 Higher 档，实验项目占比高",
    "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/translational-neuroscience/",
    "req": {
     "B": 2,
@@ -19407,21 +19402,7 @@
     "S": 18,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
@@ -19732,15 +19713,10 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -19778,15 +19754,10 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -19823,21 +19794,7 @@
     "S": 16,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
@@ -19870,21 +19827,7 @@
     "S": 16,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "cls": "2:1",
@@ -19918,15 +19861,9 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -19964,21 +19901,7 @@
     "S": 30,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
@@ -20010,21 +19933,7 @@
     "S": 18,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "cls": "2:1"
@@ -20057,15 +19966,10 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -20104,15 +20008,10 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -20151,16 +20050,9 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
-    "UCHM",
     "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
     "UAMA",
     "UASC",
     "UFMA"
@@ -20198,21 +20090,7 @@
     "S": 14,
     "R": 30
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01"
   },
   {
@@ -20241,21 +20119,7 @@
     "S": 35,
     "R": 30
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "ielts": "7.0",
@@ -20288,21 +20152,7 @@
     "S": 16,
     "R": 36
    },
-   "exclude": [
-    "UBMS",
-    "UPHS",
-    "UMTS",
-    "UENV",
-    "UBIP",
-    "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
-    "UAPH",
-    "UAMA",
-    "UASC",
-    "UFMA"
-   ],
+   "exclude": [],
    "checked": "2027-01-01",
    "grade": {
     "gpa": "3.0"
@@ -20335,15 +20185,9 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
-    "UBIP",
     "UCHM",
-    "UAST",
-    "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
@@ -20381,15 +20225,12 @@
     "R": 36
    },
    "exclude": [
-    "UBMS",
-    "UPHS",
     "UMTS",
     "UENV",
     "UBIP",
     "UCHM",
     "UAST",
     "UBIF",
-    "UBIO",
     "UAPH",
     "UAMA",
     "UASC",
